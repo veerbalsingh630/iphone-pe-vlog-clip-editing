@@ -72,6 +72,7 @@ export const Tunnel: React.FC<TunnelProps> = ({
   const fogK = (z: number) => clamp(1 - Math.exp(-z / (11 * fog)));
   const r = rng(seed);
   const tilt = Array.from({length: 400}).map(() => r() - 0.5);
+  const tl400 = (i: number) => tilt[((i % 400) + 400) % 400]; // camZ can go negative (camera pulling back)
   const segs: React.ReactNode[] = [];
   // emergency red pulse
   const em = emergency * (0.55 + 0.45 * Math.sin(t * 0.25));
@@ -83,7 +84,7 @@ export const Tunnel: React.FC<TunnelProps> = ({
     const zz0 = Math.max(z0, near);
     const idx = base + i; // absolute frame index (stable per support)
     const lit = idx % 2 === 0;
-    const lampOn = lamps > 0 && (lamps >= 1 || noise(idx * 3.3, seed) * 0.5 + 0.5 < lamps) && !(damage > 0.5 && tilt[idx % 400] > 0.15);
+    const lampOn = lamps > 0 && (lamps >= 1 || noise(idx * 3.3, seed) * 0.5 + 0.5 < lamps) && !(damage > 0.5 && tl400(idx) > 0.15);
     const fl = lampOn ? flicker(t + idx * 7, idx) : 0;
     const k0 = fogK(zz0);
     const k1 = fogK(z1);
@@ -109,10 +110,10 @@ export const Tunnel: React.FC<TunnelProps> = ({
         {poly([d, c, c1, d1], floor((k0 + k1) / 2), 'fl')}
         {/* coal seam streaks on both walls */}
         {[-1.1, -0.55, 0.05, 0.6, 1.05].map((yy, j) => {
-          const l0 = proj(-HALF_W, yy + tilt[(idx * 5 + j) % 400] * 0.12, zz0);
-          const l1 = proj(-HALF_W, yy + tilt[(idx * 5 + j + 1) % 400] * 0.12, z1);
-          const r0 = proj(HALF_W, yy + tilt[(idx * 7 + j) % 400] * 0.12, zz0);
-          const r1 = proj(HALF_W, yy + tilt[(idx * 7 + j + 2) % 400] * 0.12, z1);
+          const l0 = proj(-HALF_W, yy + tl400((idx * 5 + j)) * 0.12, zz0);
+          const l1 = proj(-HALF_W, yy + tl400((idx * 5 + j + 1)) * 0.12, z1);
+          const r0 = proj(HALF_W, yy + tl400((idx * 7 + j)) * 0.12, zz0);
+          const r1 = proj(HALF_W, yy + tl400((idx * 7 + j + 2)) * 0.12, z1);
           const col = mixColor('#6a5638', '#000', clamp(k0 * 1.1));
           return (
             <g key={`st${j}`} stroke={col} strokeWidth={Math.max(0.6, 5 / zz0)} opacity={0.5 * glowNear + 0.12}>
@@ -124,13 +125,13 @@ export const Tunnel: React.FC<TunnelProps> = ({
         {/* coal blocks on the walls and lagging planks across the roof */}
         {Array.from({length: 7}).map((_, j) => {
           const side = j % 2 === 0 ? -1 : 1;
-          const yy = -1.3 + ((tilt[(idx * 11 + j) % 400] + 0.5) * 2.5);
-          const hh = 0.18 + (tilt[(idx * 13 + j) % 400] + 0.5) * 0.35;
-          const za = zz0 + (tilt[(idx * 17 + j) % 400] + 0.5) * (z1 - zz0) * 0.7;
-          const zb = Math.min(z1, za + 0.5 + (tilt[(idx * 19 + j) % 400] + 0.5) * 0.9);
+          const yy = -1.3 + ((tl400((idx * 11 + j)) + 0.5) * 2.5);
+          const hh = 0.18 + (tl400((idx * 13 + j)) + 0.5) * 0.35;
+          const za = zz0 + (tl400((idx * 17 + j)) + 0.5) * (z1 - zz0) * 0.7;
+          const zb = Math.min(z1, za + 0.5 + (tl400((idx * 19 + j)) + 0.5) * 0.9);
           const q = [proj(side * HALF_W, yy, za), proj(side * HALF_W, yy, zb), proj(side * HALF_W, yy + hh, zb), proj(side * HALF_W, yy + hh, za)];
-          const shade = tilt[(idx * 23 + j) % 400] > 0 ? '#5a4a34' : '#000000';
-          return poly(q, mixColor(shade, '#020203', clamp(k0 * 1.05)), `cb${j}`, tilt[(idx * 23 + j) % 400] > 0 ? 0.22 * glowNear + 0.05 : 0.35);
+          const shade = tl400((idx * 23 + j)) > 0 ? '#5a4a34' : '#000000';
+          return poly(q, mixColor(shade, '#020203', clamp(k0 * 1.05)), `cb${j}`, tl400((idx * 23 + j)) > 0 ? 0.22 * glowNear + 0.05 : 0.35);
         })}
         {[0.5, 1.1, 1.7].map((dz, j) => {
           const zz = zz0 + dz;
@@ -159,7 +160,7 @@ export const Tunnel: React.FC<TunnelProps> = ({
     if (z0 > near) {
       const fk = fogK(z0);
       const tw = 0.2;
-      const tl = damage > 0 ? tilt[idx % 400] * damage * 0.9 : 0;
+      const tl = damage > 0 ? tl400(idx) * damage * 0.9 : 0;
       const timber = mixColor(mixColor('#3a2a1a', '#8a6236', glowNear * (1 - fk)), '#030303', fk);
       const post = (sx: number) => {
         const top = proj(sx * HALF_W * 0.94 + tl * 0.4, CEIL, z0);
@@ -210,7 +211,7 @@ export const Tunnel: React.FC<TunnelProps> = ({
     const idx = base + i;
     if (z0 <= near || idx % 2 !== 0 || lamps <= 0) continue;
     if (lamps < 1 && noise(idx * 3.3, seed) * 0.5 + 0.5 >= lamps) continue;
-    if (damage > 0.5 && tilt[idx % 400] > 0.15) continue;
+    if (damage > 0.5 && tl400(idx) > 0.15) continue;
     const lp = proj(0.15, CEIL + 0.42, z0);
     const fk = fogK(z0);
     const fl = flicker(t + idx * 7, idx);
