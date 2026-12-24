@@ -1,0 +1,197 @@
+{
+  "title": "Could AI Start World War 3?",
+  "channel": "The Unknown Era",
+  "notes": "Approved narration. Two lines were reworded to match the cited sources (see SOURCES.md): ch4 'sipri1b' and ch6 'un'. Paragraph breaks = longer pauses. 'tts' overrides the spoken text where pronunciation needs help.",
+  "chapters": [
+    {
+      "id": "intro",
+      "file": "intro.wav",
+      "title": "The Hook",
+      "fixed": [
+        {"id": "h1", "at": 1.7, "text": "What if World War Three begins..."},
+        {"id": "h2", "at": 4.75, "text": "not because a president gives an order..."},
+        {"id": "h3", "at": 7.9, "text": "but because an artificial intelligence makes one mistake?"}
+      ],
+      "length": 15.0
+    },
+    {
+      "id": "ch1",
+      "file": "chapter-01.wav",
+      "title": "A New Kind of Arms Race",
+      "paragraphs": [
+        [
+          {"id": "a1", "text": "For centuries, wars were shaped by human decisions."},
+          {"id": "a2", "text": "Generals studied maps."},
+          {"id": "a3", "text": "Governments moved armies."},
+          {"id": "a4", "text": "Soldiers crossed borders."},
+          {"id": "a5", "text": "And leaders decided when to fight, and when to stop."}
+        ],
+        [{"id": "a6", "text": "But warfare is entering a new era."}],
+        [{"id": "a7", "text": "Today, artificial intelligence can analyze enormous amounts of information, recognize patterns, process intelligence and support military decision-making."}],
+        [{"id": "a8", "text": "Imagine a world where satellites observe the planet, computers analyze information, and military command centers receive thousands of signals every second."}],
+        [
+          {"id": "a9", "text": "Across the oceans, naval ships patrol the water."},
+          {"id": "a10", "text": "Aircraft move through the skies."},
+          {"id": "a11", "text": "Military vehicles travel across vast landscapes."}
+        ],
+        [{"id": "a12", "text": "And behind many of these systems, software is becoming increasingly important."}],
+        [
+          {"id": "a13", "text": "This is not science fiction."},
+          {"id": "a14", "text": "AI is already influencing the way military organizations process information.", "tts": "A.I. is already influencing the way military organizations process information."}
+        ],
+        [{"id": "a15", "text": "The real question is not whether technology will change warfare."}],
+        [{"id": "a16", "text": "It is whether humans will remain fully in control of the decisions that matter most."}]
+      ]
+    },
+    {
+      "id": "ch2",
+      "file": "chapter-02.wav",
+      "title": "When Machines Help Make War Decisions",
+      "paragraphs": [
+        [{"id": "b1", "text": "Modern military organizations face a massive information problem."}],
+        [
+          {"id": "b2", "text": "Satellites collect images."},
+          {"id": "b3", "text": "Sensors generate data."},
+          {"id": "b4", "text": "Intelligence agencies receive reports."},
+          {"id": "b5", "text": "News spreads across the internet."}
+        ],
+        [{"id": "b6", "text": "No human can analyze everything instantly."}],
+        [{"id": "b7", "text": "This is where AI becomes attractive.", "tts": "This is where A.I. becomes attractive."}],
+        [{"id": "b8", "text": "An AI system can process information, identify patterns and present recommendations to human decision-makers.", "tts": "An A.I. system can process information, identify patterns and present recommendations to human decision-makers."}],
+        [{"id": "b9", "text": "But there is a dangerous psychological trap."}],
+        [{"id": "b10", "text": "It is called automation bias.", "caption": "AUTOMATION BIAS"}],
+        [{"id": "b11", "text": "When people see a computer-generated recommendation, they may begin trusting it more than their own judgment."}],
+        [{"id": "b12", "text": "Imagine a commander looking at a digital map."}],
+        [{"id": "b13", "text": "The system highlights a possible threat."}],
+        [{"id": "b14", "text": "But the information is incomplete."}],
+        [{"id": "b15", "text": "The map cannot explain everything happening on the ground."}, {"id": "b16", "text": "It cannot fully understand fear, confusion, civilian movement or political intentions."}],
+        [{"id": "b17", "text": "And if humans stop questioning the machine, a recommendation can begin to look like a fact."}],
+        [{"id": "b18", "text": "The danger is not simply that AI can make mistakes.", "tts": "The danger is not simply that A.I. can make mistakes."}],
+        [{"id": "b19", "text": "The danger is that humans may believe those mistakes."}]
+      ]
+    },
+    {
+      "id": "ch3",
+      "file": "chapter-03.wav",
+      "title": "The Wrong Signal",
+      "paragraphs": [
+        [{"id": "c1", "text": "Now imagine a crisis between two powerful countries.", "caption": "HYPOTHETICAL SCENARIO"}],
+        [
+          {"id": "c2", "text": "Their borders are tense."},
+          {"id": "c3", "text": "Military forces are on alert."},
+          {"id": "c4", "text": "News channels are reporting conflicting information."}
+        ],
+        [{"id": "c5", "text": "Then something goes wrong."}],
+        [
+          {"id": "c6", "text": "A digital system receives incomplete information."},
+          {"id": "c7", "text": "An automated analysis produces a misleading warning."},
+          {"id": "c8", "text": "A second system interprets the situation differently."}
+        ],
+        [{"id": "c9", "text": "And a human decision-maker must now decide what to believe."}],
+        [{"id": "c10", "text": "In a crisis, time matters."}],
+        [{"id": "c11", "text": "Leaders may feel pressure to respond before they understand what is happening."}],
+        [{"id": "c12", "text": "A false report, manipulated video or misleading digital signal could make an already dangerous situation even worse."}],
+        [{"id": "c13", "text": "AI can also generate convincing fake images, voices and videos.", "tts": "A.I. can also generate convincing fake images, voices and videos."}],
+        [{"id": "c14", "text": "Imagine a fabricated announcement spreading across millions of screens."}],
+        [
+          {"id": "c15", "text": "People react before the truth is confirmed."},
+          {"id": "c16", "text": "Governments demand explanations."},
+          {"id": "c17", "text": "Public pressure increases."}
+        ],
+        [{"id": "c18", "text": "And suddenly, a digital deception has become an international security problem."}],
+        [{"id": "c19", "text": "A war does not need to begin with a machine firing a weapon."}],
+        [{"id": "c20", "text": "It could begin with humans misunderstanding what a machine is telling them."}]
+      ]
+    },
+    {
+      "id": "ch4",
+      "file": "chapter-04.wav",
+      "title": "The Nuclear Question",
+      "paragraphs": [
+        [{"id": "d1", "text": "And then comes the most terrifying question."}],
+        [{"id": "d2", "text": "What happens when artificial intelligence enters a world where nuclear weapons still exist?"}],
+        [{"id": "d3", "text": "Nuclear decisions involve extraordinary consequences."}],
+        [{"id": "d4", "text": "They are not ordinary military decisions."}],
+        [{"id": "d5", "text": "They involve national survival, international stability and the lives of millions of people."}],
+        [{"id": "sipri1a", "text": "In June 2025, researchers at the Stockholm International Peace Research Institute examined how military AI could affect nuclear escalation risks.", "tts": "In June, twenty twenty-five, researchers at the Stockholm International Peace Research Institute examined how military A.I. could affect nuclear escalation risks.", "caption": "SIPRI · JUNE 2025"}],
+        [{"id": "sipri1b", "text": "Their analysis warned that if AI-generated recommendations come to dominate strategic assessments, the paths to nuclear escalation could become harder to see, and more prone to unintended consequences.", "tts": "Their analysis warned that if A.I.-generated recommendations come to dominate strategic assessments, the paths to nuclear escalation could become harder to see, and more prone to unintended consequences."}],
+        [{"id": "sipri2", "text": "In December 2026, SIPRI published further research on reducing nuclear escalation risks in the age of military AI.", "tts": "In December, twenty twenty-six, the institute published further research on reducing nuclear escalation risks in the age of military A.I.", "caption": "SIPRI · DECEMBER 2026"}],
+        [{"id": "d6", "text": "The concern is not that AI is secretly controlling every nuclear weapon.", "tts": "The concern is not that A.I. is secretly controlling every nuclear weapon."}],
+        [{"id": "d7", "text": "The concern is that AI-assisted intelligence, cyber operations and decision-support systems could make an already dangerous crisis harder to understand.", "tts": "The concern is that A.I.-assisted intelligence, cyber operations and decision-support systems could make an already dangerous crisis harder to understand."}],
+        [{"id": "d8", "text": "A machine may process information quickly."}],
+        [{"id": "d9", "text": "But speed is not the same as wisdom."}],
+        [{"id": "d10", "text": "And in a nuclear crisis, a misunderstanding could have consequences far beyond the screen."}]
+      ]
+    },
+    {
+      "id": "ch5",
+      "file": "chapter-05.wav",
+      "title": "The Global AI Power Race",
+      "paragraphs": [
+        [{"id": "e1", "text": "Artificial intelligence is not being developed by one country alone."}],
+        [{"id": "e2", "text": "Governments around the world are investing in advanced computing, robotics, satellites, cyber capabilities and military research."}],
+        [{"id": "e3", "text": "The United States, China, Russia and other major powers are all part of a changing technological landscape."}],
+        [{"id": "e4", "text": "But this is not just a competition to build smarter machines."}],
+        [{"id": "e5", "text": "It is also a competition over information, influence, security and strategic advantage."}],
+        [{"id": "e6", "text": "Imagine a digital globe."}],
+        [
+          {"id": "e7", "text": "Research centers light up."},
+          {"id": "e8", "text": "Data networks connect continents."},
+          {"id": "e9", "text": "Satellites move above oceans."},
+          {"id": "e10", "text": "Military research facilities expand."}
+        ],
+        [{"id": "e11", "text": "Every country wants to understand what its rivals can do."}],
+        [{"id": "e12", "text": "And when governments become uncertain about the intentions of others, suspicion can grow."}],
+        [{"id": "e13", "text": "One country's defensive technology may look threatening to another."}],
+        [{"id": "e14", "text": "This creates a dangerous cycle."}],
+        [
+          {"id": "e15", "text": "More uncertainty leads to more investment."},
+          {"id": "e16", "text": "More investment leads to more competition."}
+        ],
+        [{"id": "e17", "text": "And more competition can make international trust even harder to maintain."}]
+      ]
+    },
+    {
+      "id": "ch6",
+      "file": "chapter-06.wav",
+      "title": "Can Humans Stop It?",
+      "paragraphs": [
+        [{"id": "f1", "text": "But this future is not inevitable."}],
+        [{"id": "f2", "text": "Artificial intelligence can also help prevent conflict."}],
+        [{"id": "f3", "text": "It can analyze warning signs, identify misinformation, improve situational awareness and help decision-makers understand complex situations."}],
+        [{"id": "un", "text": "The United Nations has raised serious concerns about autonomous weapon systems, and has called for keeping them under human control and oversight.", "caption": "UNITED NATIONS · AUTONOMOUS WEAPONS"}],
+        [{"id": "icrc", "text": "The International Committee of the Red Cross has also warned about the risks of over-reliance on AI recommendations in armed conflict.", "tts": "The International Committee of the Red Cross has also warned about the risks of over-reliance on A.I. recommendations in armed conflict.", "caption": "ICRC · AI DECISION-SUPPORT"}],
+        [{"id": "f4", "text": "The solution is not simply to ban every computer from every military organization."}],
+        [{"id": "f5", "text": "The real challenge is deciding where machines can help, and where humans must remain responsible."}],
+        [{"id": "f6", "text": "High-risk decisions need meaningful human oversight."}],
+        [{"id": "f7", "text": "AI systems need testing, verification and clear limits.", "tts": "A.I. systems need testing, verification and clear limits."}],
+        [{"id": "f8", "text": "Countries need communication channels that remain open during crises."}],
+        [{"id": "f9", "text": "And governments must understand that an algorithm cannot take moral responsibility for a human life."}],
+        [{"id": "f10", "text": "Technology can provide information."}],
+        [{"id": "f11", "text": "But responsibility must remain with people."}]
+      ]
+    },
+    {
+      "id": "final",
+      "file": "final.wav",
+      "title": "The Final Warning",
+      "paragraphs": [
+        [{"id": "g1", "text": "So, could artificial intelligence start World War Three?"}],
+        [{"id": "g2", "text": "The honest answer is that nobody knows."}],
+        [{"id": "g3", "text": "AI does not need to become conscious to create serious risks.", "tts": "A.I. does not need to become conscious to create serious risks."}],
+        [{"id": "g4", "text": "It does not need emotions, hatred or ambition."}],
+        [{"id": "g5", "text": "A combination of flawed information, human overconfidence, automated systems and political tension could be enough to make a crisis more dangerous."}],
+        [{"id": "g6", "text": "But there is another possibility."}],
+        [{"id": "g7", "text": "The same technology that makes warfare more complex could help governments understand threats earlier, identify misinformation and prevent mistakes."}],
+        [{"id": "g8", "text": "The future is not decided by artificial intelligence alone."}],
+        [{"id": "g9", "text": "It will be shaped by the people who build it, the governments that deploy it and the rules that control it."}],
+        [{"id": "g10", "text": "Because the most important question is not whether machines will become smarter than humans."}],
+        [{"id": "g11", "text": "It is whether humans will remain wise enough to control the machines they create."}],
+        [{"id": "g12", "text": "The next world war is not inevitable."}],
+        [{"id": "g13", "text": "But the decisions we make about AI today may help determine how safe tomorrow becomes.", "tts": "But the decisions we make about A.I. today may help determine how safe tomorrow becomes."}],
+        [{"id": "g14", "text": "This is The Unknown Era."}],
+        [{"id": "g15", "text": "And the future is closer than we think."}]
+      ]
+    }
+  ]
+}

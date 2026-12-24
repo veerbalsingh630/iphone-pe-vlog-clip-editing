@@ -1,0 +1,6691 @@
+{
+ "voice": "am_michael",
+ "model": "kokoro-v1.0.onnx",
+ "voices": "voices-v1.0.bin",
+ "lang": "en-us",
+ "speed": 0.97,
+ "sampleRate": 24000,
+ "total": 600.0,
+ "transitionGap": 1.937,
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "The Hook",
+   "file": "ww3doc/audio/intro.wav",
+   "duration": 15.0,
+   "sentences": [
+    {
+     "id": "h1",
+     "text": "What if World War Three begins...",
+     "s": 1.7,
+     "e": 3.786,
+     "words": [
+      {
+       "w": "What",
+       "s": 1.771,
+       "e": 1.896
+      },
+      {
+       "w": "if",
+       "s": 1.946,
+       "e": 2.071
+      },
+      {
+       "w": "World",
+       "s": 2.146,
+       "e": 2.446
+      },
+      {
+       "w": "War",
+       "s": 2.496,
+       "e": 2.696
+      },
+      {
+       "w": "Three",
+       "s": 2.796,
+       "e": 3.071
+      },
+      {
+       "w": "begins...",
+       "s": 3.121,
+       "e": 3.792
+      }
+     ]
+    },
+    {
+     "id": "h2",
+     "text": "not because a president gives an order...",
+     "s": 4.75,
+     "e": 7.15,
+     "words": [
+      {
+       "w": "not",
+       "s": 4.852,
+       "e": 5.102
+      },
+      {
+       "w": "because",
+       "s": 5.152,
+       "e": 5.552
+      },
+      {
+       "w": "a",
+       "s": 5.602,
+       "e": 5.652
+      },
+      {
+       "w": "president",
+       "s": 5.727,
+       "e": 6.202
+      },
+      {
+       "w": "gives",
+       "s": 6.252,
+       "e": 6.477
+      },
+      {
+       "w": "an",
+       "s": 6.502,
+       "e": 6.602
+      },
+      {
+       "w": "order...",
+       "s": 6.702,
+       "e": 7.189
+      }
+     ]
+    },
+    {
+     "id": "h3",
+     "text": "but because an artificial intelligence makes one mistake?",
+     "s": 7.9,
+     "e": 11.518,
+     "words": [
+      {
+       "w": "but",
+       "s": 7.937,
+       "e": 8.037
+      },
+      {
+       "w": "because",
+       "s": 8.087,
+       "e": 8.437
+      },
+      {
+       "w": "an",
+       "s": 8.487,
+       "e": 8.662
+      },
+      {
+       "w": "artificial",
+       "s": 8.787,
+       "e": 9.487
+      },
+      {
+       "w": "intelligence",
+       "s": 9.537,
+       "e": 10.287
+      },
+      {
+       "w": "makes",
+       "s": 10.337,
+       "e": 10.587
+      },
+      {
+       "w": "one",
+       "s": 10.662,
+       "e": 10.862
+      },
+      {
+       "w": "mistake?",
+       "s": 10.912,
+       "e": 11.541
+      }
+     ]
+    }
+   ],
+   "start": 0.0
+  },
+  {
+   "id": "ch1",
+   "title": "A New Kind of Arms Race",
+   "file": "ww3doc/audio/chapter-01.wav",
+   "duration": 74.415,
+   "sentences": [
+    {
+     "id": "a1",
+     "text": "For centuries, wars were shaped by human decisions.",
+     "s": 0.35,
+     "e": 3.73,
+     "para": 0,
+     "words": [
+      {
+       "w": "For",
+       "s": 0.413,
+       "e": 0.513
+      },
+      {
+       "w": "centuries,",
+       "s": 0.588,
+       "e": 1.413
+      },
+      {
+       "w": "wars",
+       "s": 1.588,
+       "e": 1.963
+      },
+      {
+       "w": "were",
+       "s": 1.988,
+       "e": 2.088
+      },
+      {
+       "w": "shaped",
+       "s": 2.188,
+       "e": 2.488
+      },
+      {
+       "w": "by",
+       "s": 2.538,
+       "e": 2.688
+      },
+      {
+       "w": "human",
+       "s": 2.738,
+       "e": 3.013
+      },
+      {
+       "w": "decisions.",
+       "s": 3.063,
+       "e": 3.739
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "Generals studied maps.",
+     "s": 4.03,
+     "e": 5.573,
+     "para": 0,
+     "words": [
+      {
+       "w": "Generals",
+       "s": 4.134,
+       "e": 4.609
+      },
+      {
+       "w": "studied",
+       "s": 4.659,
+       "e": 5.009
+      },
+      {
+       "w": "maps.",
+       "s": 5.084,
+       "e": 5.622
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "Governments moved armies.",
+     "s": 5.873,
+     "e": 7.515,
+     "para": 0,
+     "words": [
+      {
+       "w": "Governments",
+       "s": 5.965,
+       "e": 6.515
+      },
+      {
+       "w": "moved",
+       "s": 6.59,
+       "e": 6.89
+      },
+      {
+       "w": "armies.",
+       "s": 6.965,
+       "e": 7.517
+      }
+     ]
+    },
+    {
+     "id": "a4",
+     "text": "Soldiers crossed borders.",
+     "s": 7.815,
+     "e": 9.451,
+     "para": 0,
+     "words": [
+      {
+       "w": "Soldiers",
+       "s": 7.942,
+       "e": 8.467
+      },
+      {
+       "w": "crossed",
+       "s": 8.517,
+       "e": 8.842
+      },
+      {
+       "w": "borders.",
+       "s": 8.892,
+       "e": 9.533
+      }
+     ]
+    },
+    {
+     "id": "a5",
+     "text": "And leaders decided when to fight, and when to stop.",
+     "s": 9.751,
+     "e": 13.027,
+     "para": 0,
+     "words": [
+      {
+       "w": "And",
+       "s": 9.83,
+       "e": 9.929
+      },
+      {
+       "w": "leaders",
+       "s": 9.979,
+       "e": 10.329
+      },
+      {
+       "w": "decided",
+       "s": 10.38,
+       "e": 10.929
+      },
+      {
+       "w": "when",
+       "s": 10.979,
+       "e": 11.129
+      },
+      {
+       "w": "to",
+       "s": 11.179,
+       "e": 11.254
+      },
+      {
+       "w": "fight,",
+       "s": 11.355,
+       "e": 11.904
+      },
+      {
+       "w": "and",
+       "s": 12.029,
+       "e": 12.105
+      },
+      {
+       "w": "when",
+       "s": 12.154,
+       "e": 12.329
+      },
+      {
+       "w": "to",
+       "s": 12.379,
+       "e": 12.455
+      },
+      {
+       "w": "stop.",
+       "s": 12.529,
+       "e": 13.109
+      }
+     ]
+    },
+    {
+     "id": "a6",
+     "text": "But warfare is entering a new era.",
+     "s": 13.627,
+     "e": 15.964,
+     "para": 1,
+     "words": [
+      {
+       "w": "But",
+       "s": 13.665,
+       "e": 13.765
+      },
+      {
+       "w": "warfare",
+       "s": 13.84,
+       "e": 14.439
+      },
+      {
+       "w": "is",
+       "s": 14.515,
+       "e": 14.64
+      },
+      {
+       "w": "entering",
+       "s": 14.715,
+       "e": 15.115
+      },
+      {
+       "w": "a",
+       "s": 15.165,
+       "e": 15.215
+      },
+      {
+       "w": "new",
+       "s": 15.289,
+       "e": 15.489
+      },
+      {
+       "w": "era.",
+       "s": 15.565,
+       "e": 15.97
+      }
+     ]
+    },
+    {
+     "id": "a7",
+     "text": "Today, artificial intelligence can analyze enormous amounts of information, recognize patterns, process intelligence and support military decision-making.",
+     "s": 16.684,
+     "e": 27.911,
+     "para": 2,
+     "words": [
+      {
+       "w": "Today,",
+       "s": 16.745,
+       "e": 17.32
+      },
+      {
+       "w": "artificial",
+       "s": 17.47,
+       "e": 18.095
+      },
+      {
+       "w": "intelligence",
+       "s": 18.145,
+       "e": 18.82
+      },
+      {
+       "w": "can",
+       "s": 18.87,
+       "e": 19.02
+      },
+      {
+       "w": "analyze",
+       "s": 19.12,
+       "e": 19.745
+      },
+      {
+       "w": "enormous",
+       "s": 19.845,
+       "e": 20.395
+      },
+      {
+       "w": "amounts",
+       "s": 20.445,
+       "e": 20.92
+      },
+      {
+       "w": "of",
+       "s": 20.945,
+       "e": 20.995
+      },
+      {
+       "w": "information,",
+       "s": 21.02,
+       "e": 22.145
+      },
+      {
+       "w": "recognize",
+       "s": 22.32,
+       "e": 22.92
+      },
+      {
+       "w": "patterns,",
+       "s": 22.995,
+       "e": 23.92
+      },
+      {
+       "w": "process",
+       "s": 24.095,
+       "e": 24.57
+      },
+      {
+       "w": "intelligence",
+       "s": 24.62,
+       "e": 25.67
+      },
+      {
+       "w": "and",
+       "s": 25.77,
+       "e": 25.845
+      },
+      {
+       "w": "support",
+       "s": 25.92,
+       "e": 26.32
+      },
+      {
+       "w": "military",
+       "s": 26.395,
+       "e": 26.945
+      },
+      {
+       "w": "decision-making.",
+       "s": 26.995,
+       "e": 27.943
+      }
+     ]
+    },
+    {
+     "id": "a8",
+     "text": "Imagine a world where satellites observe the planet, computers analyze information, and military command centers receive thousands of signals every second.",
+     "s": 28.511,
+     "e": 39.526,
+     "para": 3,
+     "words": [
+      {
+       "w": "Imagine",
+       "s": 28.579,
+       "e": 29.054
+      },
+      {
+       "w": "a",
+       "s": 29.104,
+       "e": 29.154
+      },
+      {
+       "w": "world",
+       "s": 29.229,
+       "e": 29.629
+      },
+      {
+       "w": "where",
+       "s": 29.679,
+       "e": 29.829
+      },
+      {
+       "w": "satellites",
+       "s": 29.929,
+       "e": 30.529
+      },
+      {
+       "w": "observe",
+       "s": 30.579,
+       "e": 31.029
+      },
+      {
+       "w": "the",
+       "s": 31.054,
+       "e": 31.104
+      },
+      {
+       "w": "planet,",
+       "s": 31.179,
+       "e": 31.979
+      },
+      {
+       "w": "computers",
+       "s": 32.129,
+       "e": 32.779
+      },
+      {
+       "w": "analyze",
+       "s": 32.879,
+       "e": 33.429
+      },
+      {
+       "w": "information,",
+       "s": 33.479,
+       "e": 34.629
+      },
+      {
+       "w": "and",
+       "s": 34.804,
+       "e": 34.879
+      },
+      {
+       "w": "military",
+       "s": 34.954,
+       "e": 35.504
+      },
+      {
+       "w": "command",
+       "s": 35.554,
+       "e": 35.954
+      },
+      {
+       "w": "centers",
+       "s": 36.004,
+       "e": 36.704
+      },
+      {
+       "w": "receive",
+       "s": 36.779,
+       "e": 37.229
+      },
+      {
+       "w": "thousands",
+       "s": 37.329,
+       "e": 37.904
+      },
+      {
+       "w": "of",
+       "s": 37.929,
+       "e": 38.004
+      },
+      {
+       "w": "signals",
+       "s": 38.104,
+       "e": 38.604
+      },
+      {
+       "w": "every",
+       "s": 38.679,
+       "e": 38.954
+      },
+      {
+       "w": "second.",
+       "s": 39.054,
+       "e": 39.538
+      }
+     ]
+    },
+    {
+     "id": "a9",
+     "text": "Across the oceans, naval ships patrol the water.",
+     "s": 40.126,
+     "e": 43.492,
+     "para": 4,
+     "words": [
+      {
+       "w": "Across",
+       "s": 40.194,
+       "e": 40.519
+      },
+      {
+       "w": "the",
+       "s": 40.569,
+       "e": 40.669
+      },
+      {
+       "w": "oceans,",
+       "s": 40.719,
+       "e": 41.494
+      },
+      {
+       "w": "naval",
+       "s": 41.669,
+       "e": 42.019
+      },
+      {
+       "w": "ships",
+       "s": 42.094,
+       "e": 42.344
+      },
+      {
+       "w": "patrol",
+       "s": 42.394,
+       "e": 42.869
+      },
+      {
+       "w": "the",
+       "s": 42.919,
+       "e": 42.994
+      },
+      {
+       "w": "water.",
+       "s": 43.069,
+       "e": 43.541
+      }
+     ]
+    },
+    {
+     "id": "a10",
+     "text": "Aircraft move through the skies.",
+     "s": 43.792,
+     "e": 45.639,
+     "para": 4,
+     "words": [
+      {
+       "w": "Aircraft",
+       "s": 43.856,
+       "e": 44.381
+      },
+      {
+       "w": "move",
+       "s": 44.456,
+       "e": 44.681
+      },
+      {
+       "w": "through",
+       "s": 44.731,
+       "e": 44.856
+      },
+      {
+       "w": "the",
+       "s": 44.881,
+       "e": 44.931
+      },
+      {
+       "w": "skies.",
+       "s": 44.981,
+       "e": 45.728
+      }
+     ]
+    },
+    {
+     "id": "a11",
+     "text": "Military vehicles travel across vast landscapes.",
+     "s": 45.939,
+     "e": 49.205,
+     "para": 4,
+     "words": [
+      {
+       "w": "Military",
+       "s": 46.032,
+       "e": 46.507
+      },
+      {
+       "w": "vehicles",
+       "s": 46.557,
+       "e": 47.107
+      },
+      {
+       "w": "travel",
+       "s": 47.182,
+       "e": 47.532
+      },
+      {
+       "w": "across",
+       "s": 47.582,
+       "e": 47.932
+      },
+      {
+       "w": "vast",
+       "s": 48.007,
+       "e": 48.357
+      },
+      {
+       "w": "landscapes.",
+       "s": 48.407,
+       "e": 49.201
+      }
+     ]
+    },
+    {
+     "id": "a12",
+     "text": "And behind many of these systems, software is becoming increasingly important.",
+     "s": 49.925,
+     "e": 55.022,
+     "para": 5,
+     "words": [
+      {
+       "w": "And",
+       "s": 49.99,
+       "e": 50.065
+      },
+      {
+       "w": "behind",
+       "s": 50.09,
+       "e": 50.49
+      },
+      {
+       "w": "many",
+       "s": 50.54,
+       "e": 50.79
+      },
+      {
+       "w": "of",
+       "s": 50.79,
+       "e": 50.915
+      },
+      {
+       "w": "these",
+       "s": 50.965,
+       "e": 51.14
+      },
+      {
+       "w": "systems,",
+       "s": 51.19,
+       "e": 52.015
+      },
+      {
+       "w": "software",
+       "s": 52.215,
+       "e": 52.815
+      },
+      {
+       "w": "is",
+       "s": 52.865,
+       "e": 52.965
+      },
+      {
+       "w": "becoming",
+       "s": 53.015,
+       "e": 53.465
+      },
+      {
+       "w": "increasingly",
+       "s": 53.54,
+       "e": 54.315
+      },
+      {
+       "w": "important.",
+       "s": 54.39,
+       "e": 55.062
+      }
+     ]
+    },
+    {
+     "id": "a13",
+     "text": "This is not science fiction.",
+     "s": 55.622,
+     "e": 57.251,
+     "para": 6,
+     "words": [
+      {
+       "w": "This",
+       "s": 55.703,
+       "e": 55.878
+      },
+      {
+       "w": "is",
+       "s": 55.928,
+       "e": 56.028
+      },
+      {
+       "w": "not",
+       "s": 56.078,
+       "e": 56.303
+      },
+      {
+       "w": "science",
+       "s": 56.378,
+       "e": 56.753
+      },
+      {
+       "w": "fiction.",
+       "s": 56.803,
+       "e": 57.45
+      }
+     ]
+    },
+    {
+     "id": "a14",
+     "text": "AI is already influencing the way military organizations process information.",
+     "s": 57.551,
+     "e": 63.159,
+     "para": 6,
+     "words": [
+      {
+       "w": "AI",
+       "s": 57.608,
+       "e": 58.333
+      },
+      {
+       "w": "is",
+       "s": 58.408,
+       "e": 58.508
+      },
+      {
+       "w": "already",
+       "s": 58.608,
+       "e": 58.958
+      },
+      {
+       "w": "influencing",
+       "s": 59.033,
+       "e": 59.858
+      },
+      {
+       "w": "the",
+       "s": 59.908,
+       "e": 59.983
+      },
+      {
+       "w": "way",
+       "s": 60.033,
+       "e": 60.208
+      },
+      {
+       "w": "military",
+       "s": 60.283,
+       "e": 60.858
+      },
+      {
+       "w": "organizations",
+       "s": 60.933,
+       "e": 61.833
+      },
+      {
+       "w": "process",
+       "s": 61.908,
+       "e": 62.433
+      },
+      {
+       "w": "information.",
+       "s": 62.483,
+       "e": 63.235
+      }
+     ]
+    },
+    {
+     "id": "a15",
+     "text": "The real question is not whether technology will change warfare.",
+     "s": 63.759,
+     "e": 68.103,
+     "para": 7,
+     "words": [
+      {
+       "w": "The",
+       "s": 63.805,
+       "e": 63.905
+      },
+      {
+       "w": "real",
+       "s": 63.98,
+       "e": 64.28
+      },
+      {
+       "w": "question",
+       "s": 64.33,
+       "e": 65.13
+      },
+      {
+       "w": "is",
+       "s": 65.255,
+       "e": 65.355
+      },
+      {
+       "w": "not",
+       "s": 65.43,
+       "e": 65.705
+      },
+      {
+       "w": "whether",
+       "s": 65.755,
+       "e": 65.98
+      },
+      {
+       "w": "technology",
+       "s": 66.055,
+       "e": 66.83
+      },
+      {
+       "w": "will",
+       "s": 66.88,
+       "e": 67.005
+      },
+      {
+       "w": "change",
+       "s": 67.08,
+       "e": 67.455
+      },
+      {
+       "w": "warfare.",
+       "s": 67.53,
+       "e": 68.133
+      }
+     ]
+    },
+    {
+     "id": "a16",
+     "text": "It is whether humans will remain fully in control of the decisions that matter most.",
+     "s": 68.703,
+     "e": 73.965,
+     "para": 8,
+     "words": [
+      {
+       "w": "It",
+       "s": 68.757,
+       "e": 68.882
+      },
+      {
+       "w": "is",
+       "s": 68.932,
+       "e": 69.032
+      },
+      {
+       "w": "whether",
+       "s": 69.082,
+       "e": 69.307
+      },
+      {
+       "w": "humans",
+       "s": 69.382,
+       "e": 69.782
+      },
+      {
+       "w": "will",
+       "s": 69.832,
+       "e": 69.957
+      },
+      {
+       "w": "remain",
+       "s": 70.007,
+       "e": 70.382
+      },
+      {
+       "w": "fully",
+       "s": 70.507,
+       "e": 71.157
+      },
+      {
+       "w": "in",
+       "s": 71.232,
+       "e": 71.332
+      },
+      {
+       "w": "control",
+       "s": 71.382,
+       "e": 71.882
+      },
+      {
+       "w": "of",
+       "s": 71.932,
+       "e": 72.007
+      },
+      {
+       "w": "the",
+       "s": 72.007,
+       "e": 72.082
+      },
+      {
+       "w": "decisions",
+       "s": 72.132,
+       "e": 72.832
+      },
+      {
+       "w": "that",
+       "s": 72.882,
+       "e": 73.032
+      },
+      {
+       "w": "matter",
+       "s": 73.082,
+       "e": 73.382
+      },
+      {
+       "w": "most.",
+       "s": 73.457,
+       "e": 73.956
+      }
+     ]
+    }
+   ],
+   "start": 16.937
+  },
+  {
+   "id": "ch2",
+   "title": "When Machines Help Make War Decisions",
+   "file": "ww3doc/audio/chapter-02.wav",
+   "duration": 78.638,
+   "sentences": [
+    {
+     "id": "b1",
+     "text": "Modern military organizations face a massive information problem.",
+     "s": 0.35,
+     "e": 5.315,
+     "para": 0,
+     "words": [
+      {
+       "w": "Modern",
+       "s": 0.463,
+       "e": 0.838
+      },
+      {
+       "w": "military",
+       "s": 0.913,
+       "e": 1.438
+      },
+      {
+       "w": "organizations",
+       "s": 1.488,
+       "e": 2.713
+      },
+      {
+       "w": "face",
+       "s": 2.863,
+       "e": 3.388
+      },
+      {
+       "w": "a",
+       "s": 3.488,
+       "e": 3.538
+      },
+      {
+       "w": "massive",
+       "s": 3.638,
+       "e": 4.113
+      },
+      {
+       "w": "information",
+       "s": 4.138,
+       "e": 4.788
+      },
+      {
+       "w": "problem.",
+       "s": 4.838,
+       "e": 5.357
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "Satellites collect images.",
+     "s": 5.915,
+     "e": 7.75,
+     "para": 1,
+     "words": [
+      {
+       "w": "Satellites",
+       "s": 6.042,
+       "e": 6.617
+      },
+      {
+       "w": "collect",
+       "s": 6.667,
+       "e": 7.017
+      },
+      {
+       "w": "images.",
+       "s": 7.067,
+       "e": 7.803
+      }
+     ]
+    },
+    {
+     "id": "b3",
+     "text": "Sensors generate data.",
+     "s": 8.05,
+     "e": 9.769,
+     "para": 1,
+     "words": [
+      {
+       "w": "Sensors",
+       "s": 8.177,
+       "e": 8.727
+      },
+      {
+       "w": "generate",
+       "s": 8.802,
+       "e": 9.327
+      },
+      {
+       "w": "data.",
+       "s": 9.377,
+       "e": 9.789
+      }
+     ]
+    },
+    {
+     "id": "b4",
+     "text": "Intelligence agencies receive reports.",
+     "s": 10.069,
+     "e": 12.926,
+     "para": 1,
+     "words": [
+      {
+       "w": "Intelligence",
+       "s": 10.148,
+       "e": 10.748
+      },
+      {
+       "w": "agencies",
+       "s": 10.798,
+       "e": 11.698
+      },
+      {
+       "w": "receive",
+       "s": 11.773,
+       "e": 12.198
+      },
+      {
+       "w": "reports.",
+       "s": 12.248,
+       "e": 12.915
+      }
+     ]
+    },
+    {
+     "id": "b5",
+     "text": "News spreads across the internet.",
+     "s": 13.226,
+     "e": 15.093,
+     "para": 1,
+     "words": [
+      {
+       "w": "News",
+       "s": 13.341,
+       "e": 13.666
+      },
+      {
+       "w": "spreads",
+       "s": 13.741,
+       "e": 14.091
+      },
+      {
+       "w": "across",
+       "s": 14.141,
+       "e": 14.441
+      },
+      {
+       "w": "the",
+       "s": 14.491,
+       "e": 14.591
+      },
+      {
+       "w": "internet.",
+       "s": 14.641,
+       "e": 15.231
+      }
+     ]
+    },
+    {
+     "id": "b6",
+     "text": "No human can analyze everything instantly.",
+     "s": 15.813,
+     "e": 18.722,
+     "para": 2,
+     "words": [
+      {
+       "w": "No",
+       "s": 15.906,
+       "e": 16.106
+      },
+      {
+       "w": "human",
+       "s": 16.181,
+       "e": 16.506
+      },
+      {
+       "w": "can",
+       "s": 16.556,
+       "e": 16.706
+      },
+      {
+       "w": "analyze",
+       "s": 16.806,
+       "e": 17.406
+      },
+      {
+       "w": "everything",
+       "s": 17.506,
+       "e": 18.006
+      },
+      {
+       "w": "instantly.",
+       "s": 18.081,
+       "e": 18.734
+      }
+     ]
+    },
+    {
+     "id": "b7",
+     "text": "This is where AI becomes attractive.",
+     "s": 19.442,
+     "e": 21.758,
+     "para": 3,
+     "words": [
+      {
+       "w": "This",
+       "s": 19.51,
+       "e": 19.66
+      },
+      {
+       "w": "is",
+       "s": 19.71,
+       "e": 19.81
+      },
+      {
+       "w": "where",
+       "s": 19.86,
+       "e": 20.085
+      },
+      {
+       "w": "AI",
+       "s": 20.185,
+       "e": 20.685
+      },
+      {
+       "w": "becomes",
+       "s": 20.735,
+       "e": 21.035
+      },
+      {
+       "w": "attractive.",
+       "s": 21.06,
+       "e": 21.94
+      }
+     ]
+    },
+    {
+     "id": "b8",
+     "text": "An AI system can process information, identify patterns and present recommendations to human decision-makers.",
+     "s": 22.478,
+     "e": 30.55,
+     "para": 4,
+     "words": [
+      {
+       "w": "An",
+       "s": 22.543,
+       "e": 22.668
+      },
+      {
+       "w": "AI",
+       "s": 22.768,
+       "e": 23.318
+      },
+      {
+       "w": "system",
+       "s": 23.393,
+       "e": 23.818
+      },
+      {
+       "w": "can",
+       "s": 23.868,
+       "e": 24.018
+      },
+      {
+       "w": "process",
+       "s": 24.068,
+       "e": 24.468
+      },
+      {
+       "w": "information,",
+       "s": 24.518,
+       "e": 25.593
+      },
+      {
+       "w": "identify",
+       "s": 25.768,
+       "e": 26.393
+      },
+      {
+       "w": "patterns",
+       "s": 26.468,
+       "e": 27.318
+      },
+      {
+       "w": "and",
+       "s": 27.418,
+       "e": 27.493
+      },
+      {
+       "w": "present",
+       "s": 27.568,
+       "e": 27.893
+      },
+      {
+       "w": "recommendations",
+       "s": 27.943,
+       "e": 28.868
+      },
+      {
+       "w": "to",
+       "s": 28.918,
+       "e": 28.993
+      },
+      {
+       "w": "human",
+       "s": 29.068,
+       "e": 29.418
+      },
+      {
+       "w": "decision-makers.",
+       "s": 29.468,
+       "e": 30.538
+      }
+     ]
+    },
+    {
+     "id": "b9",
+     "text": "But there is a dangerous psychological trap.",
+     "s": 31.15,
+     "e": 33.853,
+     "para": 5,
+     "words": [
+      {
+       "w": "But",
+       "s": 31.183,
+       "e": 31.284
+      },
+      {
+       "w": "there",
+       "s": 31.334,
+       "e": 31.484
+      },
+      {
+       "w": "is",
+       "s": 31.534,
+       "e": 31.634
+      },
+      {
+       "w": "a",
+       "s": 31.684,
+       "e": 31.758
+      },
+      {
+       "w": "dangerous",
+       "s": 31.884,
+       "e": 32.484
+      },
+      {
+       "w": "psychological",
+       "s": 32.558,
+       "e": 33.334
+      },
+      {
+       "w": "trap.",
+       "s": 33.408,
+       "e": 33.937
+      }
+     ]
+    },
+    {
+     "id": "b10",
+     "text": "It is called automation bias.",
+     "s": 34.573,
+     "e": 36.552,
+     "caption": "AUTOMATION BIAS",
+     "para": 6,
+     "words": [
+      {
+       "w": "It",
+       "s": 34.638,
+       "e": 34.713
+      },
+      {
+       "w": "is",
+       "s": 34.763,
+       "e": 34.863
+      },
+      {
+       "w": "called",
+       "s": 34.913,
+       "e": 35.213
+      },
+      {
+       "w": "automation",
+       "s": 35.288,
+       "e": 35.938
+      },
+      {
+       "w": "bias.",
+       "s": 36.013,
+       "e": 36.637
+      }
+     ]
+    },
+    {
+     "id": "b11",
+     "text": "When people see a computer-generated recommendation, they may begin trusting it more than their own judgment.",
+     "s": 37.272,
+     "e": 44.138,
+     "para": 7,
+     "words": [
+      {
+       "w": "When",
+       "s": 37.319,
+       "e": 37.419
+      },
+      {
+       "w": "people",
+       "s": 37.469,
+       "e": 37.794
+      },
+      {
+       "w": "see",
+       "s": 37.894,
+       "e": 38.094
+      },
+      {
+       "w": "a",
+       "s": 38.144,
+       "e": 38.194
+      },
+      {
+       "w": "computer-generated",
+       "s": 38.244,
+       "e": 39.494
+      },
+      {
+       "w": "recommendation,",
+       "s": 39.544,
+       "e": 40.769
+      },
+      {
+       "w": "they",
+       "s": 40.919,
+       "e": 41.069
+      },
+      {
+       "w": "may",
+       "s": 41.119,
+       "e": 41.294
+      },
+      {
+       "w": "begin",
+       "s": 41.344,
+       "e": 41.669
+      },
+      {
+       "w": "trusting",
+       "s": 41.744,
+       "e": 42.194
+      },
+      {
+       "w": "it",
+       "s": 42.244,
+       "e": 42.369
+      },
+      {
+       "w": "more",
+       "s": 42.469,
+       "e": 42.744
+      },
+      {
+       "w": "than",
+       "s": 42.794,
+       "e": 42.894
+      },
+      {
+       "w": "their",
+       "s": 42.944,
+       "e": 43.094
+      },
+      {
+       "w": "own",
+       "s": 43.169,
+       "e": 43.419
+      },
+      {
+       "w": "judgment.",
+       "s": 43.469,
+       "e": 44.058
+      }
+     ]
+    },
+    {
+     "id": "b12",
+     "text": "Imagine a commander looking at a digital map.",
+     "s": 44.738,
+     "e": 47.661,
+     "para": 8,
+     "words": [
+      {
+       "w": "Imagine",
+       "s": 44.814,
+       "e": 45.314
+      },
+      {
+       "w": "a",
+       "s": 45.364,
+       "e": 45.414
+      },
+      {
+       "w": "commander",
+       "s": 45.464,
+       "e": 46.239
+      },
+      {
+       "w": "looking",
+       "s": 46.339,
+       "e": 46.639
+      },
+      {
+       "w": "at",
+       "s": 46.689,
+       "e": 46.764
+      },
+      {
+       "w": "a",
+       "s": 46.764,
+       "e": 46.839
+      },
+      {
+       "w": "digital",
+       "s": 46.889,
+       "e": 47.239
+      },
+      {
+       "w": "map.",
+       "s": 47.289,
+       "e": 47.667
+      }
+     ]
+    },
+    {
+     "id": "b13",
+     "text": "The system highlights a possible threat.",
+     "s": 48.261,
+     "e": 50.56,
+     "para": 9,
+     "words": [
+      {
+       "w": "The",
+       "s": 48.33,
+       "e": 48.405
+      },
+      {
+       "w": "system",
+       "s": 48.48,
+       "e": 48.905
+      },
+      {
+       "w": "highlights",
+       "s": 48.98,
+       "e": 49.48
+      },
+      {
+       "w": "a",
+       "s": 49.53,
+       "e": 49.58
+      },
+      {
+       "w": "possible",
+       "s": 49.655,
+       "e": 50.155
+      },
+      {
+       "w": "threat.",
+       "s": 50.255,
+       "e": 50.675
+      }
+     ]
+    },
+    {
+     "id": "b14",
+     "text": "But the information is incomplete.",
+     "s": 51.28,
+     "e": 53.516,
+     "para": 10,
+     "words": [
+      {
+       "w": "But",
+       "s": 51.313,
+       "e": 51.413
+      },
+      {
+       "w": "the",
+       "s": 51.438,
+       "e": 51.488
+      },
+      {
+       "w": "information",
+       "s": 51.513,
+       "e": 52.238
+      },
+      {
+       "w": "is",
+       "s": 52.313,
+       "e": 52.588
+      },
+      {
+       "w": "incomplete.",
+       "s": 52.713,
+       "e": 53.686
+      }
+     ]
+    },
+    {
+     "id": "b15",
+     "text": "The map cannot explain everything happening on the ground.",
+     "s": 54.116,
+     "e": 57.359,
+     "para": 11,
+     "words": [
+      {
+       "w": "The",
+       "s": 54.164,
+       "e": 54.239
+      },
+      {
+       "w": "map",
+       "s": 54.289,
+       "e": 54.564
+      },
+      {
+       "w": "cannot",
+       "s": 54.614,
+       "e": 54.889
+      },
+      {
+       "w": "explain",
+       "s": 54.939,
+       "e": 55.514
+      },
+      {
+       "w": "everything",
+       "s": 55.589,
+       "e": 56.039
+      },
+      {
+       "w": "happening",
+       "s": 56.114,
+       "e": 56.539
+      },
+      {
+       "w": "on",
+       "s": 56.589,
+       "e": 56.664
+      },
+      {
+       "w": "the",
+       "s": 56.664,
+       "e": 56.739
+      },
+      {
+       "w": "ground.",
+       "s": 56.789,
+       "e": 57.362
+      }
+     ]
+    },
+    {
+     "id": "b16",
+     "text": "It cannot fully understand fear, confusion, civilian movement or political intentions.",
+     "s": 57.659,
+     "e": 63.827,
+     "para": 11,
+     "words": [
+      {
+       "w": "It",
+       "s": 57.725,
+       "e": 57.8
+      },
+      {
+       "w": "cannot",
+       "s": 57.85,
+       "e": 58.225
+      },
+      {
+       "w": "fully",
+       "s": 58.325,
+       "e": 58.6
+      },
+      {
+       "w": "understand",
+       "s": 58.65,
+       "e": 59.325
+      },
+      {
+       "w": "fear,",
+       "s": 59.45,
+       "e": 60.025
+      },
+      {
+       "w": "confusion,",
+       "s": 60.175,
+       "e": 61.1
+      },
+      {
+       "w": "civilian",
+       "s": 61.25,
+       "e": 61.775
+      },
+      {
+       "w": "movement",
+       "s": 61.825,
+       "e": 62.325
+      },
+      {
+       "w": "or",
+       "s": 62.4,
+       "e": 62.525
+      },
+      {
+       "w": "political",
+       "s": 62.575,
+       "e": 63.025
+      },
+      {
+       "w": "intentions.",
+       "s": 63.075,
+       "e": 63.82
+      }
+     ]
+    },
+    {
+     "id": "b17",
+     "text": "And if humans stop questioning the machine, a recommendation can begin to look like a fact.",
+     "s": 64.427,
+     "e": 69.986,
+     "para": 12,
+     "words": [
+      {
+       "w": "And",
+       "s": 64.504,
+       "e": 64.579
+      },
+      {
+       "w": "if",
+       "s": 64.629,
+       "e": 64.729
+      },
+      {
+       "w": "humans",
+       "s": 64.804,
+       "e": 65.179
+      },
+      {
+       "w": "stop",
+       "s": 65.229,
+       "e": 65.554
+      },
+      {
+       "w": "questioning",
+       "s": 65.604,
+       "e": 66.079
+      },
+      {
+       "w": "the",
+       "s": 66.104,
+       "e": 66.154
+      },
+      {
+       "w": "machine,",
+       "s": 66.204,
+       "e": 67.079
+      },
+      {
+       "w": "a",
+       "s": 67.254,
+       "e": 67.304
+      },
+      {
+       "w": "recommendation",
+       "s": 67.379,
+       "e": 68.279
+      },
+      {
+       "w": "can",
+       "s": 68.329,
+       "e": 68.454
+      },
+      {
+       "w": "begin",
+       "s": 68.504,
+       "e": 68.829
+      },
+      {
+       "w": "to",
+       "s": 68.879,
+       "e": 68.954
+      },
+      {
+       "w": "look",
+       "s": 69.004,
+       "e": 69.179
+      },
+      {
+       "w": "like",
+       "s": 69.204,
+       "e": 69.354
+      },
+      {
+       "w": "a",
+       "s": 69.379,
+       "e": 69.429
+      },
+      {
+       "w": "fact.",
+       "s": 69.529,
+       "e": 69.981
+      }
+     ]
+    },
+    {
+     "id": "b18",
+     "text": "The danger is not simply that AI can make mistakes.",
+     "s": 70.586,
+     "e": 74.213,
+     "para": 13,
+     "words": [
+      {
+       "w": "The",
+       "s": 70.649,
+       "e": 70.724
+      },
+      {
+       "w": "danger",
+       "s": 70.774,
+       "e": 71.249
+      },
+      {
+       "w": "is",
+       "s": 71.324,
+       "e": 71.424
+      },
+      {
+       "w": "not",
+       "s": 71.474,
+       "e": 71.699
+      },
+      {
+       "w": "simply",
+       "s": 71.774,
+       "e": 72.324
+      },
+      {
+       "w": "that",
+       "s": 72.399,
+       "e": 72.524
+      },
+      {
+       "w": "AI",
+       "s": 72.599,
+       "e": 73.099
+      },
+      {
+       "w": "can",
+       "s": 73.149,
+       "e": 73.224
+      },
+      {
+       "w": "make",
+       "s": 73.274,
+       "e": 73.449
+      },
+      {
+       "w": "mistakes.",
+       "s": 73.499,
+       "e": 74.231
+      }
+     ]
+    },
+    {
+     "id": "b19",
+     "text": "The danger is that humans may believe those mistakes.",
+     "s": 74.813,
+     "e": 78.188,
+     "para": 14,
+     "words": [
+      {
+       "w": "The",
+       "s": 74.871,
+       "e": 74.946
+      },
+      {
+       "w": "danger",
+       "s": 75.021,
+       "e": 75.621
+      },
+      {
+       "w": "is",
+       "s": 75.696,
+       "e": 75.796
+      },
+      {
+       "w": "that",
+       "s": 75.846,
+       "e": 76.021
+      },
+      {
+       "w": "humans",
+       "s": 76.121,
+       "e": 76.521
+      },
+      {
+       "w": "may",
+       "s": 76.571,
+       "e": 76.721
+      },
+      {
+       "w": "believe",
+       "s": 76.771,
+       "e": 77.146
+      },
+      {
+       "w": "those",
+       "s": 77.196,
+       "e": 77.446
+      },
+      {
+       "w": "mistakes.",
+       "s": 77.496,
+       "e": 78.197
+      }
+     ]
+    }
+   ],
+   "start": 93.288
+  },
+  {
+   "id": "ch3",
+   "title": "The Wrong Signal",
+   "file": "ww3doc/audio/chapter-03.wav",
+   "duration": 82.617,
+   "sentences": [
+    {
+     "id": "c1",
+     "text": "Now imagine a crisis between two powerful countries.",
+     "s": 0.35,
+     "e": 3.923,
+     "caption": "HYPOTHETICAL SCENARIO",
+     "para": 0,
+     "words": [
+      {
+       "w": "Now",
+       "s": 0.445,
+       "e": 0.745
+      },
+      {
+       "w": "imagine",
+       "s": 0.795,
+       "e": 1.22
+      },
+      {
+       "w": "a",
+       "s": 1.27,
+       "e": 1.32
+      },
+      {
+       "w": "crisis",
+       "s": 1.395,
+       "e": 2.045
+      },
+      {
+       "w": "between",
+       "s": 2.095,
+       "e": 2.395
+      },
+      {
+       "w": "two",
+       "s": 2.47,
+       "e": 2.67
+      },
+      {
+       "w": "powerful",
+       "s": 2.745,
+       "e": 3.245
+      },
+      {
+       "w": "countries.",
+       "s": 3.295,
+       "e": 3.935
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "text": "Their borders are tense.",
+     "s": 4.523,
+     "e": 6.006,
+     "para": 1,
+     "words": [
+      {
+       "w": "Their",
+       "s": 4.592,
+       "e": 4.742
+      },
+      {
+       "w": "borders",
+       "s": 4.817,
+       "e": 5.242
+      },
+      {
+       "w": "are",
+       "s": 5.292,
+       "e": 5.392
+      },
+      {
+       "w": "tense.",
+       "s": 5.467,
+       "e": 6.041
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "text": "Military forces are on alert.",
+     "s": 6.306,
+     "e": 8.507,
+     "para": 1,
+     "words": [
+      {
+       "w": "Military",
+       "s": 6.404,
+       "e": 6.904
+      },
+      {
+       "w": "forces",
+       "s": 6.979,
+       "e": 7.529
+      },
+      {
+       "w": "are",
+       "s": 7.604,
+       "e": 7.754
+      },
+      {
+       "w": "on",
+       "s": 7.804,
+       "e": 7.979
+      },
+      {
+       "w": "alert.",
+       "s": 8.029,
+       "e": 8.57
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "text": "News channels are reporting conflicting information.",
+     "s": 8.807,
+     "e": 12.201,
+     "para": 1,
+     "words": [
+      {
+       "w": "News",
+       "s": 8.91,
+       "e": 9.234
+      },
+      {
+       "w": "channels",
+       "s": 9.284,
+       "e": 9.81
+      },
+      {
+       "w": "are",
+       "s": 9.884,
+       "e": 10.16
+      },
+      {
+       "w": "reporting",
+       "s": 10.234,
+       "e": 10.784
+      },
+      {
+       "w": "conflicting",
+       "s": 10.834,
+       "e": 11.434
+      },
+      {
+       "w": "information.",
+       "s": 11.459,
+       "e": 12.25
+      }
+     ]
+    },
+    {
+     "id": "c5",
+     "text": "Then something goes wrong.",
+     "s": 12.921,
+     "e": 14.432,
+     "para": 2,
+     "words": [
+      {
+       "w": "Then",
+       "s": 12.991,
+       "e": 13.191
+      },
+      {
+       "w": "something",
+       "s": 13.266,
+       "e": 13.641
+      },
+      {
+       "w": "goes",
+       "s": 13.691,
+       "e": 13.916
+      },
+      {
+       "w": "wrong.",
+       "s": 13.991,
+       "e": 14.504
+      }
+     ]
+    },
+    {
+     "id": "c6",
+     "text": "A digital system receives incomplete information.",
+     "s": 15.032,
+     "e": 18.457,
+     "para": 3,
+     "words": [
+      {
+       "w": "A",
+       "s": 15.109,
+       "e": 15.159
+      },
+      {
+       "w": "digital",
+       "s": 15.234,
+       "e": 15.659
+      },
+      {
+       "w": "system",
+       "s": 15.734,
+       "e": 16.309
+      },
+      {
+       "w": "receives",
+       "s": 16.384,
+       "e": 16.934
+      },
+      {
+       "w": "incomplete",
+       "s": 17.034,
+       "e": 17.709
+      },
+      {
+       "w": "information.",
+       "s": 17.734,
+       "e": 18.517
+      }
+     ]
+    },
+    {
+     "id": "c7",
+     "text": "An automated analysis produces a misleading warning.",
+     "s": 18.757,
+     "e": 22.277,
+     "para": 3,
+     "words": [
+      {
+       "w": "An",
+       "s": 18.823,
+       "e": 18.923
+      },
+      {
+       "w": "automated",
+       "s": 19.023,
+       "e": 19.597
+      },
+      {
+       "w": "analysis",
+       "s": 19.648,
+       "e": 20.248
+      },
+      {
+       "w": "produces",
+       "s": 20.297,
+       "e": 20.997
+      },
+      {
+       "w": "a",
+       "s": 21.073,
+       "e": 21.123
+      },
+      {
+       "w": "misleading",
+       "s": 21.173,
+       "e": 21.773
+      },
+      {
+       "w": "warning.",
+       "s": 21.847,
+       "e": 22.315
+      }
+     ]
+    },
+    {
+     "id": "c8",
+     "text": "A second system interprets the situation differently.",
+     "s": 22.577,
+     "e": 26.08,
+     "para": 3,
+     "words": [
+      {
+       "w": "A",
+       "s": 22.654,
+       "e": 22.704
+      },
+      {
+       "w": "second",
+       "s": 22.804,
+       "e": 23.104
+      },
+      {
+       "w": "system",
+       "s": 23.179,
+       "e": 23.854
+      },
+      {
+       "w": "interprets",
+       "s": 23.954,
+       "e": 24.529
+      },
+      {
+       "w": "the",
+       "s": 24.579,
+       "e": 24.629
+      },
+      {
+       "w": "situation",
+       "s": 24.704,
+       "e": 25.354
+      },
+      {
+       "w": "differently.",
+       "s": 25.429,
+       "e": 26.105
+      }
+     ]
+    },
+    {
+     "id": "c9",
+     "text": "And a human decision-maker must now decide what to believe.",
+     "s": 26.8,
+     "e": 30.666,
+     "para": 4,
+     "words": [
+      {
+       "w": "And",
+       "s": 26.868,
+       "e": 26.943
+      },
+      {
+       "w": "a",
+       "s": 26.968,
+       "e": 26.993
+      },
+      {
+       "w": "human",
+       "s": 27.068,
+       "e": 27.368
+      },
+      {
+       "w": "decision-maker",
+       "s": 27.418,
+       "e": 28.543
+      },
+      {
+       "w": "must",
+       "s": 28.643,
+       "e": 28.893
+      },
+      {
+       "w": "now",
+       "s": 28.968,
+       "e": 29.193
+      },
+      {
+       "w": "decide",
+       "s": 29.243,
+       "e": 29.793
+      },
+      {
+       "w": "what",
+       "s": 29.843,
+       "e": 29.968
+      },
+      {
+       "w": "to",
+       "s": 30.018,
+       "e": 30.068
+      },
+      {
+       "w": "believe.",
+       "s": 30.118,
+       "e": 30.681
+      }
+     ]
+    },
+    {
+     "id": "c10",
+     "text": "In a crisis, time matters.",
+     "s": 31.266,
+     "e": 33.11,
+     "para": 5,
+     "words": [
+      {
+       "w": "In",
+       "s": 31.333,
+       "e": 31.408
+      },
+      {
+       "w": "a",
+       "s": 31.433,
+       "e": 31.483
+      },
+      {
+       "w": "crisis,",
+       "s": 31.533,
+       "e": 32.083
+      },
+      {
+       "w": "time",
+       "s": 32.258,
+       "e": 32.533
+      },
+      {
+       "w": "matters.",
+       "s": 32.583,
+       "e": 33.198
+      }
+     ]
+    },
+    {
+     "id": "c11",
+     "text": "Leaders may feel pressure to respond before they understand what is happening.",
+     "s": 33.83,
+     "e": 38.775,
+     "para": 6,
+     "words": [
+      {
+       "w": "Leaders",
+       "s": 33.925,
+       "e": 34.4
+      },
+      {
+       "w": "may",
+       "s": 34.45,
+       "e": 34.6
+      },
+      {
+       "w": "feel",
+       "s": 34.675,
+       "e": 34.9
+      },
+      {
+       "w": "pressure",
+       "s": 34.975,
+       "e": 35.35
+      },
+      {
+       "w": "to",
+       "s": 35.4,
+       "e": 35.475
+      },
+      {
+       "w": "respond",
+       "s": 35.525,
+       "e": 36.5
+      },
+      {
+       "w": "before",
+       "s": 36.6,
+       "e": 36.85
+      },
+      {
+       "w": "they",
+       "s": 36.875,
+       "e": 37.025
+      },
+      {
+       "w": "understand",
+       "s": 37.075,
+       "e": 37.85
+      },
+      {
+       "w": "what",
+       "s": 37.9,
+       "e": 38.0
+      },
+      {
+       "w": "is",
+       "s": 38.05,
+       "e": 38.15
+      },
+      {
+       "w": "happening.",
+       "s": 38.225,
+       "e": 38.843
+      }
+     ]
+    },
+    {
+     "id": "c12",
+     "text": "A false report, manipulated video or misleading digital signal could make an already dangerous situation even worse.",
+     "s": 39.375,
+     "e": 48.123,
+     "para": 7,
+     "words": [
+      {
+       "w": "A",
+       "s": 39.445,
+       "e": 39.495
+      },
+      {
+       "w": "false",
+       "s": 39.595,
+       "e": 39.945
+      },
+      {
+       "w": "report,",
+       "s": 39.995,
+       "e": 40.795
+      },
+      {
+       "w": "manipulated",
+       "s": 40.92,
+       "e": 41.72
+      },
+      {
+       "w": "video",
+       "s": 41.795,
+       "e": 42.295
+      },
+      {
+       "w": "or",
+       "s": 42.37,
+       "e": 42.545
+      },
+      {
+       "w": "misleading",
+       "s": 42.595,
+       "e": 43.195
+      },
+      {
+       "w": "digital",
+       "s": 43.27,
+       "e": 43.695
+      },
+      {
+       "w": "signal",
+       "s": 43.795,
+       "e": 44.545
+      },
+      {
+       "w": "could",
+       "s": 44.645,
+       "e": 44.795
+      },
+      {
+       "w": "make",
+       "s": 44.845,
+       "e": 45.045
+      },
+      {
+       "w": "an",
+       "s": 45.07,
+       "e": 45.145
+      },
+      {
+       "w": "already",
+       "s": 45.245,
+       "e": 45.695
+      },
+      {
+       "w": "dangerous",
+       "s": 45.795,
+       "e": 46.395
+      },
+      {
+       "w": "situation",
+       "s": 46.47,
+       "e": 47.195
+      },
+      {
+       "w": "even",
+       "s": 47.27,
+       "e": 47.545
+      },
+      {
+       "w": "worse.",
+       "s": 47.62,
+       "e": 48.101
+      }
+     ]
+    },
+    {
+     "id": "c13",
+     "text": "AI can also generate convincing fake images, voices and videos.",
+     "s": 48.723,
+     "e": 53.787,
+     "para": 8,
+     "words": [
+      {
+       "w": "AI",
+       "s": 48.781,
+       "e": 49.306
+      },
+      {
+       "w": "can",
+       "s": 49.356,
+       "e": 49.481
+      },
+      {
+       "w": "also",
+       "s": 49.556,
+       "e": 49.906
+      },
+      {
+       "w": "generate",
+       "s": 49.956,
+       "e": 50.506
+      },
+      {
+       "w": "convincing",
+       "s": 50.556,
+       "e": 51.106
+      },
+      {
+       "w": "fake",
+       "s": 51.181,
+       "e": 51.406
+      },
+      {
+       "w": "images,",
+       "s": 51.456,
+       "e": 52.256
+      },
+      {
+       "w": "voices",
+       "s": 52.431,
+       "e": 53.006
+      },
+      {
+       "w": "and",
+       "s": 53.081,
+       "e": 53.156
+      },
+      {
+       "w": "videos.",
+       "s": 53.206,
+       "e": 53.767
+      }
+     ]
+    },
+    {
+     "id": "c14",
+     "text": "Imagine a fabricated announcement spreading across millions of screens.",
+     "s": 54.387,
+     "e": 59.045,
+     "para": 9,
+     "words": [
+      {
+       "w": "Imagine",
+       "s": 54.456,
+       "e": 55.156
+      },
+      {
+       "w": "a",
+       "s": 55.231,
+       "e": 55.281
+      },
+      {
+       "w": "fabricated",
+       "s": 55.406,
+       "e": 56.106
+      },
+      {
+       "w": "announcement",
+       "s": 56.156,
+       "e": 56.856
+      },
+      {
+       "w": "spreading",
+       "s": 56.931,
+       "e": 57.281
+      },
+      {
+       "w": "across",
+       "s": 57.331,
+       "e": 57.681
+      },
+      {
+       "w": "millions",
+       "s": 57.781,
+       "e": 58.206
+      },
+      {
+       "w": "of",
+       "s": 58.231,
+       "e": 58.281
+      },
+      {
+       "w": "screens.",
+       "s": 58.356,
+       "e": 59.037
+      }
+     ]
+    },
+    {
+     "id": "c15",
+     "text": "People react before the truth is confirmed.",
+     "s": 59.645,
+     "e": 62.234,
+     "para": 10,
+     "words": [
+      {
+       "w": "People",
+       "s": 59.684,
+       "e": 60.009
+      },
+      {
+       "w": "react",
+       "s": 60.084,
+       "e": 60.534
+      },
+      {
+       "w": "before",
+       "s": 60.584,
+       "e": 60.834
+      },
+      {
+       "w": "the",
+       "s": 60.859,
+       "e": 60.909
+      },
+      {
+       "w": "truth",
+       "s": 60.984,
+       "e": 61.309
+      },
+      {
+       "w": "is",
+       "s": 61.359,
+       "e": 61.459
+      },
+      {
+       "w": "confirmed.",
+       "s": 61.509,
+       "e": 62.31
+      }
+     ]
+    },
+    {
+     "id": "c16",
+     "text": "Governments demand explanations.",
+     "s": 62.534,
+     "e": 64.728,
+     "para": 10,
+     "words": [
+      {
+       "w": "Governments",
+       "s": 62.639,
+       "e": 63.189
+      },
+      {
+       "w": "demand",
+       "s": 63.264,
+       "e": 63.714
+      },
+      {
+       "w": "explanations.",
+       "s": 63.764,
+       "e": 64.721
+      }
+     ]
+    },
+    {
+     "id": "c17",
+     "text": "Public pressure increases.",
+     "s": 65.028,
+     "e": 66.708,
+     "para": 10,
+     "words": [
+      {
+       "w": "Public",
+       "s": 65.069,
+       "e": 65.419
+      },
+      {
+       "w": "pressure",
+       "s": 65.469,
+       "e": 65.869
+      },
+      {
+       "w": "increases.",
+       "s": 65.919,
+       "e": 66.756
+      }
+     ]
+    },
+    {
+     "id": "c18",
+     "text": "And suddenly, a digital deception has become an international security problem.",
+     "s": 67.428,
+     "e": 72.671,
+     "para": 11,
+     "words": [
+      {
+       "w": "And",
+       "s": 67.494,
+       "e": 67.619
+      },
+      {
+       "w": "suddenly,",
+       "s": 67.719,
+       "e": 68.469
+      },
+      {
+       "w": "a",
+       "s": 68.644,
+       "e": 68.694
+      },
+      {
+       "w": "digital",
+       "s": 68.769,
+       "e": 69.194
+      },
+      {
+       "w": "deception",
+       "s": 69.244,
+       "e": 69.794
+      },
+      {
+       "w": "has",
+       "s": 69.844,
+       "e": 69.994
+      },
+      {
+       "w": "become",
+       "s": 70.044,
+       "e": 70.569
+      },
+      {
+       "w": "an",
+       "s": 70.644,
+       "e": 70.744
+      },
+      {
+       "w": "international",
+       "s": 70.819,
+       "e": 71.544
+      },
+      {
+       "w": "security",
+       "s": 71.619,
+       "e": 72.119
+      },
+      {
+       "w": "problem.",
+       "s": 72.169,
+       "e": 72.694
+      }
+     ]
+    },
+    {
+     "id": "c19",
+     "text": "A war does not need to begin with a machine firing a weapon.",
+     "s": 73.271,
+     "e": 77.122,
+     "para": 12,
+     "words": [
+      {
+       "w": "A",
+       "s": 73.341,
+       "e": 73.391
+      },
+      {
+       "w": "war",
+       "s": 73.466,
+       "e": 73.766
+      },
+      {
+       "w": "does",
+       "s": 73.816,
+       "e": 73.976
+      },
+      {
+       "w": "not",
+       "s": 73.976,
+       "e": 74.191
+      },
+      {
+       "w": "need",
+       "s": 74.241,
+       "e": 74.391
+      },
+      {
+       "w": "to",
+       "s": 74.441,
+       "e": 74.491
+      },
+      {
+       "w": "begin",
+       "s": 74.541,
+       "e": 75.041
+      },
+      {
+       "w": "with",
+       "s": 75.091,
+       "e": 75.191
+      },
+      {
+       "w": "a",
+       "s": 75.216,
+       "e": 75.241
+      },
+      {
+       "w": "machine",
+       "s": 75.291,
+       "e": 76.016
+      },
+      {
+       "w": "firing",
+       "s": 76.166,
+       "e": 76.591
+      },
+      {
+       "w": "a",
+       "s": 76.641,
+       "e": 76.691
+      },
+      {
+       "w": "weapon.",
+       "s": 76.766,
+       "e": 77.196
+      }
+     ]
+    },
+    {
+     "id": "c20",
+     "text": "It could begin with humans misunderstanding what a machine is telling them.",
+     "s": 77.722,
+     "e": 82.167,
+     "para": 13,
+     "words": [
+      {
+       "w": "It",
+       "s": 77.792,
+       "e": 77.866
+      },
+      {
+       "w": "could",
+       "s": 77.916,
+       "e": 78.042
+      },
+      {
+       "w": "begin",
+       "s": 78.092,
+       "e": 78.492
+      },
+      {
+       "w": "with",
+       "s": 78.542,
+       "e": 78.666
+      },
+      {
+       "w": "humans",
+       "s": 78.742,
+       "e": 79.142
+      },
+      {
+       "w": "misunderstanding",
+       "s": 79.192,
+       "e": 80.542
+      },
+      {
+       "w": "what",
+       "s": 80.642,
+       "e": 80.742
+      },
+      {
+       "w": "a",
+       "s": 80.767,
+       "e": 80.792
+      },
+      {
+       "w": "machine",
+       "s": 80.842,
+       "e": 81.366
+      },
+      {
+       "w": "is",
+       "s": 81.416,
+       "e": 81.517
+      },
+      {
+       "w": "telling",
+       "s": 81.592,
+       "e": 81.917
+      },
+      {
+       "w": "them.",
+       "s": 81.967,
+       "e": 82.223
+      }
+     ]
+    }
+   ],
+   "start": 173.863
+  },
+  {
+   "id": "ch4",
+   "title": "The Nuclear Question",
+   "file": "ww3doc/audio/chapter-04.wav",
+   "duration": 92.001,
+   "sentences": [
+    {
+     "id": "d1",
+     "text": "And then comes the most terrifying question.",
+     "s": 0.35,
+     "e": 2.712,
+     "para": 0,
+     "words": [
+      {
+       "w": "And",
+       "s": 0.431,
+       "e": 0.506
+      },
+      {
+       "w": "then",
+       "s": 0.531,
+       "e": 0.706
+      },
+      {
+       "w": "comes",
+       "s": 0.756,
+       "e": 1.031
+      },
+      {
+       "w": "the",
+       "s": 1.056,
+       "e": 1.106
+      },
+      {
+       "w": "most",
+       "s": 1.156,
+       "e": 1.381
+      },
+      {
+       "w": "terrifying",
+       "s": 1.456,
+       "e": 2.106
+      },
+      {
+       "w": "question.",
+       "s": 2.156,
+       "e": 2.922
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "text": "What happens when artificial intelligence enters a world where nuclear weapons still exist?",
+     "s": 3.432,
+     "e": 9.426,
+     "para": 1,
+     "words": [
+      {
+       "w": "What",
+       "s": 3.497,
+       "e": 3.622
+      },
+      {
+       "w": "happens",
+       "s": 3.672,
+       "e": 4.172
+      },
+      {
+       "w": "when",
+       "s": 4.222,
+       "e": 4.422
+      },
+      {
+       "w": "artificial",
+       "s": 4.522,
+       "e": 5.172
+      },
+      {
+       "w": "intelligence",
+       "s": 5.222,
+       "e": 6.247
+      },
+      {
+       "w": "enters",
+       "s": 6.322,
+       "e": 6.647
+      },
+      {
+       "w": "a",
+       "s": 6.697,
+       "e": 6.747
+      },
+      {
+       "w": "world",
+       "s": 6.822,
+       "e": 7.322
+      },
+      {
+       "w": "where",
+       "s": 7.372,
+       "e": 7.547
+      },
+      {
+       "w": "nuclear",
+       "s": 7.647,
+       "e": 8.047
+      },
+      {
+       "w": "weapons",
+       "s": 8.122,
+       "e": 8.522
+      },
+      {
+       "w": "still",
+       "s": 8.572,
+       "e": 8.797
+      },
+      {
+       "w": "exist?",
+       "s": 8.847,
+       "e": 9.486
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "text": "Nuclear decisions involve extraordinary consequences.",
+     "s": 10.326,
+     "e": 14.179,
+     "para": 2,
+     "words": [
+      {
+       "w": "Nuclear",
+       "s": 10.426,
+       "e": 10.826
+      },
+      {
+       "w": "decisions",
+       "s": 10.876,
+       "e": 11.776
+      },
+      {
+       "w": "involve",
+       "s": 11.876,
+       "e": 12.351
+      },
+      {
+       "w": "extraordinary",
+       "s": 12.426,
+       "e": 13.176
+      },
+      {
+       "w": "consequences.",
+       "s": 13.226,
+       "e": 14.172
+      }
+     ]
+    },
+    {
+     "id": "d4",
+     "text": "They are not ordinary military decisions.",
+     "s": 14.899,
+     "e": 17.65,
+     "para": 3,
+     "words": [
+      {
+       "w": "They",
+       "s": 14.948,
+       "e": 15.073
+      },
+      {
+       "w": "are",
+       "s": 15.123,
+       "e": 15.198
+      },
+      {
+       "w": "not",
+       "s": 15.248,
+       "e": 15.573
+      },
+      {
+       "w": "ordinary",
+       "s": 15.673,
+       "e": 16.248
+      },
+      {
+       "w": "military",
+       "s": 16.348,
+       "e": 16.873
+      },
+      {
+       "w": "decisions.",
+       "s": 16.923,
+       "e": 17.655
+      }
+     ]
+    },
+    {
+     "id": "d5",
+     "text": "They involve national survival, international stability and the lives of millions of people.",
+     "s": 18.37,
+     "e": 24.758,
+     "para": 4,
+     "words": [
+      {
+       "w": "They",
+       "s": 18.414,
+       "e": 18.564
+      },
+      {
+       "w": "involve",
+       "s": 18.614,
+       "e": 19.164
+      },
+      {
+       "w": "national",
+       "s": 19.264,
+       "e": 19.739
+      },
+      {
+       "w": "survival,",
+       "s": 19.814,
+       "e": 20.739
+      },
+      {
+       "w": "international",
+       "s": 20.889,
+       "e": 21.664
+      },
+      {
+       "w": "stability",
+       "s": 21.714,
+       "e": 22.589
+      },
+      {
+       "w": "and",
+       "s": 22.689,
+       "e": 22.764
+      },
+      {
+       "w": "the",
+       "s": 22.789,
+       "e": 22.864
+      },
+      {
+       "w": "lives",
+       "s": 22.939,
+       "e": 23.414
+      },
+      {
+       "w": "of",
+       "s": 23.464,
+       "e": 23.564
+      },
+      {
+       "w": "millions",
+       "s": 23.664,
+       "e": 24.139
+      },
+      {
+       "w": "of",
+       "s": 24.164,
+       "e": 24.239
+      },
+      {
+       "w": "people.",
+       "s": 24.314,
+       "e": 24.791
+      }
+     ]
+    },
+    {
+     "id": "sipri1a",
+     "text": "In June 2025, researchers at the Stockholm International Peace Research Institute examined how military AI could affect nuclear escalation risks.",
+     "s": 25.358,
+     "e": 36.895,
+     "caption": "SIPRI \u00b7 JUNE 2025",
+     "para": 5,
+     "words": [
+      {
+       "w": "In",
+       "s": 25.44,
+       "e": 25.54
+      },
+      {
+       "w": "June,",
+       "s": 25.615,
+       "e": 26.315
+      },
+      {
+       "w": "twenty",
+       "s": 26.465,
+       "e": 26.715
+      },
+      {
+       "w": "twenty-five,",
+       "s": 26.765,
+       "e": 27.89
+      },
+      {
+       "w": "researchers",
+       "s": 28.065,
+       "e": 28.74
+      },
+      {
+       "w": "at",
+       "s": 28.79,
+       "e": 28.84
+      },
+      {
+       "w": "the",
+       "s": 28.89,
+       "e": 28.965
+      },
+      {
+       "w": "Stockholm",
+       "s": 29.04,
+       "e": 29.64
+      },
+      {
+       "w": "International",
+       "s": 29.69,
+       "e": 30.39
+      },
+      {
+       "w": "Peace",
+       "s": 30.465,
+       "e": 30.74
+      },
+      {
+       "w": "Research",
+       "s": 30.79,
+       "e": 31.29
+      },
+      {
+       "w": "Institute",
+       "s": 31.315,
+       "e": 32.165
+      },
+      {
+       "w": "examined",
+       "s": 32.29,
+       "e": 32.915
+      },
+      {
+       "w": "how",
+       "s": 32.965,
+       "e": 33.14
+      },
+      {
+       "w": "military",
+       "s": 33.24,
+       "e": 33.84
+      },
+      {
+       "w": "A.I.",
+       "s": 33.94,
+       "e": 34.565
+      },
+      {
+       "w": "could",
+       "s": 34.615,
+       "e": 34.715
+      },
+      {
+       "w": "affect",
+       "s": 34.765,
+       "e": 35.165
+      },
+      {
+       "w": "nuclear",
+       "s": 35.265,
+       "e": 35.665
+      },
+      {
+       "w": "escalation",
+       "s": 35.715,
+       "e": 36.39
+      },
+      {
+       "w": "risks.",
+       "s": 36.44,
+       "e": 36.908
+      }
+     ]
+    },
+    {
+     "id": "sipri1b",
+     "text": "Their analysis warned that if AI-generated recommendations come to dominate strategic assessments, the paths to nuclear escalation could become harder to see, and more prone to unintended consequences.",
+     "s": 37.495,
+     "e": 51.638,
+     "para": 6,
+     "words": [
+      {
+       "w": "Their",
+       "s": 37.53,
+       "e": 37.655
+      },
+      {
+       "w": "analysis",
+       "s": 37.705,
+       "e": 38.33
+      },
+      {
+       "w": "warned",
+       "s": 38.43,
+       "e": 38.78
+      },
+      {
+       "w": "that",
+       "s": 38.83,
+       "e": 39.005
+      },
+      {
+       "w": "if",
+       "s": 39.08,
+       "e": 39.28
+      },
+      {
+       "w": "AI-generated",
+       "s": 39.38,
+       "e": 40.58
+      },
+      {
+       "w": "recommendations",
+       "s": 40.63,
+       "e": 41.555
+      },
+      {
+       "w": "come",
+       "s": 41.63,
+       "e": 41.83
+      },
+      {
+       "w": "to",
+       "s": 41.88,
+       "e": 41.955
+      },
+      {
+       "w": "dominate",
+       "s": 42.03,
+       "e": 42.605
+      },
+      {
+       "w": "strategic",
+       "s": 42.655,
+       "e": 43.28
+      },
+      {
+       "w": "assessments,",
+       "s": 43.33,
+       "e": 44.38
+      },
+      {
+       "w": "the",
+       "s": 44.54,
+       "e": 44.615
+      },
+      {
+       "w": "paths",
+       "s": 44.69,
+       "e": 45.09
+      },
+      {
+       "w": "to",
+       "s": 45.14,
+       "e": 45.215
+      },
+      {
+       "w": "nuclear",
+       "s": 45.315,
+       "e": 45.69
+      },
+      {
+       "w": "escalation",
+       "s": 45.74,
+       "e": 46.615
+      },
+      {
+       "w": "could",
+       "s": 46.69,
+       "e": 46.815
+      },
+      {
+       "w": "become",
+       "s": 46.865,
+       "e": 47.19
+      },
+      {
+       "w": "harder",
+       "s": 47.265,
+       "e": 47.615
+      },
+      {
+       "w": "to",
+       "s": 47.665,
+       "e": 47.74
+      },
+      {
+       "w": "see,",
+       "s": 47.84,
+       "e": 48.515
+      },
+      {
+       "w": "and",
+       "s": 48.78,
+       "e": 48.855
+      },
+      {
+       "w": "more",
+       "s": 48.93,
+       "e": 49.155
+      },
+      {
+       "w": "prone",
+       "s": 49.23,
+       "e": 49.68
+      },
+      {
+       "w": "to",
+       "s": 49.755,
+       "e": 49.88
+      },
+      {
+       "w": "unintended",
+       "s": 49.955,
+       "e": 50.63
+      },
+      {
+       "w": "consequences.",
+       "s": 50.68,
+       "e": 51.623
+      }
+     ]
+    },
+    {
+     "id": "sipri2",
+     "text": "In December 2026, SIPRI published further research on reducing nuclear escalation risks in the age of military AI.",
+     "s": 52.238,
+     "e": 61.825,
+     "caption": "SIPRI \u00b7 DECEMBER 2026",
+     "para": 7,
+     "words": [
+      {
+       "w": "In",
+       "s": 52.306,
+       "e": 52.381
+      },
+      {
+       "w": "December,",
+       "s": 52.431,
+       "e": 53.181
+      },
+      {
+       "w": "twenty",
+       "s": 53.381,
+       "e": 53.631
+      },
+      {
+       "w": "twenty-six,",
+       "s": 53.681,
+       "e": 54.731
+      },
+      {
+       "w": "the",
+       "s": 54.856,
+       "e": 54.956
+      },
+      {
+       "w": "institute",
+       "s": 55.006,
+       "e": 55.506
+      },
+      {
+       "w": "published",
+       "s": 55.556,
+       "e": 55.956
+      },
+      {
+       "w": "further",
+       "s": 56.056,
+       "e": 56.356
+      },
+      {
+       "w": "research",
+       "s": 56.406,
+       "e": 56.981
+      },
+      {
+       "w": "on",
+       "s": 57.031,
+       "e": 57.181
+      },
+      {
+       "w": "reducing",
+       "s": 57.231,
+       "e": 57.756
+      },
+      {
+       "w": "nuclear",
+       "s": 57.831,
+       "e": 58.206
+      },
+      {
+       "w": "escalation",
+       "s": 58.256,
+       "e": 58.956
+      },
+      {
+       "w": "risks",
+       "s": 59.031,
+       "e": 59.631
+      },
+      {
+       "w": "in",
+       "s": 59.706,
+       "e": 59.806
+      },
+      {
+       "w": "the",
+       "s": 59.806,
+       "e": 59.906
+      },
+      {
+       "w": "age",
+       "s": 59.981,
+       "e": 60.381
+      },
+      {
+       "w": "of",
+       "s": 60.431,
+       "e": 60.531
+      },
+      {
+       "w": "military",
+       "s": 60.606,
+       "e": 61.181
+      },
+      {
+       "w": "A.I.",
+       "s": 61.256,
+       "e": 61.857
+      }
+     ]
+    },
+    {
+     "id": "d6",
+     "text": "The concern is not that AI is secretly controlling every nuclear weapon.",
+     "s": 62.425,
+     "e": 67.446,
+     "para": 8,
+     "words": [
+      {
+       "w": "The",
+       "s": 62.473,
+       "e": 62.523
+      },
+      {
+       "w": "concern",
+       "s": 62.573,
+       "e": 63.223
+      },
+      {
+       "w": "is",
+       "s": 63.298,
+       "e": 63.398
+      },
+      {
+       "w": "not",
+       "s": 63.448,
+       "e": 63.648
+      },
+      {
+       "w": "that",
+       "s": 63.698,
+       "e": 63.848
+      },
+      {
+       "w": "AI",
+       "s": 63.948,
+       "e": 64.648
+      },
+      {
+       "w": "is",
+       "s": 64.723,
+       "e": 64.848
+      },
+      {
+       "w": "secretly",
+       "s": 64.948,
+       "e": 65.398
+      },
+      {
+       "w": "controlling",
+       "s": 65.448,
+       "e": 66.198
+      },
+      {
+       "w": "every",
+       "s": 66.298,
+       "e": 66.573
+      },
+      {
+       "w": "nuclear",
+       "s": 66.648,
+       "e": 67.023
+      },
+      {
+       "w": "weapon.",
+       "s": 67.073,
+       "e": 67.531
+      }
+     ]
+    },
+    {
+     "id": "d7",
+     "text": "The concern is that AI-assisted intelligence, cyber operations and decision-support systems could make an already dangerous crisis harder to understand.",
+     "s": 68.046,
+     "e": 79.004,
+     "para": 9,
+     "words": [
+      {
+       "w": "The",
+       "s": 68.104,
+       "e": 68.154
+      },
+      {
+       "w": "concern",
+       "s": 68.204,
+       "e": 68.879
+      },
+      {
+       "w": "is",
+       "s": 68.929,
+       "e": 69.029
+      },
+      {
+       "w": "that",
+       "s": 69.079,
+       "e": 69.329
+      },
+      {
+       "w": "AI-assisted",
+       "s": 69.429,
+       "e": 70.454
+      },
+      {
+       "w": "intelligence,",
+       "s": 70.504,
+       "e": 71.679
+      },
+      {
+       "w": "cyber",
+       "s": 71.904,
+       "e": 72.304
+      },
+      {
+       "w": "operations",
+       "s": 72.354,
+       "e": 73.129
+      },
+      {
+       "w": "and",
+       "s": 73.204,
+       "e": 73.279
+      },
+      {
+       "w": "decision-support",
+       "s": 73.329,
+       "e": 74.254
+      },
+      {
+       "w": "systems",
+       "s": 74.329,
+       "e": 75.179
+      },
+      {
+       "w": "could",
+       "s": 75.279,
+       "e": 75.429
+      },
+      {
+       "w": "make",
+       "s": 75.479,
+       "e": 75.679
+      },
+      {
+       "w": "an",
+       "s": 75.729,
+       "e": 75.804
+      },
+      {
+       "w": "already",
+       "s": 75.904,
+       "e": 76.304
+      },
+      {
+       "w": "dangerous",
+       "s": 76.404,
+       "e": 77.004
+      },
+      {
+       "w": "crisis",
+       "s": 77.079,
+       "e": 77.529
+      },
+      {
+       "w": "harder",
+       "s": 77.604,
+       "e": 77.979
+      },
+      {
+       "w": "to",
+       "s": 78.029,
+       "e": 78.129
+      },
+      {
+       "w": "understand.",
+       "s": 78.179,
+       "e": 79.003
+      }
+     ]
+    },
+    {
+     "id": "d8",
+     "text": "A machine may process information quickly.",
+     "s": 79.604,
+     "e": 82.335,
+     "para": 10,
+     "words": [
+      {
+       "w": "A",
+       "s": 79.67,
+       "e": 79.719
+      },
+      {
+       "w": "machine",
+       "s": 79.769,
+       "e": 80.42
+      },
+      {
+       "w": "may",
+       "s": 80.47,
+       "e": 80.62
+      },
+      {
+       "w": "process",
+       "s": 80.67,
+       "e": 81.094
+      },
+      {
+       "w": "information",
+       "s": 81.12,
+       "e": 81.77
+      },
+      {
+       "w": "quickly.",
+       "s": 81.844,
+       "e": 82.501
+      }
+     ]
+    },
+    {
+     "id": "d9",
+     "text": "But speed is not the same as wisdom.",
+     "s": 83.055,
+     "e": 85.259,
+     "para": 11,
+     "words": [
+      {
+       "w": "But",
+       "s": 83.091,
+       "e": 83.216
+      },
+      {
+       "w": "speed",
+       "s": 83.291,
+       "e": 83.716
+      },
+      {
+       "w": "is",
+       "s": 83.766,
+       "e": 83.866
+      },
+      {
+       "w": "not",
+       "s": 83.916,
+       "e": 84.091
+      },
+      {
+       "w": "the",
+       "s": 84.116,
+       "e": 84.191
+      },
+      {
+       "w": "same",
+       "s": 84.266,
+       "e": 84.516
+      },
+      {
+       "w": "as",
+       "s": 84.566,
+       "e": 84.666
+      },
+      {
+       "w": "wisdom.",
+       "s": 84.766,
+       "e": 85.311
+      }
+     ]
+    },
+    {
+     "id": "d10",
+     "text": "And in a nuclear crisis, a misunderstanding could have consequences far beyond the screen.",
+     "s": 85.859,
+     "e": 91.551,
+     "para": 12,
+     "words": [
+      {
+       "w": "And",
+       "s": 85.919,
+       "e": 86.019
+      },
+      {
+       "w": "in",
+       "s": 86.045,
+       "e": 86.095
+      },
+      {
+       "w": "a",
+       "s": 86.145,
+       "e": 86.195
+      },
+      {
+       "w": "nuclear",
+       "s": 86.269,
+       "e": 86.669
+      },
+      {
+       "w": "crisis,",
+       "s": 86.719,
+       "e": 87.644
+      },
+      {
+       "w": "a",
+       "s": 87.82,
+       "e": 87.869
+      },
+      {
+       "w": "misunderstanding",
+       "s": 87.919,
+       "e": 88.919
+      },
+      {
+       "w": "could",
+       "s": 88.969,
+       "e": 89.082
+      },
+      {
+       "w": "have",
+       "s": 89.082,
+       "e": 89.194
+      },
+      {
+       "w": "consequences",
+       "s": 89.269,
+       "e": 90.119
+      },
+      {
+       "w": "far",
+       "s": 90.219,
+       "e": 90.519
+      },
+      {
+       "w": "beyond",
+       "s": 90.569,
+       "e": 90.895
+      },
+      {
+       "w": "the",
+       "s": 90.919,
+       "e": 90.969
+      },
+      {
+       "w": "screen.",
+       "s": 91.045,
+       "e": 91.653
+      }
+     ]
+    }
+   ],
+   "start": 258.416
+  },
+  {
+   "id": "ch5",
+   "title": "The Global AI Power Race",
+   "file": "ww3doc/audio/chapter-05.wav",
+   "duration": 77.379,
+   "sentences": [
+    {
+     "id": "e1",
+     "text": "Artificial intelligence is not being developed by one country alone.",
+     "s": 0.35,
+     "e": 5.095,
+     "para": 0,
+     "words": [
+      {
+       "w": "Artificial",
+       "s": 0.409,
+       "e": 1.084
+      },
+      {
+       "w": "intelligence",
+       "s": 1.134,
+       "e": 2.134
+      },
+      {
+       "w": "is",
+       "s": 2.234,
+       "e": 2.334
+      },
+      {
+       "w": "not",
+       "s": 2.409,
+       "e": 2.684
+      },
+      {
+       "w": "being",
+       "s": 2.734,
+       "e": 2.984
+      },
+      {
+       "w": "developed",
+       "s": 3.034,
+       "e": 3.534
+      },
+      {
+       "w": "by",
+       "s": 3.584,
+       "e": 3.784
+      },
+      {
+       "w": "one",
+       "s": 3.859,
+       "e": 4.109
+      },
+      {
+       "w": "country",
+       "s": 4.184,
+       "e": 4.609
+      },
+      {
+       "w": "alone.",
+       "s": 4.659,
+       "e": 5.182
+      }
+     ]
+    },
+    {
+     "id": "e2",
+     "text": "Governments around the world are investing in advanced computing, robotics, satellites, cyber capabilities and military research.",
+     "s": 5.695,
+     "e": 14.749,
+     "para": 1,
+     "words": [
+      {
+       "w": "Governments",
+       "s": 5.799,
+       "e": 6.274
+      },
+      {
+       "w": "around",
+       "s": 6.324,
+       "e": 6.624
+      },
+      {
+       "w": "the",
+       "s": 6.649,
+       "e": 6.699
+      },
+      {
+       "w": "world",
+       "s": 6.774,
+       "e": 7.124
+      },
+      {
+       "w": "are",
+       "s": 7.199,
+       "e": 7.299
+      },
+      {
+       "w": "investing",
+       "s": 7.349,
+       "e": 7.949
+      },
+      {
+       "w": "in",
+       "s": 7.999,
+       "e": 8.049
+      },
+      {
+       "w": "advanced",
+       "s": 8.099,
+       "e": 8.599
+      },
+      {
+       "w": "computing,",
+       "s": 8.649,
+       "e": 9.549
+      },
+      {
+       "w": "robotics,",
+       "s": 9.724,
+       "e": 10.774
+      },
+      {
+       "w": "satellites,",
+       "s": 10.974,
+       "e": 11.924
+      },
+      {
+       "w": "cyber",
+       "s": 12.124,
+       "e": 12.474
+      },
+      {
+       "w": "capabilities",
+       "s": 12.524,
+       "e": 13.224
+      },
+      {
+       "w": "and",
+       "s": 13.299,
+       "e": 13.399
+      },
+      {
+       "w": "military",
+       "s": 13.474,
+       "e": 13.999
+      },
+      {
+       "w": "research.",
+       "s": 14.049,
+       "e": 14.729
+      }
+     ]
+    },
+    {
+     "id": "e3",
+     "text": "The United States, China, Russia and other major powers are all part of a changing technological landscape.",
+     "s": 15.349,
+     "e": 23.205,
+     "para": 2,
+     "words": [
+      {
+       "w": "The",
+       "s": 15.406,
+       "e": 15.456
+      },
+      {
+       "w": "United",
+       "s": 15.506,
+       "e": 15.956
+      },
+      {
+       "w": "States,",
+       "s": 16.006,
+       "e": 16.606
+      },
+      {
+       "w": "China,",
+       "s": 16.756,
+       "e": 17.531
+      },
+      {
+       "w": "Russia",
+       "s": 17.781,
+       "e": 18.281
+      },
+      {
+       "w": "and",
+       "s": 18.356,
+       "e": 18.431
+      },
+      {
+       "w": "other",
+       "s": 18.481,
+       "e": 18.681
+      },
+      {
+       "w": "major",
+       "s": 18.731,
+       "e": 19.056
+      },
+      {
+       "w": "powers",
+       "s": 19.131,
+       "e": 19.856
+      },
+      {
+       "w": "are",
+       "s": 19.931,
+       "e": 20.031
+      },
+      {
+       "w": "all",
+       "s": 20.106,
+       "e": 20.306
+      },
+      {
+       "w": "part",
+       "s": 20.381,
+       "e": 20.631
+      },
+      {
+       "w": "of",
+       "s": 20.656,
+       "e": 20.719
+      },
+      {
+       "w": "a",
+       "s": 20.719,
+       "e": 20.781
+      },
+      {
+       "w": "changing",
+       "s": 20.856,
+       "e": 21.456
+      },
+      {
+       "w": "technological",
+       "s": 21.531,
+       "e": 22.356
+      },
+      {
+       "w": "landscape.",
+       "s": 22.406,
+       "e": 23.106
+      }
+     ]
+    },
+    {
+     "id": "e4",
+     "text": "But this is not just a competition to build smarter machines.",
+     "s": 23.805,
+     "e": 27.42,
+     "para": 3,
+     "words": [
+      {
+       "w": "But",
+       "s": 23.841,
+       "e": 23.941
+      },
+      {
+       "w": "this",
+       "s": 23.991,
+       "e": 24.266
+      },
+      {
+       "w": "is",
+       "s": 24.341,
+       "e": 24.441
+      },
+      {
+       "w": "not",
+       "s": 24.516,
+       "e": 24.741
+      },
+      {
+       "w": "just",
+       "s": 24.791,
+       "e": 24.991
+      },
+      {
+       "w": "a",
+       "s": 25.016,
+       "e": 25.041
+      },
+      {
+       "w": "competition",
+       "s": 25.091,
+       "e": 25.766
+      },
+      {
+       "w": "to",
+       "s": 25.816,
+       "e": 25.891
+      },
+      {
+       "w": "build",
+       "s": 25.941,
+       "e": 26.166
+      },
+      {
+       "w": "smarter",
+       "s": 26.266,
+       "e": 26.666
+      },
+      {
+       "w": "machines.",
+       "s": 26.716,
+       "e": 27.427
+      }
+     ]
+    },
+    {
+     "id": "e5",
+     "text": "It is also a competition over information, influence, security and strategic advantage.",
+     "s": 28.02,
+     "e": 34.671,
+     "para": 4,
+     "words": [
+      {
+       "w": "It",
+       "s": 28.082,
+       "e": 28.157
+      },
+      {
+       "w": "is",
+       "s": 28.207,
+       "e": 28.307
+      },
+      {
+       "w": "also",
+       "s": 28.382,
+       "e": 28.757
+      },
+      {
+       "w": "a",
+       "s": 28.807,
+       "e": 28.857
+      },
+      {
+       "w": "competition",
+       "s": 28.907,
+       "e": 29.582
+      },
+      {
+       "w": "over",
+       "s": 29.632,
+       "e": 29.882
+      },
+      {
+       "w": "information,",
+       "s": 29.932,
+       "e": 31.032
+      },
+      {
+       "w": "influence,",
+       "s": 31.232,
+       "e": 32.207
+      },
+      {
+       "w": "security",
+       "s": 32.382,
+       "e": 33.057
+      },
+      {
+       "w": "and",
+       "s": 33.107,
+       "e": 33.182
+      },
+      {
+       "w": "strategic",
+       "s": 33.232,
+       "e": 33.832
+      },
+      {
+       "w": "advantage.",
+       "s": 33.882,
+       "e": 34.669
+      }
+     ]
+    },
+    {
+     "id": "e6",
+     "text": "Imagine a digital globe.",
+     "s": 35.271,
+     "e": 37.205,
+     "para": 5,
+     "words": [
+      {
+       "w": "Imagine",
+       "s": 35.35,
+       "e": 35.975
+      },
+      {
+       "w": "a",
+       "s": 36.05,
+       "e": 36.1
+      },
+      {
+       "w": "digital",
+       "s": 36.175,
+       "e": 36.625
+      },
+      {
+       "w": "globe.",
+       "s": 36.675,
+       "e": 37.285
+      }
+     ]
+    },
+    {
+     "id": "e7",
+     "text": "Research centers light up.",
+     "s": 37.805,
+     "e": 39.385,
+     "para": 6,
+     "words": [
+      {
+       "w": "Research",
+       "s": 37.889,
+       "e": 38.339
+      },
+      {
+       "w": "centers",
+       "s": 38.389,
+       "e": 38.764
+      },
+      {
+       "w": "light",
+       "s": 38.839,
+       "e": 39.064
+      },
+      {
+       "w": "up.",
+       "s": 39.114,
+       "e": 39.526
+      }
+     ]
+    },
+    {
+     "id": "e8",
+     "text": "Data networks connect continents.",
+     "s": 39.685,
+     "e": 41.785,
+     "para": 6,
+     "words": [
+      {
+       "w": "Data",
+       "s": 39.796,
+       "e": 40.096
+      },
+      {
+       "w": "networks",
+       "s": 40.146,
+       "e": 40.621
+      },
+      {
+       "w": "connect",
+       "s": 40.671,
+       "e": 41.021
+      },
+      {
+       "w": "continents.",
+       "s": 41.071,
+       "e": 41.792
+      }
+     ]
+    },
+    {
+     "id": "e9",
+     "text": "Satellites move above oceans.",
+     "s": 42.085,
+     "e": 43.999,
+     "para": 6,
+     "words": [
+      {
+       "w": "Satellites",
+       "s": 42.21,
+       "e": 42.785
+      },
+      {
+       "w": "move",
+       "s": 42.86,
+       "e": 43.085
+      },
+      {
+       "w": "above",
+       "s": 43.11,
+       "e": 43.36
+      },
+      {
+       "w": "oceans.",
+       "s": 43.41,
+       "e": 44.057
+      }
+     ]
+    },
+    {
+     "id": "e10",
+     "text": "Military research facilities expand.",
+     "s": 44.299,
+     "e": 46.888,
+     "para": 6,
+     "words": [
+      {
+       "w": "Military",
+       "s": 44.391,
+       "e": 44.966
+      },
+      {
+       "w": "research",
+       "s": 45.041,
+       "e": 45.541
+      },
+      {
+       "w": "facilities",
+       "s": 45.591,
+       "e": 46.141
+      },
+      {
+       "w": "expand.",
+       "s": 46.216,
+       "e": 46.899
+      }
+     ]
+    },
+    {
+     "id": "e11",
+     "text": "Every country wants to understand what its rivals can do.",
+     "s": 47.608,
+     "e": 51.062,
+     "para": 7,
+     "words": [
+      {
+       "w": "Every",
+       "s": 47.662,
+       "e": 47.912
+      },
+      {
+       "w": "country",
+       "s": 47.987,
+       "e": 48.512
+      },
+      {
+       "w": "wants",
+       "s": 48.562,
+       "e": 48.787
+      },
+      {
+       "w": "to",
+       "s": 48.837,
+       "e": 48.912
+      },
+      {
+       "w": "understand",
+       "s": 48.962,
+       "e": 49.687
+      },
+      {
+       "w": "what",
+       "s": 49.737,
+       "e": 49.837
+      },
+      {
+       "w": "its",
+       "s": 49.862,
+       "e": 50.012
+      },
+      {
+       "w": "rivals",
+       "s": 50.087,
+       "e": 50.512
+      },
+      {
+       "w": "can",
+       "s": 50.562,
+       "e": 50.712
+      },
+      {
+       "w": "do.",
+       "s": 50.787,
+       "e": 51.137
+      }
+     ]
+    },
+    {
+     "id": "e12",
+     "text": "And when governments become uncertain about the intentions of others, suspicion can grow.",
+     "s": 51.662,
+     "e": 57.03,
+     "para": 8,
+     "words": [
+      {
+       "w": "And",
+       "s": 51.739,
+       "e": 51.814
+      },
+      {
+       "w": "when",
+       "s": 51.864,
+       "e": 52.014
+      },
+      {
+       "w": "governments",
+       "s": 52.089,
+       "e": 52.589
+      },
+      {
+       "w": "become",
+       "s": 52.639,
+       "e": 52.989
+      },
+      {
+       "w": "uncertain",
+       "s": 53.114,
+       "e": 53.764
+      },
+      {
+       "w": "about",
+       "s": 53.814,
+       "e": 54.014
+      },
+      {
+       "w": "the",
+       "s": 54.039,
+       "e": 54.139
+      },
+      {
+       "w": "intentions",
+       "s": 54.189,
+       "e": 54.739
+      },
+      {
+       "w": "of",
+       "s": 54.764,
+       "e": 54.814
+      },
+      {
+       "w": "others,",
+       "s": 54.864,
+       "e": 55.539
+      },
+      {
+       "w": "suspicion",
+       "s": 55.714,
+       "e": 56.289
+      },
+      {
+       "w": "can",
+       "s": 56.339,
+       "e": 56.489
+      },
+      {
+       "w": "grow.",
+       "s": 56.564,
+       "e": 57.046
+      }
+     ]
+    },
+    {
+     "id": "e13",
+     "text": "One country's defensive technology may look threatening to another.",
+     "s": 57.63,
+     "e": 61.915,
+     "para": 9,
+     "words": [
+      {
+       "w": "One",
+       "s": 57.72,
+       "e": 57.945
+      },
+      {
+       "w": "country's",
+       "s": 58.02,
+       "e": 58.545
+      },
+      {
+       "w": "defensive",
+       "s": 58.595,
+       "e": 59.145
+      },
+      {
+       "w": "technology",
+       "s": 59.195,
+       "e": 60.22
+      },
+      {
+       "w": "may",
+       "s": 60.345,
+       "e": 60.445
+      },
+      {
+       "w": "look",
+       "s": 60.495,
+       "e": 60.645
+      },
+      {
+       "w": "threatening",
+       "s": 60.745,
+       "e": 61.245
+      },
+      {
+       "w": "to",
+       "s": 61.295,
+       "e": 61.395
+      },
+      {
+       "w": "another.",
+       "s": 61.445,
+       "e": 61.934
+      }
+     ]
+    },
+    {
+     "id": "e14",
+     "text": "This creates a dangerous cycle.",
+     "s": 62.515,
+     "e": 64.56,
+     "para": 10,
+     "words": [
+      {
+       "w": "This",
+       "s": 62.584,
+       "e": 62.734
+      },
+      {
+       "w": "creates",
+       "s": 62.784,
+       "e": 63.259
+      },
+      {
+       "w": "a",
+       "s": 63.309,
+       "e": 63.359
+      },
+      {
+       "w": "dangerous",
+       "s": 63.459,
+       "e": 64.009
+      },
+      {
+       "w": "cycle.",
+       "s": 64.084,
+       "e": 64.737
+      }
+     ]
+    },
+    {
+     "id": "e15",
+     "text": "More uncertainty leads to more investment.",
+     "s": 65.16,
+     "e": 67.985,
+     "para": 11,
+     "words": [
+      {
+       "w": "More",
+       "s": 65.238,
+       "e": 65.463
+      },
+      {
+       "w": "uncertainty",
+       "s": 65.538,
+       "e": 66.363
+      },
+      {
+       "w": "leads",
+       "s": 66.463,
+       "e": 66.813
+      },
+      {
+       "w": "to",
+       "s": 66.863,
+       "e": 66.938
+      },
+      {
+       "w": "more",
+       "s": 66.988,
+       "e": 67.188
+      },
+      {
+       "w": "investment.",
+       "s": 67.238,
+       "e": 67.984
+      }
+     ]
+    },
+    {
+     "id": "e16",
+     "text": "More investment leads to more competition.",
+     "s": 68.285,
+     "e": 71.02,
+     "para": 11,
+     "words": [
+      {
+       "w": "More",
+       "s": 68.379,
+       "e": 68.654
+      },
+      {
+       "w": "investment",
+       "s": 68.704,
+       "e": 69.454
+      },
+      {
+       "w": "leads",
+       "s": 69.529,
+       "e": 69.879
+      },
+      {
+       "w": "to",
+       "s": 69.929,
+       "e": 70.004
+      },
+      {
+       "w": "more",
+       "s": 70.054,
+       "e": 70.229
+      },
+      {
+       "w": "competition.",
+       "s": 70.279,
+       "e": 71.079
+      }
+     ]
+    },
+    {
+     "id": "e17",
+     "text": "And more competition can make international trust even harder to maintain.",
+     "s": 71.74,
+     "e": 76.929,
+     "para": 12,
+     "words": [
+      {
+       "w": "And",
+       "s": 71.806,
+       "e": 71.906
+      },
+      {
+       "w": "more",
+       "s": 71.956,
+       "e": 72.156
+      },
+      {
+       "w": "competition",
+       "s": 72.206,
+       "e": 73.206
+      },
+      {
+       "w": "can",
+       "s": 73.281,
+       "e": 73.381
+      },
+      {
+       "w": "make",
+       "s": 73.431,
+       "e": 73.656
+      },
+      {
+       "w": "international",
+       "s": 73.731,
+       "e": 74.456
+      },
+      {
+       "w": "trust",
+       "s": 74.531,
+       "e": 75.181
+      },
+      {
+       "w": "even",
+       "s": 75.281,
+       "e": 75.556
+      },
+      {
+       "w": "harder",
+       "s": 75.631,
+       "e": 76.031
+      },
+      {
+       "w": "to",
+       "s": 76.081,
+       "e": 76.156
+      },
+      {
+       "w": "maintain.",
+       "s": 76.206,
+       "e": 76.984
+      }
+     ]
+    }
+   ],
+   "start": 352.354
+  },
+  {
+   "id": "ch6",
+   "title": "Can Humans Stop It?",
+   "file": "ww3doc/audio/chapter-06.wav",
+   "duration": 80.881,
+   "sentences": [
+    {
+     "id": "f1",
+     "text": "But this future is not inevitable.",
+     "s": 0.35,
+     "e": 2.733,
+     "para": 0,
+     "words": [
+      {
+       "w": "But",
+       "s": 0.387,
+       "e": 0.487
+      },
+      {
+       "w": "this",
+       "s": 0.537,
+       "e": 0.712
+      },
+      {
+       "w": "future",
+       "s": 0.787,
+       "e": 1.387
+      },
+      {
+       "w": "is",
+       "s": 1.487,
+       "e": 1.637
+      },
+      {
+       "w": "not",
+       "s": 1.737,
+       "e": 2.012
+      },
+      {
+       "w": "inevitable.",
+       "s": 2.062,
+       "e": 2.821
+      }
+     ]
+    },
+    {
+     "id": "f2",
+     "text": "Artificial intelligence can also help prevent conflict.",
+     "s": 3.453,
+     "e": 7.286,
+     "para": 1,
+     "words": [
+      {
+       "w": "Artificial",
+       "s": 3.514,
+       "e": 4.189
+      },
+      {
+       "w": "intelligence",
+       "s": 4.239,
+       "e": 5.189
+      },
+      {
+       "w": "can",
+       "s": 5.264,
+       "e": 5.389
+      },
+      {
+       "w": "also",
+       "s": 5.464,
+       "e": 5.814
+      },
+      {
+       "w": "help",
+       "s": 5.864,
+       "e": 6.089
+      },
+      {
+       "w": "prevent",
+       "s": 6.139,
+       "e": 6.514
+      },
+      {
+       "w": "conflict.",
+       "s": 6.589,
+       "e": 7.306
+      }
+     ]
+    },
+    {
+     "id": "f3",
+     "text": "It can analyze warning signs, identify misinformation, improve situational awareness and help decision-makers understand complex situations.",
+     "s": 8.006,
+     "e": 18.637,
+     "para": 2,
+     "words": [
+      {
+       "w": "It",
+       "s": 8.07,
+       "e": 8.145
+      },
+      {
+       "w": "can",
+       "s": 8.195,
+       "e": 8.345
+      },
+      {
+       "w": "analyze",
+       "s": 8.445,
+       "e": 8.97
+      },
+      {
+       "w": "warning",
+       "s": 9.045,
+       "e": 9.37
+      },
+      {
+       "w": "signs,",
+       "s": 9.445,
+       "e": 10.22
+      },
+      {
+       "w": "identify",
+       "s": 10.395,
+       "e": 11.02
+      },
+      {
+       "w": "misinformation,",
+       "s": 11.07,
+       "e": 12.295
+      },
+      {
+       "w": "improve",
+       "s": 12.47,
+       "e": 13.02
+      },
+      {
+       "w": "situational",
+       "s": 13.095,
+       "e": 13.845
+      },
+      {
+       "w": "awareness",
+       "s": 13.895,
+       "e": 14.67
+      },
+      {
+       "w": "and",
+       "s": 14.745,
+       "e": 14.82
+      },
+      {
+       "w": "help",
+       "s": 14.87,
+       "e": 15.095
+      },
+      {
+       "w": "decision-makers",
+       "s": 15.145,
+       "e": 16.22
+      },
+      {
+       "w": "understand",
+       "s": 16.295,
+       "e": 17.045
+      },
+      {
+       "w": "complex",
+       "s": 17.12,
+       "e": 17.645
+      },
+      {
+       "w": "situations.",
+       "s": 17.695,
+       "e": 18.624
+      }
+     ]
+    },
+    {
+     "id": "un",
+     "text": "The United Nations has raised serious concerns about autonomous weapon systems, and has called for keeping them under human control and oversight.",
+     "s": 19.237,
+     "e": 29.098,
+     "caption": "UNITED NATIONS \u00b7 AUTONOMOUS WEAPONS",
+     "para": 3,
+     "words": [
+      {
+       "w": "The",
+       "s": 19.283,
+       "e": 19.333
+      },
+      {
+       "w": "United",
+       "s": 19.383,
+       "e": 19.833
+      },
+      {
+       "w": "Nations",
+       "s": 19.883,
+       "e": 20.408
+      },
+      {
+       "w": "has",
+       "s": 20.458,
+       "e": 20.608
+      },
+      {
+       "w": "raised",
+       "s": 20.683,
+       "e": 21.158
+      },
+      {
+       "w": "serious",
+       "s": 21.308,
+       "e": 21.758
+      },
+      {
+       "w": "concerns",
+       "s": 21.808,
+       "e": 22.533
+      },
+      {
+       "w": "about",
+       "s": 22.583,
+       "e": 23.133
+      },
+      {
+       "w": "autonomous",
+       "s": 23.258,
+       "e": 23.983
+      },
+      {
+       "w": "weapon",
+       "s": 24.058,
+       "e": 24.358
+      },
+      {
+       "w": "systems,",
+       "s": 24.433,
+       "e": 25.358
+      },
+      {
+       "w": "and",
+       "s": 25.508,
+       "e": 25.583
+      },
+      {
+       "w": "has",
+       "s": 25.608,
+       "e": 25.733
+      },
+      {
+       "w": "called",
+       "s": 25.808,
+       "e": 26.108
+      },
+      {
+       "w": "for",
+       "s": 26.158,
+       "e": 26.283
+      },
+      {
+       "w": "keeping",
+       "s": 26.358,
+       "e": 26.733
+      },
+      {
+       "w": "them",
+       "s": 26.783,
+       "e": 26.958
+      },
+      {
+       "w": "under",
+       "s": 26.983,
+       "e": 27.183
+      },
+      {
+       "w": "human",
+       "s": 27.258,
+       "e": 27.608
+      },
+      {
+       "w": "control",
+       "s": 27.658,
+       "e": 28.308
+      },
+      {
+       "w": "and",
+       "s": 28.358,
+       "e": 28.433
+      },
+      {
+       "w": "oversight.",
+       "s": 28.483,
+       "e": 29.137
+      }
+     ]
+    },
+    {
+     "id": "icrc",
+     "text": "The International Committee of the Red Cross has also warned about the risks of over-reliance on AI recommendations in armed conflict.",
+     "s": 29.698,
+     "e": 39.042,
+     "caption": "ICRC \u00b7 AI DECISION-SUPPORT",
+     "para": 4,
+     "words": [
+      {
+       "w": "The",
+       "s": 29.744,
+       "e": 29.844
+      },
+      {
+       "w": "International",
+       "s": 29.919,
+       "e": 30.619
+      },
+      {
+       "w": "Committee",
+       "s": 30.669,
+       "e": 31.219
+      },
+      {
+       "w": "of",
+       "s": 31.294,
+       "e": 31.381
+      },
+      {
+       "w": "the",
+       "s": 31.381,
+       "e": 31.469
+      },
+      {
+       "w": "Red",
+       "s": 31.519,
+       "e": 31.744
+      },
+      {
+       "w": "Cross",
+       "s": 31.819,
+       "e": 32.644
+      },
+      {
+       "w": "has",
+       "s": 32.744,
+       "e": 32.894
+      },
+      {
+       "w": "also",
+       "s": 32.969,
+       "e": 33.344
+      },
+      {
+       "w": "warned",
+       "s": 33.419,
+       "e": 33.744
+      },
+      {
+       "w": "about",
+       "s": 33.769,
+       "e": 33.969
+      },
+      {
+       "w": "the",
+       "s": 34.019,
+       "e": 34.094
+      },
+      {
+       "w": "risks",
+       "s": 34.169,
+       "e": 34.544
+      },
+      {
+       "w": "of",
+       "s": 34.594,
+       "e": 34.694
+      },
+      {
+       "w": "over-reliance",
+       "s": 34.769,
+       "e": 35.694
+      },
+      {
+       "w": "on",
+       "s": 35.744,
+       "e": 35.944
+      },
+      {
+       "w": "AI",
+       "s": 36.044,
+       "e": 36.594
+      },
+      {
+       "w": "recommendations",
+       "s": 36.644,
+       "e": 37.644
+      },
+      {
+       "w": "in",
+       "s": 37.719,
+       "e": 37.844
+      },
+      {
+       "w": "armed",
+       "s": 37.944,
+       "e": 38.269
+      },
+      {
+       "w": "conflict.",
+       "s": 38.344,
+       "e": 39.043
+      }
+     ]
+    },
+    {
+     "id": "f4",
+     "text": "The solution is not simply to ban every computer from every military organization.",
+     "s": 39.642,
+     "e": 45.482,
+     "para": 5,
+     "words": [
+      {
+       "w": "The",
+       "s": 39.7,
+       "e": 39.775
+      },
+      {
+       "w": "solution",
+       "s": 39.85,
+       "e": 40.6
+      },
+      {
+       "w": "is",
+       "s": 40.7,
+       "e": 40.8
+      },
+      {
+       "w": "not",
+       "s": 40.85,
+       "e": 41.075
+      },
+      {
+       "w": "simply",
+       "s": 41.175,
+       "e": 41.65
+      },
+      {
+       "w": "to",
+       "s": 41.7,
+       "e": 41.775
+      },
+      {
+       "w": "ban",
+       "s": 41.825,
+       "e": 42.35
+      },
+      {
+       "w": "every",
+       "s": 42.45,
+       "e": 42.7
+      },
+      {
+       "w": "computer",
+       "s": 42.75,
+       "e": 43.3
+      },
+      {
+       "w": "from",
+       "s": 43.35,
+       "e": 43.55
+      },
+      {
+       "w": "every",
+       "s": 43.65,
+       "e": 43.925
+      },
+      {
+       "w": "military",
+       "s": 44.0,
+       "e": 44.575
+      },
+      {
+       "w": "organization.",
+       "s": 44.625,
+       "e": 45.543
+      }
+     ]
+    },
+    {
+     "id": "f5",
+     "text": "The real challenge is deciding where machines can help, and where humans must remain responsible.",
+     "s": 46.082,
+     "e": 52.482,
+     "para": 6,
+     "words": [
+      {
+       "w": "The",
+       "s": 46.13,
+       "e": 46.205
+      },
+      {
+       "w": "real",
+       "s": 46.28,
+       "e": 46.555
+      },
+      {
+       "w": "challenge",
+       "s": 46.63,
+       "e": 47.23
+      },
+      {
+       "w": "is",
+       "s": 47.305,
+       "e": 47.405
+      },
+      {
+       "w": "deciding",
+       "s": 47.455,
+       "e": 48.13
+      },
+      {
+       "w": "where",
+       "s": 48.18,
+       "e": 48.28
+      },
+      {
+       "w": "machines",
+       "s": 48.33,
+       "e": 48.905
+      },
+      {
+       "w": "can",
+       "s": 48.955,
+       "e": 49.105
+      },
+      {
+       "w": "help,",
+       "s": 49.18,
+       "e": 49.805
+      },
+      {
+       "w": "and",
+       "s": 50.035,
+       "e": 50.11
+      },
+      {
+       "w": "where",
+       "s": 50.135,
+       "e": 50.285
+      },
+      {
+       "w": "humans",
+       "s": 50.385,
+       "e": 50.885
+      },
+      {
+       "w": "must",
+       "s": 50.935,
+       "e": 51.16
+      },
+      {
+       "w": "remain",
+       "s": 51.21,
+       "e": 51.61
+      },
+      {
+       "w": "responsible.",
+       "s": 51.66,
+       "e": 52.501
+      }
+     ]
+    },
+    {
+     "id": "f6",
+     "text": "High-risk decisions need meaningful human oversight.",
+     "s": 53.082,
+     "e": 56.659,
+     "para": 7,
+     "words": [
+      {
+       "w": "High-risk",
+       "s": 53.166,
+       "e": 53.691
+      },
+      {
+       "w": "decisions",
+       "s": 53.741,
+       "e": 54.591
+      },
+      {
+       "w": "need",
+       "s": 54.691,
+       "e": 55.016
+      },
+      {
+       "w": "meaningful",
+       "s": 55.116,
+       "e": 55.616
+      },
+      {
+       "w": "human",
+       "s": 55.691,
+       "e": 55.991
+      },
+      {
+       "w": "oversight.",
+       "s": 56.041,
+       "e": 56.68
+      }
+     ]
+    },
+    {
+     "id": "f7",
+     "text": "AI systems need testing, verification and clear limits.",
+     "s": 57.379,
+     "e": 61.478,
+     "para": 8,
+     "words": [
+      {
+       "w": "AI",
+       "s": 57.441,
+       "e": 57.866
+      },
+      {
+       "w": "systems",
+       "s": 57.916,
+       "e": 58.341
+      },
+      {
+       "w": "need",
+       "s": 58.391,
+       "e": 58.616
+      },
+      {
+       "w": "testing,",
+       "s": 58.691,
+       "e": 59.466
+      },
+      {
+       "w": "verification",
+       "s": 59.641,
+       "e": 60.466
+      },
+      {
+       "w": "and",
+       "s": 60.516,
+       "e": 60.591
+      },
+      {
+       "w": "clear",
+       "s": 60.666,
+       "e": 60.941
+      },
+      {
+       "w": "limits.",
+       "s": 60.991,
+       "e": 61.489
+      }
+     ]
+    },
+    {
+     "id": "f8",
+     "text": "Countries need communication channels that remain open during crises.",
+     "s": 62.078,
+     "e": 66.983,
+     "para": 9,
+     "words": [
+      {
+       "w": "Countries",
+       "s": 62.13,
+       "e": 62.755
+      },
+      {
+       "w": "need",
+       "s": 62.83,
+       "e": 63.08
+      },
+      {
+       "w": "communication",
+       "s": 63.13,
+       "e": 63.905
+      },
+      {
+       "w": "channels",
+       "s": 63.955,
+       "e": 64.73
+      },
+      {
+       "w": "that",
+       "s": 64.805,
+       "e": 64.955
+      },
+      {
+       "w": "remain",
+       "s": 65.005,
+       "e": 65.38
+      },
+      {
+       "w": "open",
+       "s": 65.455,
+       "e": 65.805
+      },
+      {
+       "w": "during",
+       "s": 65.855,
+       "e": 66.13
+      },
+      {
+       "w": "crises.",
+       "s": 66.18,
+       "e": 66.971
+      }
+     ]
+    },
+    {
+     "id": "f9",
+     "text": "And governments must understand that an algorithm cannot take moral responsibility for a human life.",
+     "s": 67.582,
+     "e": 74.208,
+     "para": 10,
+     "words": [
+      {
+       "w": "And",
+       "s": 67.66,
+       "e": 67.76
+      },
+      {
+       "w": "governments",
+       "s": 67.81,
+       "e": 68.31
+      },
+      {
+       "w": "must",
+       "s": 68.384,
+       "e": 68.61
+      },
+      {
+       "w": "understand",
+       "s": 68.66,
+       "e": 69.41
+      },
+      {
+       "w": "that",
+       "s": 69.459,
+       "e": 69.56
+      },
+      {
+       "w": "an",
+       "s": 69.584,
+       "e": 69.709
+      },
+      {
+       "w": "algorithm",
+       "s": 69.834,
+       "e": 70.684
+      },
+      {
+       "w": "cannot",
+       "s": 70.76,
+       "e": 71.134
+      },
+      {
+       "w": "take",
+       "s": 71.209,
+       "e": 71.51
+      },
+      {
+       "w": "moral",
+       "s": 71.61,
+       "e": 71.984
+      },
+      {
+       "w": "responsibility",
+       "s": 72.034,
+       "e": 73.01
+      },
+      {
+       "w": "for",
+       "s": 73.084,
+       "e": 73.284
+      },
+      {
+       "w": "a",
+       "s": 73.36,
+       "e": 73.438
+      },
+      {
+       "w": "human",
+       "s": 73.438,
+       "e": 73.709
+      },
+      {
+       "w": "life.",
+       "s": 73.76,
+       "e": 74.221
+      }
+     ]
+    },
+    {
+     "id": "f10",
+     "text": "Technology can provide information.",
+     "s": 74.808,
+     "e": 77.203,
+     "para": 11,
+     "words": [
+      {
+       "w": "Technology",
+       "s": 74.873,
+       "e": 75.773
+      },
+      {
+       "w": "can",
+       "s": 75.848,
+       "e": 75.973
+      },
+      {
+       "w": "provide",
+       "s": 76.023,
+       "e": 76.423
+      },
+      {
+       "w": "information.",
+       "s": 76.448,
+       "e": 77.239
+      }
+     ]
+    },
+    {
+     "id": "f11",
+     "text": "But responsibility must remain with people.",
+     "s": 77.923,
+     "e": 80.431,
+     "para": 12,
+     "words": [
+      {
+       "w": "But",
+       "s": 77.958,
+       "e": 78.058
+      },
+      {
+       "w": "responsibility",
+       "s": 78.108,
+       "e": 79.058
+      },
+      {
+       "w": "must",
+       "s": 79.133,
+       "e": 79.358
+      },
+      {
+       "w": "remain",
+       "s": 79.408,
+       "e": 79.808
+      },
+      {
+       "w": "with",
+       "s": 79.833,
+       "e": 79.958
+      },
+      {
+       "w": "people.",
+       "s": 80.008,
+       "e": 80.456
+      }
+     ]
+    }
+   ],
+   "start": 431.669
+  },
+  {
+   "id": "final",
+   "title": "The Final Warning",
+   "file": "ww3doc/audio/final.wav",
+   "duration": 78.513,
+   "sentences": [
+    {
+     "id": "g1",
+     "text": "So, could artificial intelligence start World War Three?",
+     "s": 0.35,
+     "e": 3.81,
+     "para": 0,
+     "words": [
+      {
+       "w": "So,",
+       "s": 0.475,
+       "e": 0.775
+      },
+      {
+       "w": "could",
+       "s": 0.92,
+       "e": 1.07
+      },
+      {
+       "w": "artificial",
+       "s": 1.145,
+       "e": 1.795
+      },
+      {
+       "w": "intelligence",
+       "s": 1.845,
+       "e": 2.445
+      },
+      {
+       "w": "start",
+       "s": 2.495,
+       "e": 2.795
+      },
+      {
+       "w": "World",
+       "s": 2.845,
+       "e": 3.12
+      },
+      {
+       "w": "War",
+       "s": 3.17,
+       "e": 3.37
+      },
+      {
+       "w": "Three?",
+       "s": 3.47,
+       "e": 3.885
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "text": "The honest answer is that nobody knows.",
+     "s": 4.71,
+     "e": 7.236,
+     "para": 1,
+     "words": [
+      {
+       "w": "The",
+       "s": 4.746,
+       "e": 4.846
+      },
+      {
+       "w": "honest",
+       "s": 4.921,
+       "e": 5.246
+      },
+      {
+       "w": "answer",
+       "s": 5.321,
+       "e": 5.696
+      },
+      {
+       "w": "is",
+       "s": 5.746,
+       "e": 5.846
+      },
+      {
+       "w": "that",
+       "s": 5.896,
+       "e": 6.096
+      },
+      {
+       "w": "nobody",
+       "s": 6.196,
+       "e": 6.621
+      },
+      {
+       "w": "knows.",
+       "s": 6.671,
+       "e": 7.244
+      }
+     ]
+    },
+    {
+     "id": "g3",
+     "text": "AI does not need to become conscious to create serious risks.",
+     "s": 7.956,
+     "e": 11.947,
+     "para": 2,
+     "words": [
+      {
+       "w": "AI",
+       "s": 8.014,
+       "e": 8.689
+      },
+      {
+       "w": "does",
+       "s": 8.739,
+       "e": 8.911
+      },
+      {
+       "w": "not",
+       "s": 8.911,
+       "e": 9.139
+      },
+      {
+       "w": "need",
+       "s": 9.189,
+       "e": 9.364
+      },
+      {
+       "w": "to",
+       "s": 9.389,
+       "e": 9.439
+      },
+      {
+       "w": "become",
+       "s": 9.464,
+       "e": 9.764
+      },
+      {
+       "w": "conscious",
+       "s": 9.839,
+       "e": 10.314
+      },
+      {
+       "w": "to",
+       "s": 10.364,
+       "e": 10.439
+      },
+      {
+       "w": "create",
+       "s": 10.489,
+       "e": 10.864
+      },
+      {
+       "w": "serious",
+       "s": 10.964,
+       "e": 11.389
+      },
+      {
+       "w": "risks.",
+       "s": 11.464,
+       "e": 11.955
+      }
+     ]
+    },
+    {
+     "id": "g4",
+     "text": "It does not need emotions, hatred or ambition.",
+     "s": 12.547,
+     "e": 15.803,
+     "para": 3,
+     "words": [
+      {
+       "w": "It",
+       "s": 12.612,
+       "e": 12.687
+      },
+      {
+       "w": "does",
+       "s": 12.737,
+       "e": 12.909
+      },
+      {
+       "w": "not",
+       "s": 12.909,
+       "e": 13.137
+      },
+      {
+       "w": "need",
+       "s": 13.187,
+       "e": 13.337
+      },
+      {
+       "w": "emotions,",
+       "s": 13.387,
+       "e": 14.212
+      },
+      {
+       "w": "hatred",
+       "s": 14.387,
+       "e": 14.887
+      },
+      {
+       "w": "or",
+       "s": 14.937,
+       "e": 15.087
+      },
+      {
+       "w": "ambition.",
+       "s": 15.162,
+       "e": 15.871
+      }
+     ]
+    },
+    {
+     "id": "g5",
+     "text": "A combination of flawed information, human overconfidence, automated systems and political tension could be enough to make a crisis more dangerous.",
+     "s": 16.403,
+     "e": 26.877,
+     "para": 4,
+     "words": [
+      {
+       "w": "A",
+       "s": 16.477,
+       "e": 16.527
+      },
+      {
+       "w": "combination",
+       "s": 16.602,
+       "e": 17.377
+      },
+      {
+       "w": "of",
+       "s": 17.427,
+       "e": 17.527
+      },
+      {
+       "w": "flawed",
+       "s": 17.627,
+       "e": 18.002
+      },
+      {
+       "w": "information,",
+       "s": 18.027,
+       "e": 19.027
+      },
+      {
+       "w": "human",
+       "s": 19.202,
+       "e": 19.552
+      },
+      {
+       "w": "overconfidence,",
+       "s": 19.602,
+       "e": 20.927
+      },
+      {
+       "w": "automated",
+       "s": 21.127,
+       "e": 21.777
+      },
+      {
+       "w": "systems",
+       "s": 21.852,
+       "e": 22.377
+      },
+      {
+       "w": "and",
+       "s": 22.427,
+       "e": 22.502
+      },
+      {
+       "w": "political",
+       "s": 22.552,
+       "e": 23.027
+      },
+      {
+       "w": "tension",
+       "s": 23.102,
+       "e": 23.927
+      },
+      {
+       "w": "could",
+       "s": 24.027,
+       "e": 24.152
+      },
+      {
+       "w": "be",
+       "s": 24.202,
+       "e": 24.302
+      },
+      {
+       "w": "enough",
+       "s": 24.352,
+       "e": 24.627
+      },
+      {
+       "w": "to",
+       "s": 24.677,
+       "e": 24.752
+      },
+      {
+       "w": "make",
+       "s": 24.802,
+       "e": 24.977
+      },
+      {
+       "w": "a",
+       "s": 25.002,
+       "e": 25.052
+      },
+      {
+       "w": "crisis",
+       "s": 25.127,
+       "e": 25.727
+      },
+      {
+       "w": "more",
+       "s": 25.802,
+       "e": 26.002
+      },
+      {
+       "w": "dangerous.",
+       "s": 26.077,
+       "e": 26.861
+      }
+     ]
+    },
+    {
+     "id": "g6",
+     "text": "But there is another possibility.",
+     "s": 27.477,
+     "e": 29.527,
+     "para": 5,
+     "words": [
+      {
+       "w": "But",
+       "s": 27.513,
+       "e": 27.613
+      },
+      {
+       "w": "there",
+       "s": 27.663,
+       "e": 27.813
+      },
+      {
+       "w": "is",
+       "s": 27.888,
+       "e": 28.113
+      },
+      {
+       "w": "another",
+       "s": 28.188,
+       "e": 28.588
+      },
+      {
+       "w": "possibility.",
+       "s": 28.663,
+       "e": 29.541
+      }
+     ]
+    },
+    {
+     "id": "g7",
+     "text": "The same technology that makes warfare more complex could help governments understand threats earlier, identify misinformation and prevent mistakes.",
+     "s": 30.247,
+     "e": 40.258,
+     "para": 6,
+     "words": [
+      {
+       "w": "The",
+       "s": 30.305,
+       "e": 30.38
+      },
+      {
+       "w": "same",
+       "s": 30.48,
+       "e": 30.755
+      },
+      {
+       "w": "technology",
+       "s": 30.83,
+       "e": 31.58
+      },
+      {
+       "w": "that",
+       "s": 31.63,
+       "e": 31.755
+      },
+      {
+       "w": "makes",
+       "s": 31.805,
+       "e": 32.055
+      },
+      {
+       "w": "warfare",
+       "s": 32.13,
+       "e": 32.605
+      },
+      {
+       "w": "more",
+       "s": 32.655,
+       "e": 32.83
+      },
+      {
+       "w": "complex",
+       "s": 32.905,
+       "e": 33.755
+      },
+      {
+       "w": "could",
+       "s": 33.805,
+       "e": 33.93
+      },
+      {
+       "w": "help",
+       "s": 33.98,
+       "e": 34.205
+      },
+      {
+       "w": "governments",
+       "s": 34.28,
+       "e": 34.78
+      },
+      {
+       "w": "understand",
+       "s": 34.855,
+       "e": 35.555
+      },
+      {
+       "w": "threats",
+       "s": 35.63,
+       "e": 35.93
+      },
+      {
+       "w": "earlier,",
+       "s": 36.005,
+       "e": 36.83
+      },
+      {
+       "w": "identify",
+       "s": 37.055,
+       "e": 37.705
+      },
+      {
+       "w": "misinformation",
+       "s": 37.755,
+       "e": 38.93
+      },
+      {
+       "w": "and",
+       "s": 39.03,
+       "e": 39.105
+      },
+      {
+       "w": "prevent",
+       "s": 39.155,
+       "e": 39.505
+      },
+      {
+       "w": "mistakes.",
+       "s": 39.555,
+       "e": 40.244
+      }
+     ]
+    },
+    {
+     "id": "g8",
+     "text": "The future is not decided by artificial intelligence alone.",
+     "s": 40.858,
+     "e": 45.079,
+     "para": 7,
+     "words": [
+      {
+       "w": "The",
+       "s": 40.906,
+       "e": 40.982
+      },
+      {
+       "w": "future",
+       "s": 41.056,
+       "e": 41.682
+      },
+      {
+       "w": "is",
+       "s": 41.782,
+       "e": 41.882
+      },
+      {
+       "w": "not",
+       "s": 41.956,
+       "e": 42.232
+      },
+      {
+       "w": "decided",
+       "s": 42.282,
+       "e": 42.857
+      },
+      {
+       "w": "by",
+       "s": 42.906,
+       "e": 43.107
+      },
+      {
+       "w": "artificial",
+       "s": 43.207,
+       "e": 43.857
+      },
+      {
+       "w": "intelligence",
+       "s": 43.906,
+       "e": 44.532
+      },
+      {
+       "w": "alone.",
+       "s": 44.607,
+       "e": 45.15
+      }
+     ]
+    },
+    {
+     "id": "g9",
+     "text": "It will be shaped by the people who build it, the governments that deploy it and the rules that control it.",
+     "s": 45.679,
+     "e": 51.732,
+     "para": 8,
+     "words": [
+      {
+       "w": "It",
+       "s": 45.741,
+       "e": 45.816
+      },
+      {
+       "w": "will",
+       "s": 45.841,
+       "e": 45.916
+      },
+      {
+       "w": "be",
+       "s": 45.966,
+       "e": 46.066
+      },
+      {
+       "w": "shaped",
+       "s": 46.166,
+       "e": 46.491
+      },
+      {
+       "w": "by",
+       "s": 46.541,
+       "e": 46.666
+      },
+      {
+       "w": "the",
+       "s": 46.691,
+       "e": 46.741
+      },
+      {
+       "w": "people",
+       "s": 46.791,
+       "e": 47.116
+      },
+      {
+       "w": "who",
+       "s": 47.166,
+       "e": 47.291
+      },
+      {
+       "w": "build",
+       "s": 47.366,
+       "e": 47.666
+      },
+      {
+       "w": "it,",
+       "s": 47.716,
+       "e": 48.141
+      },
+      {
+       "w": "the",
+       "s": 48.291,
+       "e": 48.366
+      },
+      {
+       "w": "governments",
+       "s": 48.441,
+       "e": 48.966
+      },
+      {
+       "w": "that",
+       "s": 49.016,
+       "e": 49.141
+      },
+      {
+       "w": "deploy",
+       "s": 49.191,
+       "e": 49.716
+      },
+      {
+       "w": "it",
+       "s": 49.766,
+       "e": 50.066
+      },
+      {
+       "w": "and",
+       "s": 50.166,
+       "e": 50.241
+      },
+      {
+       "w": "the",
+       "s": 50.266,
+       "e": 50.341
+      },
+      {
+       "w": "rules",
+       "s": 50.416,
+       "e": 50.866
+      },
+      {
+       "w": "that",
+       "s": 50.916,
+       "e": 51.041
+      },
+      {
+       "w": "control",
+       "s": 51.091,
+       "e": 51.591
+      },
+      {
+       "w": "it.",
+       "s": 51.641,
+       "e": 51.772
+      }
+     ]
+    },
+    {
+     "id": "g10",
+     "text": "Because the most important question is not whether machines will become smarter than humans.",
+     "s": 52.332,
+     "e": 58.002,
+     "para": 9,
+     "words": [
+      {
+       "w": "Because",
+       "s": 52.363,
+       "e": 52.688
+      },
+      {
+       "w": "the",
+       "s": 52.738,
+       "e": 52.788
+      },
+      {
+       "w": "most",
+       "s": 52.838,
+       "e": 53.138
+      },
+      {
+       "w": "important",
+       "s": 53.213,
+       "e": 53.713
+      },
+      {
+       "w": "question",
+       "s": 53.762,
+       "e": 54.588
+      },
+      {
+       "w": "is",
+       "s": 54.688,
+       "e": 54.813
+      },
+      {
+       "w": "not",
+       "s": 54.888,
+       "e": 55.138
+      },
+      {
+       "w": "whether",
+       "s": 55.188,
+       "e": 55.413
+      },
+      {
+       "w": "machines",
+       "s": 55.463,
+       "e": 56.088
+      },
+      {
+       "w": "will",
+       "s": 56.138,
+       "e": 56.213
+      },
+      {
+       "w": "become",
+       "s": 56.262,
+       "e": 56.588
+      },
+      {
+       "w": "smarter",
+       "s": 56.713,
+       "e": 57.188
+      },
+      {
+       "w": "than",
+       "s": 57.238,
+       "e": 57.363
+      },
+      {
+       "w": "humans.",
+       "s": 57.438,
+       "e": 57.996
+      }
+     ]
+    },
+    {
+     "id": "g11",
+     "text": "It is whether humans will remain wise enough to control the machines they create.",
+     "s": 58.602,
+     "e": 63.109,
+     "para": 10,
+     "words": [
+      {
+       "w": "It",
+       "s": 58.66,
+       "e": 58.785
+      },
+      {
+       "w": "is",
+       "s": 58.835,
+       "e": 58.96
+      },
+      {
+       "w": "whether",
+       "s": 59.01,
+       "e": 59.235
+      },
+      {
+       "w": "humans",
+       "s": 59.31,
+       "e": 59.735
+      },
+      {
+       "w": "will",
+       "s": 59.785,
+       "e": 59.91
+      },
+      {
+       "w": "remain",
+       "s": 59.96,
+       "e": 60.36
+      },
+      {
+       "w": "wise",
+       "s": 60.435,
+       "e": 60.81
+      },
+      {
+       "w": "enough",
+       "s": 60.835,
+       "e": 61.085
+      },
+      {
+       "w": "to",
+       "s": 61.135,
+       "e": 61.185
+      },
+      {
+       "w": "control",
+       "s": 61.235,
+       "e": 61.71
+      },
+      {
+       "w": "the",
+       "s": 61.735,
+       "e": 61.785
+      },
+      {
+       "w": "machines",
+       "s": 61.835,
+       "e": 62.46
+      },
+      {
+       "w": "they",
+       "s": 62.51,
+       "e": 62.66
+      },
+      {
+       "w": "create.",
+       "s": 62.735,
+       "e": 63.237
+      }
+     ]
+    },
+    {
+     "id": "g12",
+     "text": "The next world war is not inevitable.",
+     "s": 63.709,
+     "e": 66.291,
+     "para": 11,
+     "words": [
+      {
+       "w": "The",
+       "s": 63.767,
+       "e": 63.842
+      },
+      {
+       "w": "next",
+       "s": 63.892,
+       "e": 64.192
+      },
+      {
+       "w": "world",
+       "s": 64.242,
+       "e": 64.492
+      },
+      {
+       "w": "war",
+       "s": 64.567,
+       "e": 65.067
+      },
+      {
+       "w": "is",
+       "s": 65.167,
+       "e": 65.267
+      },
+      {
+       "w": "not",
+       "s": 65.342,
+       "e": 65.567
+      },
+      {
+       "w": "inevitable.",
+       "s": 65.617,
+       "e": 66.347
+      }
+     ]
+    },
+    {
+     "id": "g13",
+     "text": "But the decisions we make about AI today may help determine how safe tomorrow becomes.",
+     "s": 67.011,
+     "e": 72.835,
+     "para": 12,
+     "words": [
+      {
+       "w": "But",
+       "s": 67.044,
+       "e": 67.144
+      },
+      {
+       "w": "the",
+       "s": 67.194,
+       "e": 67.244
+      },
+      {
+       "w": "decisions",
+       "s": 67.294,
+       "e": 67.869
+      },
+      {
+       "w": "we",
+       "s": 67.919,
+       "e": 67.994
+      },
+      {
+       "w": "make",
+       "s": 68.044,
+       "e": 68.269
+      },
+      {
+       "w": "about",
+       "s": 68.319,
+       "e": 68.619
+      },
+      {
+       "w": "AI",
+       "s": 68.719,
+       "e": 69.194
+      },
+      {
+       "w": "today",
+       "s": 69.244,
+       "e": 69.994
+      },
+      {
+       "w": "may",
+       "s": 70.094,
+       "e": 70.194
+      },
+      {
+       "w": "help",
+       "s": 70.244,
+       "e": 70.469
+      },
+      {
+       "w": "determine",
+       "s": 70.519,
+       "e": 71.044
+      },
+      {
+       "w": "how",
+       "s": 71.094,
+       "e": 71.269
+      },
+      {
+       "w": "safe",
+       "s": 71.369,
+       "e": 71.619
+      },
+      {
+       "w": "tomorrow",
+       "s": 71.669,
+       "e": 72.119
+      },
+      {
+       "w": "becomes.",
+       "s": 72.169,
+       "e": 72.827
+      }
+     ]
+    },
+    {
+     "id": "g14",
+     "text": "This is The Unknown Era.",
+     "s": 73.435,
+     "e": 75.157,
+     "para": 13,
+     "words": [
+      {
+       "w": "This",
+       "s": 73.515,
+       "e": 73.69
+      },
+      {
+       "w": "is",
+       "s": 73.74,
+       "e": 73.84
+      },
+      {
+       "w": "The",
+       "s": 73.89,
+       "e": 74.015
+      },
+      {
+       "w": "Unknown",
+       "s": 74.14,
+       "e": 74.64
+      },
+      {
+       "w": "Era.",
+       "s": 74.74,
+       "e": 75.344
+      }
+     ]
+    },
+    {
+     "id": "g15",
+     "text": "And the future is closer than we think.",
+     "s": 75.877,
+     "e": 78.063,
+     "para": 14,
+     "words": [
+      {
+       "w": "And",
+       "s": 75.956,
+       "e": 76.031
+      },
+      {
+       "w": "the",
+       "s": 76.056,
+       "e": 76.106
+      },
+      {
+       "w": "future",
+       "s": 76.181,
+       "e": 76.631
+      },
+      {
+       "w": "is",
+       "s": 76.681,
+       "e": 76.781
+      },
+      {
+       "w": "closer",
+       "s": 76.856,
+       "e": 77.306
+      },
+      {
+       "w": "than",
+       "s": 77.356,
+       "e": 77.456
+      },
+      {
+       "w": "we",
+       "s": 77.506,
+       "e": 77.631
+      },
+      {
+       "w": "think.",
+       "s": 77.731,
+       "e": 78.126
+      }
+     ]
+    }
+   ],
+   "start": 514.487
+  }
+ ]
+}

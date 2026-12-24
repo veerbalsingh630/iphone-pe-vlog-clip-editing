@@ -1,0 +1,1093 @@
+{
+ "fps": 30,
+ "total": 12600,
+ "shots": [
+  {
+   "at": 0,
+   "tr": "cut",
+   "amb": "black",
+   "hits": [
+    [
+     30,
+     "spot"
+    ],
+    [
+     44,
+     "spot"
+    ],
+    [
+     58,
+     "spot"
+    ],
+    [
+     84,
+     "riser"
+    ]
+   ]
+  },
+  {
+   "at": 141,
+   "tr": "flash",
+   "amb": "hum",
+   "hits": []
+  },
+  {
+   "at": 185,
+   "tr": "zoom",
+   "amb": "ai",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 273,
+   "tr": "whip",
+   "amb": "servers",
+   "hits": []
+  },
+  {
+   "at": 304,
+   "tr": "cut",
+   "amb": "launch",
+   "hits": [
+    [
+     0,
+     "rumble"
+    ]
+   ]
+  },
+  {
+   "at": 374,
+   "tr": "whipL",
+   "amb": "press",
+   "hits": []
+  },
+  {
+   "at": 430,
+   "tr": "cut",
+   "amb": "room",
+   "hits": [
+    [
+     4,
+     "pen"
+    ]
+   ]
+  },
+  {
+   "at": 508,
+   "tr": "flash",
+   "amb": "hum",
+   "hits": [
+    [
+     4,
+     "impact"
+    ]
+   ]
+  },
+  {
+   "at": 546,
+   "tr": "whip",
+   "amb": "",
+   "hits": [
+    [
+     0,
+     "impact"
+    ]
+   ]
+  },
+  {
+   "at": 579,
+   "tr": "whip",
+   "amb": "",
+   "hits": [
+    [
+     0,
+     "impact"
+    ]
+   ]
+  },
+  {
+   "at": 627,
+   "tr": "glitch",
+   "amb": "ai",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 760,
+   "tr": "zoom",
+   "amb": "space",
+   "hits": []
+  },
+  {
+   "at": 1025,
+   "tr": "flash",
+   "amb": "title",
+   "hits": [
+    [
+     6,
+     "boom"
+    ],
+    [
+     16,
+     "title"
+    ]
+   ]
+  },
+  {
+   "at": 1155,
+   "tr": "dip",
+   "amb": "map",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     20,
+     "ping"
+    ]
+   ]
+  },
+  {
+   "at": 1291,
+   "tr": "whip",
+   "amb": "map",
+   "hits": [
+    [
+     0,
+     "jet"
+    ]
+   ]
+  },
+  {
+   "at": 1356,
+   "tr": "fade",
+   "amb": "kitchen",
+   "hits": []
+  },
+  {
+   "at": 1474,
+   "tr": "dip",
+   "amb": "night",
+   "hits": []
+  },
+  {
+   "at": 1595,
+   "tr": "cut",
+   "amb": "diner",
+   "hits": [
+    [
+     49,
+     "pen"
+    ]
+   ]
+  },
+  {
+   "at": 1715,
+   "tr": "whip",
+   "amb": "arcade",
+   "hits": []
+  },
+  {
+   "at": 1793,
+   "tr": "flash",
+   "amb": "hum",
+   "hits": [
+    [
+     0,
+     "impact"
+    ]
+   ]
+  },
+  {
+   "at": 1955,
+   "tr": "zoom",
+   "amb": "ai",
+   "hits": []
+  },
+  {
+   "at": 2060,
+   "tr": "whipL",
+   "amb": "office",
+   "hits": [
+    [
+     0,
+     "typing"
+    ]
+   ]
+  },
+  {
+   "at": 2151,
+   "tr": "cut",
+   "amb": "lab",
+   "hits": []
+  },
+  {
+   "at": 2249,
+   "tr": "glitch",
+   "amb": "ai",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 2439,
+   "tr": "flash",
+   "amb": "ai",
+   "hits": [
+    [
+     14,
+     "riser"
+    ],
+    [
+     40,
+     "impact"
+    ]
+   ]
+  },
+  {
+   "at": 2543,
+   "tr": "zoom",
+   "amb": "servers",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 2654,
+   "tr": "whip",
+   "amb": "crowd",
+   "hits": [
+    [
+     135,
+     "cheer"
+    ]
+   ]
+  },
+  {
+   "at": 2850,
+   "tr": "dip",
+   "amb": "rain",
+   "hits": [
+    [
+     0,
+     "thunder"
+    ]
+   ]
+  },
+  {
+   "at": 3007,
+   "tr": "cut",
+   "amb": "rain",
+   "hits": [
+    [
+     0,
+     "impact"
+    ]
+   ]
+  },
+  {
+   "at": 3082,
+   "tr": "whip",
+   "amb": "clock",
+   "hits": [
+    [
+     0,
+     "flip"
+    ]
+   ]
+  },
+  {
+   "at": 3127,
+   "tr": "glitch",
+   "amb": "tv",
+   "hits": []
+  },
+  {
+   "at": 3223,
+   "tr": "whipL",
+   "amb": "room",
+   "hits": [
+    [
+     20,
+     "applause"
+    ]
+   ]
+  },
+  {
+   "at": 3276,
+   "tr": "fade",
+   "amb": "tension",
+   "hits": [
+    [
+     24,
+     "stamp"
+    ]
+   ]
+  },
+  {
+   "at": 3385,
+   "tr": "dip",
+   "amb": "crowd",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     30,
+     "riser"
+    ]
+   ]
+  },
+  {
+   "at": 3535,
+   "tr": "whip",
+   "amb": "office",
+   "hits": [
+    [
+     10,
+     "marker"
+    ]
+   ]
+  },
+  {
+   "at": 3671,
+   "tr": "cut",
+   "amb": "room",
+   "hits": []
+  },
+  {
+   "at": 3754,
+   "tr": "glitch",
+   "amb": "city",
+   "hits": [
+    [
+     0,
+     "ping"
+    ],
+    [
+     16,
+     "ping"
+    ],
+    [
+     30,
+     "ping"
+    ]
+   ]
+  },
+  {
+   "at": 3878,
+   "tr": "whipL",
+   "amb": "night",
+   "hits": []
+  },
+  {
+   "at": 3977,
+   "tr": "zoom",
+   "amb": "ai",
+   "hits": [
+    [
+     30,
+     "boot"
+    ]
+   ]
+  },
+  {
+   "at": 4154,
+   "tr": "whip",
+   "amb": "map",
+   "hits": [
+    [
+     8,
+     "ping"
+    ]
+   ]
+  },
+  {
+   "at": 4230,
+   "tr": "cut",
+   "amb": "industrial",
+   "hits": []
+  },
+  {
+   "at": 4300,
+   "tr": "zoom",
+   "amb": "servers",
+   "hits": []
+  },
+  {
+   "at": 4356,
+   "tr": "flash",
+   "amb": "timelapse",
+   "hits": [
+    [
+     177,
+     "impact"
+    ]
+   ]
+  },
+  {
+   "at": 4567,
+   "tr": "whip",
+   "amb": "road",
+   "hits": []
+  },
+  {
+   "at": 4651,
+   "tr": "whipL",
+   "amb": "factory",
+   "hits": []
+  },
+  {
+   "at": 4702,
+   "tr": "zoom",
+   "amb": "space",
+   "hits": []
+  },
+  {
+   "at": 4785,
+   "tr": "flash",
+   "amb": "launch",
+   "hits": [
+    [
+     10,
+     "rumble"
+    ]
+   ]
+  },
+  {
+   "at": 4937,
+   "tr": "whip",
+   "amb": "ai",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 5079,
+   "tr": "dip",
+   "amb": "rain",
+   "hits": [
+    [
+     30,
+     "impact"
+    ]
+   ]
+  },
+  {
+   "at": 5172,
+   "tr": "cut",
+   "amb": "tension",
+   "hits": []
+  },
+  {
+   "at": 5262,
+   "tr": "whipL",
+   "amb": "court",
+   "hits": [
+    [
+     79,
+     "gavel"
+    ]
+   ]
+  },
+  {
+   "at": 5402,
+   "tr": "cut",
+   "amb": "clock",
+   "hits": []
+  },
+  {
+   "at": 5476,
+   "tr": "whip",
+   "amb": "press",
+   "hits": []
+  },
+  {
+   "at": 5554,
+   "tr": "dip",
+   "amb": "crowd",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     20,
+     "cheer"
+    ]
+   ]
+  },
+  {
+   "at": 5707,
+   "tr": "whip",
+   "amb": "footsteps",
+   "hits": []
+  },
+  {
+   "at": 5768,
+   "tr": "cut",
+   "amb": "press",
+   "hits": [
+    [
+     6,
+     "pen"
+    ]
+   ]
+  },
+  {
+   "at": 5810,
+   "tr": "flash",
+   "amb": "room",
+   "hits": [
+    [
+     10,
+     "stamp"
+    ]
+   ]
+  },
+  {
+   "at": 5934,
+   "tr": "whip",
+   "amb": "press",
+   "hits": [
+    [
+     142,
+     "impact"
+    ]
+   ]
+  },
+  {
+   "at": 6128,
+   "tr": "whipL",
+   "amb": "construction",
+   "hits": []
+  },
+  {
+   "at": 6208,
+   "tr": "dip",
+   "amb": "room",
+   "hits": [
+    [
+     6,
+     "paper"
+    ]
+   ]
+  },
+  {
+   "at": 6410,
+   "tr": "whip",
+   "amb": "construction",
+   "hits": []
+  },
+  {
+   "at": 6468,
+   "tr": "cut",
+   "amb": "room",
+   "hits": [
+    [
+     10,
+     "snip"
+    ]
+   ]
+  },
+  {
+   "at": 6510,
+   "tr": "zoom",
+   "amb": "map",
+   "hits": [
+    [
+     4,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 6602,
+   "tr": "whip",
+   "amb": "industrial",
+   "hits": [
+    [
+     70,
+     "impact"
+    ]
+   ]
+  },
+  {
+   "at": 6819,
+   "tr": "dip",
+   "amb": "night",
+   "hits": []
+  },
+  {
+   "at": 6955,
+   "tr": "flash",
+   "amb": "crowd",
+   "hits": [
+    [
+     0,
+     "cheer"
+    ]
+   ]
+  },
+  {
+   "at": 7052,
+   "tr": "whip",
+   "amb": "office",
+   "hits": [
+    [
+     10,
+     "snip"
+    ],
+    [
+     30,
+     "snip"
+    ]
+   ]
+  },
+  {
+   "at": 7148,
+   "tr": "glitch",
+   "amb": "tension",
+   "hits": [
+    [
+     12,
+     "crack"
+    ]
+   ]
+  },
+  {
+   "at": 7274,
+   "tr": "whipL",
+   "amb": "tension",
+   "hits": []
+  },
+  {
+   "at": 7375,
+   "tr": "whip",
+   "amb": "press",
+   "hits": []
+  },
+  {
+   "at": 7444,
+   "tr": "cut",
+   "amb": "factory",
+   "hits": []
+  },
+  {
+   "at": 7615,
+   "tr": "dip",
+   "amb": "space",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     30,
+     "riser"
+    ]
+   ]
+  },
+  {
+   "at": 7745,
+   "tr": "whip",
+   "amb": "office",
+   "hits": []
+  },
+  {
+   "at": 7851,
+   "tr": "whipL",
+   "amb": "fab",
+   "hits": []
+  },
+  {
+   "at": 7910,
+   "tr": "zoom",
+   "amb": "map",
+   "hits": [
+    [
+     8,
+     "rumble"
+    ],
+    [
+     40,
+     "lock"
+    ],
+    [
+     54,
+     "lock"
+    ],
+    [
+     68,
+     "lock"
+    ]
+   ]
+  },
+  {
+   "at": 8048,
+   "tr": "cut",
+   "amb": "map",
+   "hits": [
+    [
+     50,
+     "impact"
+    ]
+   ]
+  },
+  {
+   "at": 8184,
+   "tr": "glitch",
+   "amb": "ai",
+   "hits": [
+    [
+     20,
+     "riser"
+    ]
+   ]
+  },
+  {
+   "at": 8379,
+   "tr": "cut",
+   "amb": "ai",
+   "hits": []
+  },
+  {
+   "at": 8447,
+   "tr": "flash",
+   "amb": "alarm",
+   "hits": [
+    [
+     10,
+     "crash"
+    ]
+   ]
+  },
+  {
+   "at": 8627,
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     30,
+     "lever"
+    ]
+   ]
+  },
+  {
+   "at": 8759,
+   "tr": "cut",
+   "amb": "map",
+   "hits": []
+  },
+  {
+   "at": 8925,
+   "tr": "cut",
+   "amb": "map",
+   "hits": [
+    [
+     10,
+     "coins"
+    ]
+   ]
+  },
+  {
+   "at": 9022,
+   "tr": "whipL",
+   "amb": "servers",
+   "hits": []
+  },
+  {
+   "at": 9154,
+   "tr": "flash",
+   "amb": "rain",
+   "hits": [
+    [
+     0,
+     "thunder"
+    ]
+   ]
+  },
+  {
+   "at": 9272,
+   "tr": "cut",
+   "amb": "tension",
+   "hits": [
+    [
+     18,
+     "stamp"
+    ]
+   ]
+  },
+  {
+   "at": 9347,
+   "tr": "zoom",
+   "amb": "map",
+   "hits": []
+  },
+  {
+   "at": 9552,
+   "tr": "dip",
+   "amb": "city",
+   "hits": []
+  },
+  {
+   "at": 9707,
+   "tr": "whip",
+   "amb": "tension",
+   "hits": [
+    [
+     10,
+     "clamp"
+    ]
+   ]
+  },
+  {
+   "at": 9828,
+   "tr": "dip",
+   "amb": "wind",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     10,
+     "riser"
+    ]
+   ]
+  },
+  {
+   "at": 9923,
+   "tr": "whip",
+   "amb": "servers",
+   "hits": [
+    [
+     0,
+     "impact"
+    ]
+   ]
+  },
+  {
+   "at": 10012,
+   "tr": "cut",
+   "amb": "servers",
+   "hits": []
+  },
+  {
+   "at": 10172,
+   "tr": "whipL",
+   "amb": "lab",
+   "hits": [
+    [
+     10,
+     "ping"
+    ],
+    [
+     26,
+     "ping"
+    ],
+    [
+     42,
+     "ping"
+    ]
+   ]
+  },
+  {
+   "at": 10293,
+   "tr": "whip",
+   "amb": "wind",
+   "hits": [
+    [
+     87,
+     "thud"
+    ],
+    [
+     139,
+     "thud"
+    ],
+    [
+     160,
+     "thud"
+    ],
+    [
+     180,
+     "thud"
+    ],
+    [
+     204,
+     "thud"
+    ],
+    [
+     227,
+     "thud"
+    ],
+    [
+     268,
+     "thud"
+    ]
+   ]
+  },
+  {
+   "at": 10582,
+   "tr": "cut",
+   "amb": "ai",
+   "hits": []
+  },
+  {
+   "at": 10640,
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     78,
+     "stamp"
+    ],
+    [
+     123,
+     "stamp"
+    ],
+    [
+     146,
+     "stamp"
+    ],
+    [
+     170,
+     "stamp"
+    ]
+   ]
+  },
+  {
+   "at": 10847,
+   "tr": "dip",
+   "amb": "tension",
+   "hits": [
+    [
+     55,
+     "impact"
+    ]
+   ]
+  },
+  {
+   "at": 10929,
+   "tr": "zoom",
+   "amb": "map",
+   "hits": []
+  },
+  {
+   "at": 11043,
+   "tr": "whip",
+   "amb": "meeting",
+   "hits": [
+    [
+     16,
+     "slam"
+    ]
+   ]
+  },
+  {
+   "at": 11144,
+   "tr": "whipL",
+   "amb": "servers",
+   "hits": []
+  },
+  {
+   "at": 11327,
+   "tr": "dip",
+   "amb": "tension",
+   "hits": []
+  },
+  {
+   "at": 11495,
+   "tr": "whip",
+   "amb": "servers",
+   "hits": [
+    [
+     0,
+     "riser"
+    ]
+   ]
+  },
+  {
+   "at": 11720,
+   "tr": "dip",
+   "amb": "space",
+   "hits": [
+    [
+     2,
+     "ping"
+    ],
+    [
+     20,
+     "ping"
+    ],
+    [
+     37,
+     "ping"
+    ]
+   ]
+  },
+  {
+   "at": 11880,
+   "tr": "dip",
+   "amb": "space",
+   "hits": [
+    [
+     0,
+     "riser"
+    ]
+   ]
+  },
+  {
+   "at": 12014,
+   "tr": "dip",
+   "amb": "wind",
+   "hits": [
+    [
+     0,
+     "heartbeat"
+    ]
+   ]
+  },
+  {
+   "at": 12296,
+   "tr": "flash",
+   "amb": "black",
+   "hits": [
+    [
+     0,
+     "impact"
+    ]
+   ]
+  },
+  {
+   "at": 12436,
+   "tr": "dip",
+   "amb": "black",
+   "hits": [
+    [
+     0,
+     "title"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,772 @@
+{
+ "title": "America vs China: The Secret War for AI Supremacy",
+ "channel": "The Unknown Era",
+ "notes": "Fact-checked as of December 22, 2026 (docs/aiwar/SOURCES.md). 'tts' is the spoken form; 'caption' a short on-screen label.",
+ "words": 1772,
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "The War Nobody Can See",
+   "file": "intro.wav",
+   "paragraphs": [
+    [
+     {
+      "id": "i1",
+      "text": "There is a war going on right now."
+     },
+     {
+      "id": "i2",
+      "text": "No armies are marching. No missiles are flying."
+     }
+    ],
+    [
+     {
+      "id": "i3",
+      "text": "This war is fought over something smaller than a fingernail."
+     },
+     {
+      "id": "i4",
+      "text": "A chip, etched with billions of tiny switches, made in only a handful of factories on Earth."
+     }
+    ],
+    [
+     {
+      "id": "i5",
+      "text": "Whoever can design these chips, build them and power them can train the most capable artificial intelligence."
+     },
+     {
+      "id": "i6",
+      "text": "And Washington and Beijing have both said they intend to lead the world in AI.",
+      "tts": "And Washington and Beijing have both said they intend to lead the world in A.I.."
+     }
+    ],
+    [
+     {
+      "id": "i7",
+      "text": "On one side, the United States, home of the companies that design the most advanced AI chips.",
+      "tts": "On one side, the United States, home of the companies that design the most advanced A.I. chips."
+     },
+     {
+      "id": "i8",
+      "text": "On the other, China, the world's biggest manufacturing power, racing to build its own."
+     },
+     {
+      "id": "i9",
+      "text": "And in between, an island that makes most of the world's most advanced chips."
+     }
+    ],
+    [
+     {
+      "id": "i10",
+      "text": "This is not a secret plot."
+     },
+     {
+      "id": "i11",
+      "text": "It is a competition fought mostly out of sight: in factories, in export rules, and in data centers that never switch off."
+     }
+    ],
+    [
+     {
+      "id": "i12",
+      "text": "This is America versus China. The secret war for AI supremacy.",
+      "tts": "This is America versus China. The secret war for A.I. supremacy."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ch1",
+   "title": "Why AI Chips Matter",
+   "file": "ch1.wav",
+   "paragraphs": [
+    [
+     {
+      "id": "c1",
+      "text": "To understand this war, start with what artificial intelligence actually needs."
+     },
+     {
+      "id": "c2",
+      "text": "A modern AI model learns by studying huge amounts of text, images and code, adjusting billions of numbers again and again.",
+      "tts": "A modern A.I. model learns by studying huge amounts of text, images and code, adjusting billions of numbers again and again."
+     },
+     {
+      "id": "c3",
+      "text": "That takes an almost unimaginable amount of math."
+     }
+    ],
+    [
+     {
+      "id": "c4",
+      "text": "A typical computer processor has a handful of powerful cores that work through tasks a few at a time."
+     },
+     {
+      "id": "c5",
+      "text": "A graphics processor, or GPU, has thousands of smaller cores working in parallel.",
+      "tts": "A graphics processor, or G.P.U., has thousands of smaller cores working in parallel.",
+      "caption": "GPU \u00b7 GRAPHICS PROCESSING UNIT"
+     },
+     {
+      "id": "c6",
+      "text": "Built to draw video games, GPUs turned out to be perfect for AI.",
+      "tts": "Built to draw video games, G.P.U.s turned out to be perfect for A.I.."
+     }
+    ],
+    [
+     {
+      "id": "c7",
+      "text": "Link tens of thousands of them together and you get an AI data center: a warehouse of machines that can draw as much electricity as a small city.",
+      "tts": "Link tens of thousands of them together and you get an A.I. data center: a warehouse of machines that can draw as much electricity as a small city."
+     }
+    ],
+    [
+     {
+      "id": "c8",
+      "text": "Chips are the engines. Electricity is the fuel. Data is the raw material."
+     },
+     {
+      "id": "c9",
+      "text": "Control the engines, and you can slow down a rival."
+     }
+    ],
+    [
+     {
+      "id": "c10",
+      "text": "That simple idea sits at the heart of the rivalry between the world's two largest economies."
+     },
+     {
+      "id": "c11",
+      "text": "And one company makes most of those engines."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ch2",
+   "title": "Jensen Huang and the Nvidia Empire",
+   "file": "ch2.wav",
+   "paragraphs": [
+    [
+     {
+      "id": "n1",
+      "text": "Jensen Huang was born in Taiwan in 1963 and moved to the United States as a child.",
+      "tts": "Jensen Huang was born in Taiwan in nineteen sixty-three and moved to the United States as a child.",
+      "caption": "JENSEN HUANG"
+     },
+     {
+      "id": "n2",
+      "text": "In 1993, he co-founded Nvidia, a small company making graphics chips for video games.",
+      "tts": "In nineteen ninety-three, he co-founded Nvidia, a small company making graphics chips for video games.",
+      "caption": "NVIDIA \u00b7 FOUNDED 1993"
+     }
+    ],
+    [
+     {
+      "id": "n3",
+      "text": "In 2006, Nvidia released CUDA, software that let scientists program its chips for any kind of heavy math.",
+      "tts": "In two thousand six, Nvidia released Cooda, software that let scientists program its chips for any kind of heavy math.",
+      "caption": "CUDA \u00b7 2006"
+     },
+     {
+      "id": "n4",
+      "text": "Few people noticed at the time."
+     }
+    ],
+    [
+     {
+      "id": "n5",
+      "text": "Then, in 2012, a neural network called AlexNet, trained on just two Nvidia graphics cards, crushed a famous image recognition contest.",
+      "tts": "Then, in twenty twelve, a neural network called Alex Net, trained on just two Nvidia graphics cards, crushed a famous image recognition contest.",
+      "caption": "ALEXNET \u00b7 2012"
+     },
+     {
+      "id": "n6",
+      "text": "The modern AI boom had found its engine.",
+      "tts": "The modern A.I. boom had found its engine."
+     }
+    ],
+    [
+     {
+      "id": "n7",
+      "text": "When ChatGPT arrived in late 2022, demand for Nvidia's data center chips exploded.",
+      "tts": "When Chat G.P.T. arrived in late twenty twenty-two, demand for Nvidia's data center chips exploded.",
+      "caption": "CHATGPT \u00b7 NOV 2022"
+     },
+     {
+      "id": "n8",
+      "text": "In October 2025, Nvidia became the first company ever valued at five trillion dollars.",
+      "tts": "In October, twenty twenty-five, Nvidia became the first company ever valued at five trillion dollars.",
+      "caption": "$5 TRILLION \u00b7 OCT 2025"
+     }
+    ],
+    [
+     {
+      "id": "n9",
+      "text": "But Nvidia designs its chips. It does not manufacture them."
+     },
+     {
+      "id": "n10",
+      "text": "Its most advanced processors are produced by TSMC, in Taiwan.",
+      "tts": "Its most advanced processors are produced by T.S.M.C., in Taiwan."
+     },
+     {
+      "id": "n11",
+      "text": "And for years, one of its biggest markets was China."
+     }
+    ],
+    [
+     {
+      "id": "n12",
+      "text": "That left Nvidia caught in the middle."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ch3",
+   "title": "China's Technological Ambition",
+   "file": "ch3.wav",
+   "paragraphs": [
+    [
+     {
+      "id": "h1",
+      "text": "China has been preparing for this moment for years."
+     },
+     {
+      "id": "h2",
+      "text": "In 2015, Beijing launched Made in China 2025, a plan to lead in high-tech manufacturing.",
+      "tts": "In twenty fifteen, Beijing launched Made in China twenty twenty-five, a plan to lead in high-tech manufacturing.",
+      "caption": "MADE IN CHINA 2025"
+     },
+     {
+      "id": "h3",
+      "text": "In 2017, it set a goal to become the world's leading center of AI innovation by 2030.",
+      "tts": "In twenty seventeen, it set a goal to become the world's leading center of A.I. innovation by twenty thirty.",
+      "caption": "AI DEVELOPMENT PLAN \u00b7 2017"
+     }
+    ],
+    [
+     {
+      "id": "h4",
+      "text": "It has vast amounts of data, millions of engineers, and tech giants such as Alibaba, Tencent, Baidu and ByteDance.",
+      "tts": "It has vast amounts of data, millions of engineers, and tech giants such as Alibaba, Tencent, Bye doo and Byte Dance."
+     }
+    ],
+    [
+     {
+      "id": "h5",
+      "text": "Then came the company that shocked Silicon Valley."
+     },
+     {
+      "id": "h6",
+      "text": "In January 2025, a little-known Chinese lab called DeepSeek released R1, a reasoning model that rivalled top American systems on several tests.",
+      "tts": "In January, twenty twenty-five, a little-known Chinese lab called Deep Seek released R one, a reasoning model that rivalled top American systems on several tests.",
+      "caption": "DEEPSEEK R1 \u00b7 JAN 2025"
+     },
+     {
+      "id": "h7",
+      "text": "DeepSeek said it had trained an earlier model for a fraction of the usual cost, a claim some experts questioned.",
+      "tts": "Deep Seek said it had trained an earlier model for a fraction of the usual cost, a claim some experts questioned.",
+      "caption": "COMPANY'S CLAIM"
+     },
+     {
+      "id": "h8",
+      "text": "On January 27, Nvidia lost nearly six hundred billion dollars in market value in a single day.",
+      "tts": "On January twenty-seventh, Nvidia lost nearly six hundred billion dollars in market value in a single day.",
+      "caption": "NVIDIA \u00b7 JAN 27, 2025"
+     }
+    ],
+    [
+     {
+      "id": "h9",
+      "text": "Meanwhile, Huawei was building China's answer to Nvidia.",
+      "tts": "Meanwhile, Wah way was building China's answer to Nvidia."
+     },
+     {
+      "id": "h10",
+      "text": "Placed on a US trade blacklist in 2019, Huawei surprised Washington in 2023 with a smartphone powered by an advanced chip made in China.",
+      "tts": "Placed on a U.S. trade blacklist in twenty nineteen, Wah way surprised Washington in twenty twenty-three with a smartphone powered by an advanced chip made in China.",
+      "caption": "HUAWEI \u00b7 2023"
+     },
+     {
+      "id": "h11",
+      "text": "Today its Ascend AI chips, made by China's largest chipmaker, SMIC, power a growing number of Chinese data centers.",
+      "tts": "Today its Ascend A.I. chips, made by China's largest chipmaker, S.M.I.C., power a growing number of Chinese data centers."
+     }
+    ],
+    [
+     {
+      "id": "h12",
+      "text": "In December 2026, DeepSeek said its latest model was trained on both Nvidia and Huawei chips.",
+      "tts": "In December, twenty twenty-six, Deep Seek said its latest model was trained on both Nvidia and Wah way chips.",
+      "caption": "DEEPSEEK \u00b7 DEC 2026"
+     },
+     {
+      "id": "h13",
+      "text": "But Huawei's chips still trail Nvidia's best, and China cannot yet make the most advanced chips at scale.",
+      "tts": "But Wah way's chips still trail Nvidia's best, and China cannot yet make the most advanced chips at scale."
+     },
+     {
+      "id": "h14",
+      "text": "To see why, follow a chip from design to factory."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ch4",
+   "title": "The Chip War",
+   "file": "ch4.wav",
+   "paragraphs": [
+    [
+     {
+      "id": "w1",
+      "text": "Making an advanced chip may be the hardest manufacturing job on Earth."
+     },
+     {
+      "id": "w2",
+      "text": "The designs come mostly from American companies like Nvidia, AMD and Apple, using design software that is largely American.",
+      "tts": "The designs come mostly from American companies like Nvidia, A.M.D. and Apple, using design software that is largely American."
+     },
+     {
+      "id": "w3",
+      "text": "The machines that print the finest circuits come from one Dutch company, ASML, and each costs well over a hundred million dollars.",
+      "tts": "The machines that print the finest circuits come from one Dutch company, A.S.M.L., and each costs well over a hundred million dollars.",
+      "caption": "EUV LITHOGRAPHY \u00b7 ASML"
+     }
+    ],
+    [
+     {
+      "id": "w4",
+      "text": "And the most advanced factories are run by TSMC in Taiwan, which makes the vast majority of the world's most cutting-edge chips.",
+      "tts": "And the most advanced factories are run by T.S.M.C. in Taiwan, which makes the vast majority of the world's most cutting-edge chips.",
+      "caption": "TSMC \u00b7 TAIWAN"
+     },
+     {
+      "id": "w5",
+      "text": "Taiwan sits roughly a hundred miles off China's coast."
+     },
+     {
+      "id": "w6",
+      "text": "Beijing claims the self-governed island as its own."
+     },
+     {
+      "id": "w7",
+      "text": "That is why many analysts see Taiwan as one of the most important, and most fragile, points in the global economy."
+     }
+    ],
+    [
+     {
+      "id": "w8",
+      "text": "In October 2022, the United States began restricting sales of advanced AI chips and chipmaking tools to China.",
+      "tts": "In October, twenty twenty-two, the United States began restricting sales of advanced A.I. chips and chipmaking tools to China.",
+      "caption": "U.S. EXPORT CONTROLS \u00b7 OCT 2022"
+     },
+     {
+      "id": "w9",
+      "text": "Washington said the aim was to keep the most powerful computing away from China's military."
+     },
+     {
+      "id": "w10",
+      "text": "The Netherlands and Japan later added limits of their own."
+     }
+    ],
+    [
+     {
+      "id": "w11",
+      "text": "China answered with money, pouring tens of billions of dollars into its own chip industry."
+     },
+     {
+      "id": "w12",
+      "text": "And with leverage of its own: rare earth minerals, which China dominates and modern electronics depend on."
+     }
+    ],
+    [
+     {
+      "id": "w13",
+      "text": "TSMC is now building factories in Arizona, and in December 2026 it announced another hundred billion dollars of investment there.",
+      "tts": "T.S.M.C. is now building factories in Arizona, and in December, twenty twenty-six it announced another hundred billion dollars of investment there.",
+      "caption": "TSMC ARIZONA \u00b7 DEC 2026"
+     },
+     {
+      "id": "w14",
+      "text": "Yet the most advanced chips are still made overwhelmingly in Taiwan."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ch5",
+   "title": "Donald Trump and the Political Battle",
+   "file": "ch5.wav",
+   "paragraphs": [
+    [
+     {
+      "id": "p1",
+      "text": "Donald Trump made the rivalry with China a central theme of his politics."
+     },
+     {
+      "id": "p2",
+      "text": "In his first term, his administration put tariffs on hundreds of billions of dollars of Chinese goods and added Huawei to a trade blacklist.",
+      "tts": "In his first term, his administration put tariffs on hundreds of billions of dollars of Chinese goods and added Wah way to a trade blacklist.",
+      "caption": "FIRST TERM \u00b7 2018\u20132019"
+     }
+    ],
+    [
+     {
+      "id": "p3",
+      "text": "When he returned to the White House in January 2025, his message on AI was simple: build faster at home.",
+      "tts": "When he returned to the White House in January, twenty twenty-five, his message on A.I. was simple: build faster at home."
+     },
+     {
+      "id": "p4",
+      "text": "He announced Stargate, a private AI infrastructure venture of up to five hundred billion dollars.",
+      "tts": "He announced Stargate, a private A.I. infrastructure venture of up to five hundred billion dollars.",
+      "caption": "STARGATE \u00b7 JAN 2025"
+     },
+     {
+      "id": "p5",
+      "text": "His AI Action Plan called for more data centers, fewer regulations, and American AI exported to allies.",
+      "tts": "His A.I. Action Plan called for more data centers, fewer regulations, and American A.I. exported to allies.",
+      "caption": "AI ACTION PLAN \u00b7 JULY 2025"
+     }
+    ],
+    [
+     {
+      "id": "p6",
+      "text": "Then came the trade war."
+     },
+     {
+      "id": "p7",
+      "text": "In April 2025, tariffs between the two countries soared above one hundred percent, before both sides stepped back.",
+      "tts": "In April, twenty twenty-five, tariffs between the two countries soared above one hundred percent, before both sides stepped back.",
+      "caption": "TARIFFS \u00b7 APRIL 2025"
+     },
+     {
+      "id": "p8",
+      "text": "In October, China expanded its controls on rare earth exports."
+     },
+     {
+      "id": "p9",
+      "text": "Weeks later, Trump and China's leader, Xi Jinping, met in South Korea and agreed to a one-year truce.",
+      "tts": "Weeks later, Trump and China's leader, Shee Jinping, met in South Korea and agreed to a one-year truce.",
+      "caption": "BUSAN, SOUTH KOREA \u00b7 OCT 2025"
+     },
+     {
+      "id": "p10",
+      "text": "In May 2026, Trump visited Beijing.",
+      "tts": "In May, twenty twenty-six, Trump visited Beijing.",
+      "caption": "BEIJING \u00b7 MAY 2026"
+     }
+    ],
+    [
+     {
+      "id": "p11",
+      "text": "On chips, Trump took a different path from his predecessor."
+     },
+     {
+      "id": "p12",
+      "text": "He scrapped a Biden-era rule that would have limited AI chip exports around the world.",
+      "tts": "He scrapped a Biden era rule that would have limited A.I. chip exports around the world."
+     },
+     {
+      "id": "p13",
+      "text": "And he began allowing some chip sales to China, as long as the US government received a share of the money.",
+      "tts": "And he began allowing some chip sales to China, as long as the U.S. government received a share of the money."
+     },
+     {
+      "id": "p14",
+      "text": "That approach led to the most controversial chip decision of all."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ch6",
+   "title": "The Nvidia H200 Controversy",
+   "file": "ch6.wav",
+   "paragraphs": [
+    [
+     {
+      "id": "x1",
+      "text": "The H200 is one of Nvidia's most powerful chips from its previous generation, called Hopper.",
+      "tts": "The H two hundred is one of Nvidia's most powerful chips from its previous generation, called Hopper."
+     },
+     {
+      "id": "x2",
+      "text": "In December 2025, Trump announced that Nvidia could sell it to approved customers in China, with twenty-five percent going to the US government.",
+      "tts": "In December, twenty twenty-five, Trump announced that Nvidia could sell it to approved customers in China, with twenty-five percent going to the U.S. government.",
+      "caption": "ANNOUNCED \u00b7 DEC 2025"
+     },
+     {
+      "id": "x3",
+      "text": "In January 2026, it became official: export licenses reviewed case by case, and a twenty-five percent tariff on the chips.",
+      "tts": "In January, twenty twenty-six, it became official: export licenses reviewed case by case, and a twenty-five percent tariff on the chips.",
+      "caption": "IN FORCE \u00b7 JAN 2026"
+     }
+    ],
+    [
+     {
+      "id": "x4",
+      "text": "Supporters said it would keep Chinese companies using American technology and bring money back to America."
+     },
+     {
+      "id": "x5",
+      "text": "Critics in both parties warned it could hand China the computing power it was struggling to build."
+     }
+    ],
+    [
+     {
+      "id": "x6",
+      "text": "By May 2026, Washington had approved more than eight hundred thousand H200s and similar chips for Chinese buyers, according to a congressional committee.",
+      "tts": "By May, twenty twenty-six, Washington had approved more than eight hundred thousand H two hundreds and similar chips for Chinese buyers, according to a congressional committee.",
+      "caption": "APPROVED: 879,000+ CHIPS"
+     },
+     {
+      "id": "x7",
+      "text": "But far fewer were delivered."
+     },
+     {
+      "id": "x8",
+      "text": "Beijing, pushing its companies toward domestic chips, held back on approving imports."
+     },
+     {
+      "id": "x9",
+      "text": "In November 2026, Nvidia said it had stopped shipping H200s to China.",
+      "tts": "In November, twenty twenty-six, Nvidia said it had stopped shipping H two hundreds to China.",
+      "caption": "NVIDIA \u00b7 NOV 2026"
+     }
+    ],
+    [
+     {
+      "id": "x10",
+      "text": "In December, federal prosecutors charged three men with allegedly diverting more than two and a half billion dollars of servers with Nvidia chips to China.",
+      "caption": "ALLEGED \u00b7 DEC 2026"
+     },
+     {
+      "id": "x11",
+      "text": "Nvidia itself was not charged."
+     }
+    ],
+    [
+     {
+      "id": "x12",
+      "text": "Days later, Congress passed a package of bills to tighten AI chip exports.",
+      "tts": "Days later, Congress passed a package of bills to tighten A.I. chip exports.",
+      "caption": "PASSED BY CONGRESS \u00b7 DEC 21, 2026"
+     },
+     {
+      "id": "x13",
+      "text": "It is not law yet. As this film was made, it was waiting for the president's decision.",
+      "caption": "NOT YET LAW"
+     }
+    ],
+    [
+     {
+      "id": "x14",
+      "text": "One chip. Two capitals. And still no final answer."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ch7",
+   "title": "Elon Musk and the Next AI Revolution",
+   "file": "ch7.wav",
+   "paragraphs": [
+    [
+     {
+      "id": "m1",
+      "text": "While governments argue over chips, Elon Musk is buying them by the hundreds of thousands."
+     },
+     {
+      "id": "m2",
+      "text": "In 2023, he launched xAI and its chatbot, Grok.",
+      "tts": "In twenty twenty-three, he launched X A.I. and its chatbot, Grok.",
+      "caption": "xAI \u00b7 2023"
+     },
+     {
+      "id": "m3",
+      "text": "In Memphis, Tennessee, xAI built Colossus, one of the largest AI supercomputers in the world, filled with Nvidia chips.",
+      "tts": "In Memphis, Tennessee, X A.I. built Colossus, one of the largest A.I. supercomputers in the world, filled with Nvidia chips.",
+      "caption": "COLOSSUS \u00b7 MEMPHIS"
+     },
+     {
+      "id": "m4",
+      "text": "Its successor, Colossus 2, is designed to run at the scale of a gigawatt."
+     }
+    ],
+    [
+     {
+      "id": "m5",
+      "text": "In February 2026, SpaceX acquired xAI, bringing rockets, satellites and AI under one roof.",
+      "tts": "In February, twenty twenty-six, SpaceX acquired X A.I., bringing rockets, satellites and A.I. under one roof.",
+      "caption": "SPACEX + xAI \u00b7 FEB 2026"
+     },
+     {
+      "id": "m6",
+      "text": "At Tesla, Musk is betting on AI in the physical world: cars that drive themselves, and humanoid robots called Optimus.",
+      "tts": "At Tesla, Musk is betting on A.I. in the physical world: cars that drive themselves, and humanoid robots called Optimus."
+     },
+     {
+      "id": "m7",
+      "text": "Tesla launched a small robotaxi service in Austin in 2025 and has been expanding it since.",
+      "tts": "Tesla launched a small robotaxi service in Austin in twenty twenty-five and has been expanding it since.",
+      "caption": "ROBOTAXI \u00b7 AUSTIN \u00b7 2025"
+     }
+    ],
+    [
+     {
+      "id": "m8",
+      "text": "Musk's companies also show how tangled this rivalry is."
+     },
+     {
+      "id": "m9",
+      "text": "One of Tesla's most productive factories is in Shanghai, and China is one of its biggest markets.",
+      "caption": "TESLA \u00b7 SHANGHAI"
+     },
+     {
+      "id": "m10",
+      "text": "Competition is real, but American and Chinese companies still depend on each other."
+     }
+    ],
+    [
+     {
+      "id": "m11",
+      "text": "And every one of these machines needs one thing above all."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ch8",
+   "title": "The Hidden Battle for Energy and Data",
+   "file": "ch8.wav",
+   "paragraphs": [
+    [
+     {
+      "id": "e1",
+      "text": "Electricity."
+     },
+     {
+      "id": "e2",
+      "text": "In 2025, data centers used about one and a half percent of the world's electricity, roughly as much as Germany.",
+      "tts": "In twenty twenty-five, data centers used about one and a half percent of the world's electricity, roughly as much as Germany.",
+      "caption": "DATA CENTERS \u00b7 2025 \u00b7 IEA"
+     },
+     {
+      "id": "e3",
+      "text": "The International Energy Agency expects that to nearly double by 2030.",
+      "tts": "The International Energy Agency expects that to nearly double by twenty thirty.",
+      "caption": "IEA BASE CASE"
+     },
+     {
+      "id": "e4",
+      "text": "Every chip turns power into heat, so giant halls need cooling systems running day and night, many of them using water."
+     }
+    ],
+    [
+     {
+      "id": "e5",
+      "text": "Here, many analysts say, China has an edge."
+     },
+     {
+      "id": "e6",
+      "text": "In 2025, it added roughly ten times as much new power capacity as the United States.",
+      "tts": "In twenty twenty-five, it added roughly ten times as much new power capacity as the United States.",
+      "caption": "NEW POWER CAPACITY \u00b7 2025"
+     },
+     {
+      "id": "e7",
+      "text": "America has the best chips but is short on power. China has the power but is short on the best chips."
+     }
+    ],
+    [
+     {
+      "id": "e8",
+      "text": "For American families, the boom is not abstract."
+     },
+     {
+      "id": "e9",
+      "text": "In the largest US power grid, an independent monitor linked billions of dollars in added power costs to data center demand.",
+      "tts": "In the largest U.S. power grid, an independent monitor linked billions of dollars in added power costs to data center demand.",
+      "caption": "PJM GRID \u00b7 MARKET MONITOR"
+     },
+     {
+      "id": "e10",
+      "text": "Supporters point to construction jobs and tax revenue. Critics note that once built, the giant halls employ relatively few people."
+     }
+    ],
+    [
+     {
+      "id": "e11",
+      "text": "The race for AI is also a race for power plants.",
+      "tts": "The race for A.I. is also a race for power plants."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "final",
+   "title": "Who Will Control the Future?",
+   "file": "final.wav",
+   "paragraphs": [
+    [
+     {
+      "id": "f1",
+      "text": "So who is winning?"
+     },
+     {
+      "id": "f2",
+      "text": "The honest answer: no one, yet."
+     }
+    ],
+    [
+     {
+      "id": "f3",
+      "text": "America leads in the most advanced chips, the biggest AI companies, and the money flowing into them.",
+      "tts": "America leads in the most advanced chips, the biggest A.I. companies, and the money flowing into them."
+     },
+     {
+      "id": "f4",
+      "text": "China is strong in manufacturing, in electricity, and in open AI models that anyone can download.",
+      "tts": "China is strong in manufacturing, in electricity, and in open A.I. models that anyone can download."
+     },
+     {
+      "id": "f5",
+      "text": "And Taiwan makes the chips that both sides depend on."
+     }
+    ],
+    [
+     {
+      "id": "f6",
+      "text": "Export controls may slow China down. They may also push it to build everything itself."
+     },
+     {
+      "id": "f7",
+      "text": "Selling chips may keep China using American technology, or help it catch up faster."
+     }
+    ],
+    [
+     {
+      "id": "f8",
+      "text": "The decisions being made right now, in Washington, in Beijing, in Taipei, and inside a few companies, will shape the decades ahead."
+     }
+    ],
+    [
+     {
+      "id": "f9",
+      "text": "Artificial intelligence may become the most powerful tool humanity has ever built."
+     },
+     {
+      "id": "f10",
+      "text": "The real question is not only who builds it first."
+     },
+     {
+      "id": "f11",
+      "text": "It is who decides how it is used."
+     }
+    ]
+   ]
+  }
+ ]
+}

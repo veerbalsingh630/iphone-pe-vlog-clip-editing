@@ -1,0 +1,23 @@
+# Secrets and local settings: never commit these
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# OS and Python clutter
+.DS_Store
+__pycache__/
+*.pyc
+
+# ---- vlog-panipat: only the scripts are kept; footage, models and renders are not ----
+vlog-panipat/raw/
+vlog-panipat/models/
+vlog-panipat/out/
+vlog-panipat/sheets/
+vlog-panipat/thumb/
+vlog-panipat/work/*
+!vlog-panipat/work/*.py
+!vlog-panipat/work/*.sh
+vlog-panipat/music/*.wav
+vlog-panipat/music/*.png

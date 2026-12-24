@@ -1,0 +1,3001 @@
+{
+ "fps": 30,
+ "total": 19290,
+ "shots": [
+  {
+   "at": 0,
+   "end": 271,
+   "name": "spotlight",
+   "tr": "cut",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "heartbeat"
+    ],
+    [
+     40,
+     "heartbeat"
+    ],
+    [
+     122,
+     "crack"
+    ]
+   ]
+  },
+  {
+   "at": 271,
+   "end": 360,
+   "name": "four years",
+   "tr": "whip",
+   "amb": "campus",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 360,
+   "end": 441,
+   "name": "tuition",
+   "tr": "zoom",
+   "amb": "room",
+   "hits": [
+    [
+     2,
+     "cash"
+    ],
+    [
+     8,
+     "sadtrombone"
+    ]
+   ]
+  },
+  {
+   "at": 441,
+   "end": 549,
+   "name": "all-nighter",
+   "tr": "dip",
+   "amb": "night",
+   "hits": [
+    [
+     0,
+     "tick"
+    ]
+   ]
+  },
+  {
+   "at": 549,
+   "end": 642,
+   "name": "big day",
+   "tr": "flash",
+   "amb": "cheer",
+   "hits": [
+    [
+     44,
+     "swoosh"
+    ],
+    [
+     48,
+     "cheer"
+    ]
+   ]
+  },
+  {
+   "at": 642,
+   "end": 710,
+   "name": "parents",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     4,
+     "sparkle"
+    ]
+   ]
+  },
+  {
+   "at": 710,
+   "end": 781,
+   "name": "grandma",
+   "tr": "whip",
+   "amb": "birds",
+   "hits": [
+    [
+     8,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 781,
+   "end": 822,
+   "name": "twice",
+   "tr": "cut",
+   "amb": "birds",
+   "hits": [
+    [
+     4,
+     "boing"
+    ],
+    [
+     10,
+     "crickets"
+    ]
+   ]
+  },
+  {
+   "at": 822,
+   "end": 892,
+   "name": "secure",
+   "tr": "dip",
+   "amb": "dawn",
+   "hits": [
+    [
+     0,
+     "swell"
+    ]
+   ]
+  },
+  {
+   "at": 892,
+   "end": 937,
+   "name": "machine",
+   "tr": "glitch",
+   "amb": "lab",
+   "hits": [
+    [
+     0,
+     "drop"
+    ],
+    [
+     16,
+     "sting"
+    ]
+   ]
+  },
+  {
+   "at": 937,
+   "end": 1077,
+   "name": "skills",
+   "tr": "glitch",
+   "amb": "servers",
+   "hits": [
+    [
+     16,
+     "ping"
+    ],
+    [
+     62,
+     "ping"
+    ],
+    [
+     78,
+     "ping"
+    ]
+   ]
+  },
+  {
+   "at": 1077,
+   "end": 1172,
+   "name": "never sleeps",
+   "tr": "whip",
+   "amb": "office-night",
+   "hits": [
+    [
+     82,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 1172,
+   "end": 1236,
+   "name": "cap on robot",
+   "tr": "cut",
+   "amb": "lab",
+   "hits": [
+    [
+     28,
+     "slide"
+    ],
+    [
+     44,
+     "boing"
+    ]
+   ]
+  },
+  {
+   "at": 1236,
+   "end": 1374,
+   "name": "musk stage",
+   "tr": "dip",
+   "amb": "hall",
+   "hits": [
+    [
+     0,
+     "boom"
+    ]
+   ]
+  },
+  {
+   "at": 1374,
+   "end": 1472,
+   "name": "future city",
+   "tr": "zoom",
+   "amb": "city-future",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 1472,
+   "end": 1551,
+   "name": "worried",
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "heartbeat"
+    ],
+    [
+     30,
+     "heartbeat"
+    ]
+   ]
+  },
+  {
+   "at": 1551,
+   "end": 1643,
+   "name": "disappearing",
+   "tr": "cut",
+   "amb": "room",
+   "hits": [
+    [
+     8,
+     "riser"
+    ]
+   ]
+  },
+  {
+   "at": 1643,
+   "end": 1718,
+   "name": "title",
+   "tr": "flash",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "boom"
+    ],
+    [
+     18,
+     "stamp"
+    ]
+   ]
+  },
+  {
+   "at": 1718,
+   "end": 1864,
+   "name": "time tunnel",
+   "tr": "zoom",
+   "amb": "wind",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     40,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 1864,
+   "end": 2058,
+   "name": "1950s computer",
+   "tr": "dip",
+   "amb": "machine",
+   "hits": [
+    [
+     0,
+     "clunk"
+    ]
+   ]
+  },
+  {
+   "at": 2058,
+   "end": 2117,
+   "name": "1980s desk",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     12,
+     "beep"
+    ]
+   ]
+  },
+  {
+   "at": 2117,
+   "end": 2174,
+   "name": "pockets",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     22,
+     "ping"
+    ]
+   ]
+  },
+  {
+   "at": 2174,
+   "end": 2273,
+   "name": "essays",
+   "tr": "glitch",
+   "amb": "servers",
+   "hits": [
+    [
+     6,
+     "pages"
+    ]
+   ]
+  },
+  {
+   "at": 2273,
+   "end": 2318,
+   "name": "images",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     4,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 2318,
+   "end": 2354,
+   "name": "software",
+   "tr": "whip",
+   "amb": "servers",
+   "hits": [
+    [
+     0,
+     "typing"
+    ]
+   ]
+  },
+  {
+   "at": 2354,
+   "end": 2430,
+   "name": "explains",
+   "tr": "zoom",
+   "amb": "servers",
+   "hits": [
+    [
+     0,
+     "sparkle"
+    ]
+   ]
+  },
+  {
+   "at": 2430,
+   "end": 2535,
+   "name": "money in",
+   "tr": "flash",
+   "amb": "servers",
+   "hits": [
+    [
+     0,
+     "cash"
+    ],
+    [
+     20,
+     "cash"
+    ]
+   ]
+  },
+  {
+   "at": 2535,
+   "end": 2657,
+   "name": "chips",
+   "tr": "zoom",
+   "amb": "servers",
+   "hits": [
+    [
+     0,
+     "hum"
+    ]
+   ]
+  },
+  {
+   "at": 2657,
+   "end": 2763,
+   "name": "robots",
+   "tr": "whip",
+   "amb": "factory",
+   "hits": [
+    [
+     4,
+     "servo"
+    ],
+    [
+     58,
+     "servo"
+    ],
+    [
+     75,
+     "clank"
+    ]
+   ]
+  },
+  {
+   "at": 2763,
+   "end": 2849,
+   "name": "driverless",
+   "tr": "whip",
+   "amb": "road",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     8,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 2849,
+   "end": 2975,
+   "name": "smarter",
+   "tr": "dip",
+   "amb": "servers",
+   "hits": [
+    [
+     0,
+     "riser"
+    ]
+   ]
+  },
+  {
+   "at": 2975,
+   "end": 3059,
+   "name": "cheaper",
+   "tr": "cut",
+   "amb": "void",
+   "hits": [
+    [
+     18,
+     "scratch"
+    ],
+    [
+     22,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 3059,
+   "end": 3220,
+   "name": "library",
+   "tr": "dip",
+   "amb": "library",
+   "hits": [
+    [
+     10,
+     "shh"
+    ]
+   ]
+  },
+  {
+   "at": 3220,
+   "end": 3255,
+   "name": "professor",
+   "tr": "whip",
+   "amb": "hall",
+   "hits": [
+    [
+     0,
+     "chalk"
+    ]
+   ]
+  },
+  {
+   "at": 3255,
+   "end": 3316,
+   "name": "textbook",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "thud"
+    ],
+    [
+     10,
+     "cash"
+    ]
+   ]
+  },
+  {
+   "at": 3316,
+   "end": 3406,
+   "name": "library in phone",
+   "tr": "zoom",
+   "amb": "servers",
+   "hits": [
+    [
+     0,
+     "suck"
+    ]
+   ]
+  },
+  {
+   "at": 3406,
+   "end": 3461,
+   "name": "talks back",
+   "tr": "cut",
+   "amb": "room",
+   "hits": [
+    [
+     4,
+     "boing"
+    ]
+   ]
+  },
+  {
+   "at": 3461,
+   "end": 3570,
+   "name": "receipt",
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "printer"
+    ]
+   ]
+  },
+  {
+   "at": 3570,
+   "end": 3750,
+   "name": "receipt reveal",
+   "tr": "cut",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "printer"
+    ],
+    [
+     10,
+     "sting"
+    ]
+   ]
+  },
+  {
+   "at": 3750,
+   "end": 3868,
+   "name": "schoolhouse 1900",
+   "tr": "dip",
+   "amb": "birds",
+   "hits": [
+    [
+     10,
+     "bell"
+    ]
+   ]
+  },
+  {
+   "at": 3868,
+   "end": 3936,
+   "name": "formula",
+   "tr": "zoom",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "paper"
+    ]
+   ]
+  },
+  {
+   "at": 3936,
+   "end": 4053,
+   "name": "conveyor A",
+   "tr": "whip",
+   "amb": "factory",
+   "hits": [
+    [
+     0,
+     "ding"
+    ],
+    [
+     32,
+     "ding"
+    ],
+    [
+     78,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 4053,
+   "end": 4166,
+   "name": "conveyor B",
+   "tr": "whip",
+   "amb": "factory",
+   "hits": [
+    [
+     0,
+     "ding"
+    ],
+    [
+     42,
+     "ding"
+    ],
+    [
+     70,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 4166,
+   "end": 4235,
+   "name": "repeat",
+   "tr": "zoom",
+   "amb": "factory",
+   "hits": [
+    [
+     0,
+     "boing"
+    ],
+    [
+     20,
+     "tick"
+    ]
+   ]
+  },
+  {
+   "at": 4235,
+   "end": 4337,
+   "name": "built the world",
+   "tr": "dip",
+   "amb": "city",
+   "hits": [
+    [
+     0,
+     "swell"
+    ]
+   ]
+  },
+  {
+   "at": 4337,
+   "end": 4421,
+   "name": "better life",
+   "tr": "whip",
+   "amb": "birds",
+   "hits": [
+    [
+     4,
+     "sparkle"
+    ]
+   ]
+  },
+  {
+   "at": 4421,
+   "end": 4494,
+   "name": "snail",
+   "tr": "cut",
+   "amb": "birds",
+   "hits": [
+    [
+     30,
+     "jet"
+    ]
+   ]
+  },
+  {
+   "at": 4494,
+   "end": 4626,
+   "name": "century",
+   "tr": "dip",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 4626,
+   "end": 4673,
+   "name": "rows",
+   "tr": "whip",
+   "amb": "room",
+   "hits": []
+  },
+  {
+   "at": 4673,
+   "end": 4719,
+   "name": "teacher",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "chalk"
+    ]
+   ]
+  },
+  {
+   "at": 4719,
+   "end": 4796,
+   "name": "bell",
+   "tr": "cut",
+   "amb": "room",
+   "hits": [
+    [
+     4,
+     "bell"
+    ],
+    [
+     12,
+     "pop"
+    ],
+    [
+     15,
+     "pop"
+    ],
+    [
+     18,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 4796,
+   "end": 4880,
+   "name": "flashcards",
+   "tr": "dip",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "flip"
+    ]
+   ]
+  },
+  {
+   "at": 4880,
+   "end": 4976,
+   "name": "capital",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     18,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 4976,
+   "end": 5045,
+   "name": "cookbook",
+   "tr": "whip",
+   "amb": "kitchen",
+   "hits": [
+    [
+     4,
+     "sparkle"
+    ]
+   ]
+  },
+  {
+   "at": 5045,
+   "end": 5129,
+   "name": "burnt",
+   "tr": "cut",
+   "amb": "kitchen",
+   "hits": [
+    [
+     0,
+     "poof"
+    ],
+    [
+     6,
+     "alarm"
+    ]
+   ]
+  },
+  {
+   "at": 5129,
+   "end": 5249,
+   "name": "bill grows",
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "printer"
+    ]
+   ]
+  },
+  {
+   "at": 5249,
+   "end": 5382,
+   "name": "debt mountain",
+   "tr": "zoom",
+   "amb": "wind",
+   "hits": [
+    [
+     10,
+     "riser"
+    ],
+    [
+     70,
+     "boom"
+    ]
+   ]
+  },
+  {
+   "at": 5382,
+   "end": 5520,
+   "name": "quiz show",
+   "tr": "flash",
+   "amb": "gameshow",
+   "hits": [
+    [
+     4,
+     "buzzer"
+    ],
+    [
+     40,
+     "buzzer"
+    ],
+    [
+     76,
+     "buzzer"
+    ]
+   ]
+  },
+  {
+   "at": 5520,
+   "end": 5628,
+   "name": "questions",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     26,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 5628,
+   "end": 5690,
+   "name": "pipe",
+   "tr": "whip",
+   "amb": "water",
+   "hits": [
+    [
+     30,
+     "ratchet"
+    ],
+    [
+     34,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 5690,
+   "end": 5743,
+   "name": "adapt",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "swoosh"
+    ],
+    [
+     7,
+     "swoosh"
+    ],
+    [
+     14,
+     "swoosh"
+    ],
+    [
+     21,
+     "swoosh"
+    ]
+   ]
+  },
+  {
+   "at": 5743,
+   "end": 5856,
+   "name": "silhouette",
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "drone"
+    ],
+    [
+     30,
+     "sting"
+    ]
+   ]
+  },
+  {
+   "at": 5856,
+   "end": 6000,
+   "name": "silhouette rocket",
+   "tr": "cut",
+   "amb": "void",
+   "hits": [
+    [
+     20,
+     "rocket"
+    ]
+   ]
+  },
+  {
+   "at": 6000,
+   "end": 6119,
+   "name": "musk walk",
+   "tr": "dip",
+   "amb": "hall",
+   "hits": [
+    [
+     0,
+     "boom"
+    ]
+   ]
+  },
+  {
+   "at": 6119,
+   "end": 6239,
+   "name": "musk empire",
+   "tr": "whip",
+   "amb": "hall",
+   "hits": [
+    [
+     30,
+     "pop"
+    ],
+    [
+     49,
+     "pop"
+    ],
+    [
+     72,
+     "pop"
+    ],
+    [
+     95,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 6239,
+   "end": 6337,
+   "name": "on stage",
+   "tr": "flash",
+   "amb": "crowd",
+   "hits": [
+    [
+     0,
+     "cheer"
+    ]
+   ]
+  },
+  {
+   "at": 6337,
+   "end": 6469,
+   "name": "conference",
+   "tr": "dip",
+   "amb": "hall",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 6469,
+   "end": 6541,
+   "name": "quote college",
+   "tr": "flash",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "boom"
+    ]
+   ]
+  },
+  {
+   "at": 6541,
+   "end": 6635,
+   "name": "for free",
+   "tr": "zoom",
+   "amb": "servers",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     10,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 6635,
+   "end": 6771,
+   "name": "fun",
+   "tr": "whip",
+   "amb": "cheer",
+   "hits": [
+    [
+     6,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 6771,
+   "end": 6827,
+   "name": "chores",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     6,
+     "tick"
+    ],
+    [
+     14,
+     "tick"
+    ],
+    [
+     22,
+     "tick"
+    ],
+    [
+     30,
+     "tick"
+    ]
+   ]
+  },
+  {
+   "at": 6827,
+   "end": 6894,
+   "name": "quote chores",
+   "tr": "flash",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "boom"
+    ]
+   ]
+  },
+  {
+   "at": 6894,
+   "end": 6996,
+   "name": "mom says",
+   "tr": "cut",
+   "amb": "kitchen",
+   "hits": [
+    [
+     10,
+     "pop"
+    ],
+    [
+     20,
+     "crickets"
+    ]
+   ]
+  },
+  {
+   "at": 6996,
+   "end": 7140,
+   "name": "hiring",
+   "tr": "dip",
+   "amb": "office",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 7140,
+   "end": 7306,
+   "name": "post card",
+   "tr": "zoom",
+   "amb": "void",
+   "hits": [
+    [
+     8,
+     "pop"
+    ],
+    [
+     34,
+     "pop"
+    ],
+    [
+     60,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 7306,
+   "end": 7379,
+   "name": "no paper",
+   "tr": "whip",
+   "amb": "office",
+   "hits": [
+    [
+     12,
+     "swoosh"
+    ]
+   ]
+  },
+  {
+   "at": 7379,
+   "end": 7443,
+   "name": "show me",
+   "tr": "whip",
+   "amb": "office",
+   "hits": [
+    [
+     0,
+     "drone"
+    ],
+    [
+     20,
+     "cheer"
+    ]
+   ]
+  },
+  {
+   "at": 7443,
+   "end": 7491,
+   "name": "twist",
+   "tr": "cut",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "scratch"
+    ],
+    [
+     4,
+     "sting"
+    ]
+   ]
+  },
+  {
+   "at": 7491,
+   "end": 7582,
+   "name": "two degrees",
+   "tr": "flash",
+   "amb": "campus",
+   "hits": [
+    [
+     8,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 7582,
+   "end": 7712,
+   "name": "two frames",
+   "tr": "whip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "thump"
+    ],
+    [
+     16,
+     "thump"
+    ]
+   ]
+  },
+  {
+   "at": 7712,
+   "end": 7854,
+   "name": "accepted",
+   "tr": "zoom",
+   "amb": "room",
+   "hits": [
+    [
+     6,
+     "paper"
+    ],
+    [
+     30,
+     "stamp"
+    ]
+   ]
+  },
+  {
+   "at": 7854,
+   "end": 7922,
+   "name": "left after",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     4,
+     "flip"
+    ],
+    [
+     20,
+     "door"
+    ]
+   ]
+  },
+  {
+   "at": 7922,
+   "end": 7953,
+   "name": "two days",
+   "tr": "cut",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "boom"
+    ]
+   ]
+  },
+  {
+   "at": 7953,
+   "end": 8065,
+   "name": "overdue",
+   "tr": "whip",
+   "amb": "library",
+   "hits": [
+    [
+     0,
+     "flip"
+    ],
+    [
+     40,
+     "stamp"
+    ]
+   ]
+  },
+  {
+   "at": 8065,
+   "end": 8174,
+   "name": "reader",
+   "tr": "dip",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "page"
+    ]
+   ]
+  },
+  {
+   "at": 8174,
+   "end": 8314,
+   "name": "walls fall",
+   "tr": "whip",
+   "amb": "birds",
+   "hits": [
+    [
+     30,
+     "crash"
+    ],
+    [
+     44,
+     "swell"
+    ]
+   ]
+  },
+  {
+   "at": 8314,
+   "end": 8458,
+   "name": "help wanted",
+   "tr": "dip",
+   "amb": "city",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 8458,
+   "end": 8569,
+   "name": "grad team",
+   "tr": "whip",
+   "amb": "office",
+   "hits": [
+    [
+     0,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 8569,
+   "end": 8613,
+   "name": "meetings",
+   "tr": "whip",
+   "amb": "office",
+   "hits": [
+    [
+     0,
+     "flip"
+    ],
+    [
+     18,
+     "flip"
+    ]
+   ]
+  },
+  {
+   "at": 8613,
+   "end": 8660,
+   "name": "coffee tower",
+   "tr": "whip",
+   "amb": "office",
+   "hits": [
+    [
+     0,
+     "pour"
+    ],
+    [
+     10,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 8660,
+   "end": 8879,
+   "name": "ai checklist",
+   "tr": "glitch",
+   "amb": "servers",
+   "hits": [
+    [
+     64,
+     "ding"
+    ],
+    [
+     101,
+     "ding"
+    ],
+    [
+     144,
+     "ding"
+    ],
+    [
+     175,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 8879,
+   "end": 8990,
+   "name": "professionals fade",
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "drone"
+    ],
+    [
+     10,
+     "whoosh"
+    ],
+    [
+     22,
+     "whoosh"
+    ],
+    [
+     34,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 8990,
+   "end": 9014,
+   "name": "NO",
+   "tr": "flash",
+   "amb": "cheer",
+   "hits": [
+    [
+     0,
+     "boom"
+    ]
+   ]
+  },
+  {
+   "at": 9014,
+   "end": 9160,
+   "name": "triptych",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "swoosh"
+    ],
+    [
+     33,
+     "swoosh"
+    ],
+    [
+     59,
+     "swoosh"
+    ]
+   ]
+  },
+  {
+   "at": 9160,
+   "end": 9207,
+   "name": "relief",
+   "tr": "whip",
+   "amb": "plane",
+   "hits": [
+    [
+     18,
+     "sigh"
+    ]
+   ]
+  },
+  {
+   "at": 9207,
+   "end": 9309,
+   "name": "flap board",
+   "tr": "zoom",
+   "amb": "station",
+   "hits": [
+    [
+     0,
+     "flap"
+    ]
+   ]
+  },
+  {
+   "at": 9309,
+   "end": 9398,
+   "name": "report",
+   "tr": "dip",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "thud"
+    ]
+   ]
+  },
+  {
+   "at": 9398,
+   "end": 9615,
+   "name": "jobs bars",
+   "tr": "zoom",
+   "amb": "servers",
+   "hits": [
+    [
+     0,
+     "riser"
+    ],
+    [
+     140,
+     "drop"
+    ]
+   ]
+  },
+  {
+   "at": 9615,
+   "end": 9804,
+   "name": "skills pie",
+   "tr": "whip",
+   "amb": "servers",
+   "hits": [
+    [
+     30,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 9804,
+   "end": 9877,
+   "name": "states",
+   "tr": "whip",
+   "amb": "servers",
+   "hits": [
+    [
+     6,
+     "tick"
+    ]
+   ]
+  },
+  {
+   "at": 9877,
+   "end": 9983,
+   "name": "posting",
+   "tr": "zoom",
+   "amb": "room",
+   "hits": [
+    [
+     10,
+     "marker"
+    ]
+   ]
+  },
+  {
+   "at": 9983,
+   "end": 10076,
+   "name": "future interview",
+   "tr": "glitch",
+   "amb": "future",
+   "hits": [
+    [
+     0,
+     "door"
+    ]
+   ]
+  },
+  {
+   "at": 10076,
+   "end": 10156,
+   "name": "not where",
+   "tr": "cut",
+   "amb": "future",
+   "hits": [
+    [
+     8,
+     "slide"
+    ]
+   ]
+  },
+  {
+   "at": 10156,
+   "end": 10240,
+   "name": "what can you do",
+   "tr": "cut",
+   "amb": "future",
+   "hits": [
+    [
+     6,
+     "sting"
+    ]
+   ]
+  },
+  {
+   "at": 10240,
+   "end": 10308,
+   "name": "solve",
+   "tr": "whip",
+   "amb": "future",
+   "hits": [
+    [
+     20,
+     "ratchet"
+    ],
+    [
+     24,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 10308,
+   "end": 10389,
+   "name": "build",
+   "tr": "whip",
+   "amb": "cheer",
+   "hits": [
+    [
+     6,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 10389,
+   "end": 10501,
+   "name": "london",
+   "tr": "dip",
+   "amb": "hall",
+   "hits": [
+    [
+     0,
+     "drone"
+    ]
+   ]
+  },
+  {
+   "at": 10501,
+   "end": 10588,
+   "name": "quote no job",
+   "tr": "flash",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "boom"
+    ]
+   ]
+  },
+  {
+   "at": 10588,
+   "end": 10652,
+   "name": "paris screen",
+   "tr": "dip",
+   "amb": "crowd",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 10652,
+   "end": 10722,
+   "name": "quote none of us",
+   "tr": "flash",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "boom"
+    ]
+   ]
+  },
+  {
+   "at": 10722,
+   "end": 10809,
+   "name": "crystal ball",
+   "tr": "dip",
+   "amb": "mystic",
+   "hits": [
+    [
+     30,
+     "stamp"
+    ]
+   ]
+  },
+  {
+   "at": 10809,
+   "end": 10991,
+   "name": "tested",
+   "tr": "cut",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "heartbeat"
+    ],
+    [
+     30,
+     "scan"
+    ],
+    [
+     90,
+     "boom"
+    ]
+   ]
+  },
+  {
+   "at": 10991,
+   "end": 11097,
+   "name": "doomed",
+   "tr": "dip",
+   "amb": "storm",
+   "hits": [
+    [
+     24,
+     "thunder"
+    ],
+    [
+     16,
+     "sting"
+    ]
+   ]
+  },
+  {
+   "at": 11097,
+   "end": 11138,
+   "name": "not so fast",
+   "tr": "cut",
+   "amb": "birds",
+   "hits": [
+    [
+     0,
+     "rewind"
+    ]
+   ]
+  },
+  {
+   "at": 11138,
+   "end": 11298,
+   "name": "lecture to labs",
+   "tr": "whip",
+   "amb": "lab",
+   "hits": [
+    [
+     0,
+     "bubble"
+    ]
+   ]
+  },
+  {
+   "at": 11298,
+   "end": 11359,
+   "name": "mentors friends",
+   "tr": "whip",
+   "amb": "campus",
+   "hits": [
+    [
+     4,
+     "laugh"
+    ]
+   ]
+  },
+  {
+   "at": 11359,
+   "end": 11480,
+   "name": "network",
+   "tr": "whip",
+   "amb": "office",
+   "hits": [
+    [
+     20,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 11480,
+   "end": 11572,
+   "name": "morph",
+   "tr": "glitch",
+   "amb": "future",
+   "hits": [
+    [
+     10,
+     "glitch"
+    ]
+   ]
+  },
+  {
+   "at": 11572,
+   "end": 11675,
+   "name": "personal tutor",
+   "tr": "zoom",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "sparkle"
+    ],
+    [
+     8,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 11675,
+   "end": 11745,
+   "name": "weak spots",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "scan"
+    ],
+    [
+     34,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 11745,
+   "end": 11822,
+   "name": "five ways",
+   "tr": "whip",
+   "amb": "servers",
+   "hits": [
+    [
+     4,
+     "pop"
+    ],
+    [
+     9,
+     "pop"
+    ],
+    [
+     14,
+     "pop"
+    ],
+    [
+     19,
+     "pop"
+    ],
+    [
+     24,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 11822,
+   "end": 11940,
+   "name": "never sighs",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     -111,
+     "sigh"
+    ]
+   ]
+  },
+  {
+   "at": 11940,
+   "end": 12100,
+   "name": "3 am",
+   "tr": "dip",
+   "amb": "night",
+   "hits": [
+    [
+     0,
+     "tick"
+    ],
+    [
+     60,
+     "page"
+    ]
+   ]
+  },
+  {
+   "at": 12100,
+   "end": 12233,
+   "name": "sim engineering",
+   "tr": "glitch",
+   "amb": "future",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 12233,
+   "end": 12345,
+   "name": "virtual surgery",
+   "tr": "whip",
+   "amb": "future",
+   "hits": [
+    [
+     0,
+     "beep"
+    ]
+   ]
+  },
+  {
+   "at": 12345,
+   "end": 12479,
+   "name": "game level",
+   "tr": "flash",
+   "amb": "game",
+   "hits": [
+    [
+     6,
+     "coin"
+    ],
+    [
+     30,
+     "coin"
+    ],
+    [
+     56,
+     "coin"
+    ],
+    [
+     82,
+     "coin"
+    ]
+   ]
+  },
+  {
+   "at": 12479,
+   "end": 12674,
+   "name": "tiny school",
+   "tr": "dip",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 12674,
+   "end": 12745,
+   "name": "problem card",
+   "tr": "flash",
+   "amb": "void",
+   "hits": [
+    [
+     2,
+     "boom"
+    ],
+    [
+     16,
+     "thump"
+    ]
+   ]
+  },
+  {
+   "at": 12745,
+   "end": 12876,
+   "name": "screwdrivers",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     10,
+     "yawn"
+    ]
+   ]
+  },
+  {
+   "at": 12876,
+   "end": 12985,
+   "name": "engine apart",
+   "tr": "whip",
+   "amb": "workshop",
+   "hits": [
+    [
+     30,
+     "clank"
+    ],
+    [
+     40,
+     "cheer"
+    ]
+   ]
+  },
+  {
+   "at": 12985,
+   "end": 13101,
+   "name": "future campus",
+   "tr": "dip",
+   "amb": "city-future",
+   "hits": [
+    [
+     0,
+     "swell"
+    ]
+   ]
+  },
+  {
+   "at": 13101,
+   "end": 13200,
+   "name": "parents remember",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "page"
+    ]
+   ]
+  },
+  {
+   "at": 13200,
+   "end": 13307,
+   "name": "formula breaks",
+   "tr": "dip",
+   "amb": "factory",
+   "hits": [
+    [
+     10,
+     "snap"
+    ],
+    [
+     14,
+     "crash"
+    ]
+   ]
+  },
+  {
+   "at": 13307,
+   "end": 13368,
+   "name": "crossroads",
+   "tr": "whip",
+   "amb": "wind",
+   "hits": [
+    [
+     0,
+     "pop"
+    ],
+    [
+     5,
+     "pop"
+    ],
+    [
+     10,
+     "pop"
+    ],
+    [
+     15,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 13368,
+   "end": 13470,
+   "name": "five locked",
+   "tr": "zoom",
+   "amb": "void",
+   "hits": [
+    [
+     4,
+     "lock"
+    ],
+    [
+     10,
+     "lock"
+    ],
+    [
+     16,
+     "lock"
+    ],
+    [
+     22,
+     "lock"
+    ],
+    [
+     28,
+     "lock"
+    ]
+   ]
+  },
+  {
+   "at": 13470,
+   "end": 13590,
+   "name": "no certificate",
+   "tr": "whip",
+   "amb": "void",
+   "hits": [
+    [
+     34,
+     "stamp"
+    ]
+   ]
+  },
+  {
+   "at": 13590,
+   "end": 13662,
+   "name": "skill 1",
+   "tr": "flash",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "boom"
+    ],
+    [
+     8,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 13662,
+   "end": 13786,
+   "name": "info storm",
+   "tr": "whip",
+   "amb": "wind",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 13786,
+   "end": 13866,
+   "name": "superpower",
+   "tr": "flash",
+   "amb": "cheer",
+   "hits": [
+    [
+     0,
+     "swell"
+    ],
+    [
+     20,
+     "sparkle"
+    ]
+   ]
+  },
+  {
+   "at": 13866,
+   "end": 13985,
+   "name": "confidently wrong",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     58,
+     "boing"
+    ]
+   ]
+  },
+  {
+   "at": 13985,
+   "end": 14053,
+   "name": "skill 2",
+   "tr": "flash",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "boom"
+    ],
+    [
+     8,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 14053,
+   "end": 14165,
+   "name": "thousand ideas",
+   "tr": "whip",
+   "amb": "servers",
+   "hits": [
+    [
+     0,
+     "pop"
+    ],
+    [
+     10,
+     "pop"
+    ],
+    [
+     20,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 14165,
+   "end": 14283,
+   "name": "golden bulb",
+   "tr": "whip",
+   "amb": "void",
+   "hits": [
+    [
+     12,
+     "swell"
+    ],
+    [
+     30,
+     "sparkle"
+    ]
+   ]
+  },
+  {
+   "at": 14283,
+   "end": 14352,
+   "name": "skill 3",
+   "tr": "flash",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "boom"
+    ],
+    [
+     8,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 14352,
+   "end": 14488,
+   "name": "scribble",
+   "tr": "whip",
+   "amb": "office",
+   "hits": [
+    [
+     0,
+     "marker"
+    ]
+   ]
+  },
+  {
+   "at": 14488,
+   "end": 14618,
+   "name": "confused",
+   "tr": "cut",
+   "amb": "office",
+   "hits": [
+    [
+     4,
+     "pop"
+    ],
+    [
+     41,
+     "pop"
+    ],
+    [
+     84,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 14618,
+   "end": 14797,
+   "name": "chain",
+   "tr": "zoom",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "ding"
+    ],
+    [
+     76,
+     "ding"
+    ],
+    [
+     140,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 14797,
+   "end": 14866,
+   "name": "skill 4",
+   "tr": "flash",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "boom"
+    ],
+    [
+     8,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 14866,
+   "end": 14985,
+   "name": "dusty tools",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     22,
+     "flip"
+    ],
+    [
+     44,
+     "flip"
+    ],
+    [
+     66,
+     "flip"
+    ]
+   ]
+  },
+  {
+   "at": 14985,
+   "end": 15129,
+   "name": "learn again",
+   "tr": "flash",
+   "amb": "cheer",
+   "hits": [
+    [
+     0,
+     "swell"
+    ]
+   ]
+  },
+  {
+   "at": 15129,
+   "end": 15212,
+   "name": "skill 5",
+   "tr": "flash",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "boom"
+    ],
+    [
+     8,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 15212,
+   "end": 15327,
+   "name": "montage",
+   "tr": "whip",
+   "amb": "workshop",
+   "hits": [
+    [
+     0,
+     "clank"
+    ],
+    [
+     34,
+     "crash"
+    ],
+    [
+     49,
+     "ratchet"
+    ],
+    [
+     70,
+     "fizzle"
+    ],
+    [
+     85,
+     "rocket"
+    ]
+   ]
+  },
+  {
+   "at": 15327,
+   "end": 15446,
+   "name": "lesson learned",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     10,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 15446,
+   "end": 15542,
+   "name": "embarrassing",
+   "tr": "whip",
+   "amb": "crowd",
+   "hits": [
+    [
+     10,
+     "crash"
+    ],
+    [
+     22,
+     "laugh"
+    ]
+   ]
+  },
+  {
+   "at": 15542,
+   "end": 15601,
+   "name": "its working",
+   "tr": "cut",
+   "amb": "cheer",
+   "hits": [
+    [
+     0,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 15601,
+   "end": 15750,
+   "name": "second flight",
+   "tr": "dip",
+   "amb": "dawn",
+   "hits": [
+    [
+     0,
+     "swell"
+    ],
+    [
+     20,
+     "cheer"
+    ]
+   ]
+  },
+  {
+   "at": 15750,
+   "end": 15934,
+   "name": "real question",
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "boom"
+    ],
+    [
+     156,
+     "scratch"
+    ]
+   ]
+  },
+  {
+   "at": 15934,
+   "end": 16066,
+   "name": "race",
+   "tr": "whip",
+   "amb": "road",
+   "hits": [
+    [
+     0,
+     "rocket"
+    ],
+    [
+     4,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 16066,
+   "end": 16195,
+   "name": "train leaves",
+   "tr": "whip",
+   "amb": "station",
+   "hits": [
+    [
+     0,
+     "whistle"
+    ],
+    [
+     20,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 16195,
+   "end": 16308,
+   "name": "museum",
+   "tr": "dip",
+   "amb": "hall",
+   "hits": [
+    [
+     0,
+     "swell"
+    ]
+   ]
+  },
+  {
+   "at": 16308,
+   "end": 16362,
+   "name": "operators",
+   "tr": "whip",
+   "amb": "office",
+   "hits": [
+    [
+     0,
+     "phone"
+    ]
+   ]
+  },
+  {
+   "at": 16362,
+   "end": 16404,
+   "name": "typists",
+   "tr": "whip",
+   "amb": "office",
+   "hits": [
+    [
+     0,
+     "typing"
+    ],
+    [
+     18,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 16404,
+   "end": 16518,
+   "name": "map maker",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "paper"
+    ],
+    [
+     56,
+     "ping"
+    ]
+   ]
+  },
+  {
+   "at": 16518,
+   "end": 16566,
+   "name": "not lazy",
+   "tr": "whip",
+   "amb": "office",
+   "hits": [
+    [
+     6,
+     "thump"
+    ]
+   ]
+  },
+  {
+   "at": 16566,
+   "end": 16704,
+   "name": "world moved",
+   "tr": "whip",
+   "amb": "city",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     91,
+     "sparkle"
+    ]
+   ]
+  },
+  {
+   "at": 16704,
+   "end": 16855,
+   "name": "wall of frames",
+   "tr": "dip",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "thump"
+    ],
+    [
+     5,
+     "thump"
+    ],
+    [
+     10,
+     "thump"
+    ],
+    [
+     96,
+     "thump"
+    ],
+    [
+     115,
+     "thump"
+    ]
+   ]
+  },
+  {
+   "at": 16855,
+   "end": 16982,
+   "name": "hard to frame",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     40,
+     "poof"
+    ]
+   ]
+  },
+  {
+   "at": 16982,
+   "end": 17112,
+   "name": "backpack",
+   "tr": "flash",
+   "amb": "cheer",
+   "hits": [
+    [
+     8,
+     "thump"
+    ],
+    [
+     70,
+     "thump"
+    ],
+    [
+     99,
+     "thump"
+    ]
+   ]
+  },
+  {
+   "at": 17112,
+   "end": 17226,
+   "name": "reinvent",
+   "tr": "whip",
+   "amb": "cheer",
+   "hits": [
+    [
+     10,
+     "swoosh"
+    ],
+    [
+     24,
+     "swoosh"
+    ],
+    [
+     38,
+     "swoosh"
+    ],
+    [
+     52,
+     "swoosh"
+    ]
+   ]
+  },
+  {
+   "at": 17226,
+   "end": 17334,
+   "name": "not only ai",
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "drop"
+    ],
+    [
+     22,
+     "thunder"
+    ]
+   ]
+  },
+  {
+   "at": 17334,
+   "end": 17471,
+   "name": "trophy walk",
+   "tr": "whip",
+   "amb": "birds",
+   "hits": [
+    [
+     10,
+     "fanfare"
+    ]
+   ]
+  },
+  {
+   "at": 17471,
+   "end": 17629,
+   "name": "cliff",
+   "tr": "cut",
+   "amb": "wind",
+   "hits": [
+    [
+     76,
+     "sting"
+    ],
+    [
+     94,
+     "fall"
+    ]
+   ]
+  },
+  {
+   "at": 17629,
+   "end": 17700,
+   "name": "aftermath",
+   "tr": "cut",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "crash"
+    ],
+    [
+     20,
+     "riser"
+    ]
+   ]
+  },
+  {
+   "at": 17700,
+   "end": 17869,
+   "name": "callback",
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "heartbeat"
+    ],
+    [
+     40,
+     "heartbeat"
+    ],
+    [
+     80,
+     "heartbeat"
+    ]
+   ]
+  },
+  {
+   "at": 17869,
+   "end": 17919,
+   "name": "heals",
+   "tr": "flash",
+   "amb": "void",
+   "hits": [
+    [
+     4,
+     "swell"
+    ],
+    [
+     14,
+     "sigh"
+    ]
+   ]
+  },
+  {
+   "at": 17919,
+   "end": 18090,
+   "name": "scale",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     79,
+     "clunk"
+    ]
+   ]
+  },
+  {
+   "at": 18090,
+   "end": 18151,
+   "name": "learning ok",
+   "tr": "whip",
+   "amb": "birds",
+   "hits": [
+    [
+     10,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "at": 18151,
+   "end": 18226,
+   "name": "floppy",
+   "tr": "whip",
+   "amb": "future",
+   "hits": [
+    [
+     0,
+     "scratch"
+    ],
+    [
+     20,
+     "crickets"
+    ]
+   ]
+  },
+  {
+   "at": 18226,
+   "end": 18321,
+   "name": "curious",
+   "tr": "dip",
+   "amb": "dawn",
+   "hits": [
+    [
+     0,
+     "swell"
+    ]
+   ]
+  },
+  {
+   "at": 18321,
+   "end": 18375,
+   "name": "build",
+   "tr": "whip",
+   "amb": "workshop",
+   "hits": [
+    [
+     0,
+     "ratchet"
+    ],
+    [
+     20,
+     "clank"
+    ]
+   ]
+  },
+  {
+   "at": 18375,
+   "end": 18457,
+   "name": "high five",
+   "tr": "whip",
+   "amb": "city",
+   "hits": [
+    [
+     6,
+     "clap"
+    ],
+    [
+     53,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 18457,
+   "end": 18596,
+   "name": "ring",
+   "tr": "flash",
+   "amb": "crowd",
+   "hits": [
+    [
+     0,
+     "bell"
+    ],
+    [
+     6,
+     "boom"
+    ]
+   ]
+  },
+  {
+   "at": 18596,
+   "end": 18689,
+   "name": "ring adapt",
+   "tr": "cut",
+   "amb": "crowd",
+   "hits": [
+    [
+     27,
+     "swoosh"
+    ]
+   ]
+  },
+  {
+   "at": 18689,
+   "end": 18749,
+   "name": "left behind",
+   "tr": "whip",
+   "amb": "wind",
+   "hits": [
+    [
+     20,
+     "crickets"
+    ]
+   ]
+  },
+  {
+   "at": 18749,
+   "end": 18801,
+   "name": "tell me",
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 18801,
+   "end": 18980,
+   "name": "two doors",
+   "tr": "zoom",
+   "amb": "mystic",
+   "hits": [
+    [
+     0,
+     "riser"
+    ],
+    [
+     116,
+     "tick"
+    ]
+   ]
+  },
+  {
+   "at": 18980,
+   "end": 19055,
+   "name": "comments",
+   "tr": "whip",
+   "amb": "room",
+   "hits": [
+    [
+     6,
+     "typing"
+    ],
+    [
+     14,
+     "pop"
+    ],
+    [
+     20,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "at": 19055,
+   "end": 19290,
+   "name": "end card",
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "swell"
+    ]
+   ]
+  }
+ ]
+}

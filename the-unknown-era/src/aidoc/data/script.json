@@ -1,0 +1,422 @@
+{
+ "title": "Jensen Huang, Elon Musk & Trump: The Battle for AI Supremacy",
+ "channel": "The Unknown Era",
+ "total": 420.0,
+ "notes": "Approved narration, fact-checked as of December 21, 2026 (see docs/aidoc/SOURCES.md). Each chapter starts at its fixed time on the 7:00 timeline. 'tts' overrides the spoken text where pronunciation needs help; 'caption' is a short on-screen label.",
+ "chapters": [
+  {
+   "id": "intro",
+   "file": "intro.wav",
+   "title": "The Battle for AI Supremacy",
+   "start": 0.0,
+   "lead": 1.3,
+   "paragraphs": [
+    [
+     {
+      "id": "i1",
+      "text": "Three men."
+     },
+     {
+      "id": "i2",
+      "text": "Three different kinds of power."
+     }
+    ],
+    [
+     {
+      "id": "i3",
+      "text": "One builds the chips that power modern artificial intelligence."
+     },
+     {
+      "id": "i4",
+      "text": "One is racing to build the AI that runs on them.",
+      "tts": "One is racing to build the A.I. that runs on them."
+     },
+     {
+      "id": "i5",
+      "text": "And one sets the rules for the country where they both do business."
+     }
+    ],
+    [
+     {
+      "id": "i6",
+      "text": "Jensen Huang. Elon Musk. Donald Trump."
+     }
+    ],
+    [
+     {
+      "id": "i7",
+      "text": "Together, they shape the hardware, the software and the politics of the most important technology race of our time."
+     },
+     {
+      "id": "i8",
+      "text": "And in 2026, that race became more dramatic than almost anyone expected.",
+      "tts": "And in twenty twenty-six, that race became more dramatic than almost anyone expected."
+     }
+    ],
+    [
+     {
+      "id": "i9",
+      "text": "This is the battle for AI supremacy.",
+      "tts": "This is the battle for A.I. supremacy."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ch1",
+   "file": "chapter-01.wav",
+   "title": "Jensen Huang and Nvidia",
+   "start": 38.5,
+   "paragraphs": [
+    [
+     {
+      "id": "j1",
+      "text": "Jensen Huang was born in Taiwan in 1963 and moved to America as a child.",
+      "tts": "Jensen Huang was born in Taiwan in nineteen sixty-three and moved to America as a child.",
+      "caption": "JENSEN HUANG"
+     },
+     {
+      "id": "j2",
+      "text": "As a teenager, he washed dishes at a Denny's restaurant."
+     }
+    ],
+    [
+     {
+      "id": "j3",
+      "text": "In 1993, at another Denny's in San Jose, he and two fellow engineers planned a new company: Nvidia.",
+      "tts": "In nineteen ninety-three, at another Denny's in San Jose, he and two fellow engineers planned a new company: Nvidia.",
+      "caption": "NVIDIA · FOUNDED 1993"
+     },
+     {
+      "id": "j4",
+      "text": "Its first big market was video games."
+     },
+     {
+      "id": "j5",
+      "text": "In 1999, it launched what it called the world's first GPU: a chip that does thousands of calculations at once.",
+      "tts": "In nineteen ninety-nine, it launched what it called the world's first G.P.U.: a chip that does thousands of calculations at once.",
+      "caption": "GPU · GRAPHICS PROCESSING UNIT"
+     }
+    ],
+    [
+     {
+      "id": "j6",
+      "text": "In 2006, its CUDA software let scientists use those chips for much more than graphics.",
+      "tts": "In two thousand six, its Cooda software let scientists use those chips for much more than graphics.",
+      "caption": "CUDA · 2006"
+     },
+     {
+      "id": "j7",
+      "text": "In 2012, a neural network called AlexNet, trained on two Nvidia gaming cards, crushed a major image-recognition contest.",
+      "tts": "In twenty twelve, a neural network called Alex Net, trained on two Nvidia gaming cards, crushed a major image-recognition contest.",
+      "caption": "ALEXNET · 2012"
+     }
+    ],
+    [
+     {
+      "id": "j9",
+      "text": "When the AI boom arrived, Nvidia was at its center.",
+      "tts": "When the A.I. boom arrived, Nvidia was at its center."
+     },
+     {
+      "id": "j10",
+      "text": "In October 2025, it became the first company ever worth five trillion dollars.",
+      "tts": "In October, twenty twenty-five, it became the first company ever worth five trillion dollars.",
+      "caption": "$5 TRILLION · OCT 2025"
+     }
+    ],
+    [
+     {
+      "id": "j11",
+      "text": "Then, in November 2026, amid an internal investigation, Huang resigned as chief executive.",
+      "tts": "Then, in November, twenty twenty-six, amid an internal investigation, Huang resigned as chief executive.",
+      "caption": "NOVEMBER 2026"
+     },
+     {
+      "id": "j12",
+      "text": "Eleven days later, after President Trump publicly urged his return, the board reinstated him."
+     },
+     {
+      "id": "j13",
+      "text": "Investigations are still under way."
+     }
+    ]
+   ],
+   "speed": 1.07
+  },
+  {
+   "id": "ch2",
+   "file": "chapter-02.wav",
+   "title": "Elon Musk's AI Ambition",
+   "start": 112.8,
+   "paragraphs": [
+    [
+     {
+      "id": "m1",
+      "text": "Elon Musk has warned about the risks of AI for more than a decade.",
+      "caption": "ELON MUSK",
+      "tts": "Elon Musk has warned about the risks of A.I. for more than a decade."
+     },
+     {
+      "id": "m2",
+      "text": "In 2015, he helped found OpenAI as a nonprofit. In 2018, he left its board.",
+      "tts": "In twenty fifteen, he helped found Open A.I. as a nonprofit. In twenty eighteen, he left its board."
+     }
+    ],
+    [
+     {
+      "id": "m3",
+      "text": "When ChatGPT set off the AI boom, Musk became one of OpenAI's fiercest critics, and in 2023, he launched a rival: xAI, with its chatbot, Grok.",
+      "tts": "When Chat G.P.T. set off the A.I. boom, Musk became one of Open A.I.'s fiercest critics, and in twenty twenty-three, he launched a rival: X A.I., with its chatbot, Grok."
+     }
+    ],
+    [
+     {
+      "id": "m4",
+      "text": "In Memphis, Tennessee, xAI built Colossus, a supercomputer filled with Nvidia chips.",
+      "tts": "In Memphis, Tennessee, X A.I. built Colossus, a supercomputer filled with Nvidia chips.",
+      "caption": "COLOSSUS · MEMPHIS"
+     },
+     {
+      "id": "m5",
+      "text": "The company says it went from an empty building to a working system in just 122 days.",
+      "tts": "The company says it went from an empty building to a working system in just a hundred and twenty-two days."
+     }
+    ],
+    [
+     {
+      "id": "m6",
+      "text": "Tesla is betting on self-driving cars and humanoid robots. SpaceX runs thousands of satellites."
+     },
+     {
+      "id": "m7",
+      "text": "In February 2026, SpaceX acquired xAI, putting rockets, satellites and artificial intelligence under one roof.",
+      "tts": "In February, twenty twenty-six, SpaceX acquired X A.I., putting rockets, satellites and artificial intelligence under one roof.",
+      "caption": "SPACEX ACQUIRES xAI · FEB 2026"
+     }
+    ],
+    [
+     {
+      "id": "m8",
+      "text": "Meanwhile, Musk sued OpenAI, accusing it of abandoning its nonprofit mission.",
+      "tts": "Meanwhile, Musk sued Open A.I., accusing it of abandoning its nonprofit mission."
+     },
+     {
+      "id": "m9",
+      "text": "In May 2026, a jury sided with OpenAI, finding his claims came too late. Musk says he will appeal.",
+      "tts": "In May, twenty twenty-six, a jury sided with Open A.I., finding his claims came too late. Musk says he will appeal.",
+      "caption": "MUSK v. OPENAI · MAY 2026"
+     }
+    ]
+   ],
+   "speed": 1.05
+  },
+  {
+   "id": "ch3",
+   "file": "chapter-03.wav",
+   "title": "Donald Trump and AI Politics",
+   "start": 185.2,
+   "paragraphs": [
+    [
+     {
+      "id": "t1",
+      "text": "When Donald Trump returned to the White House in January 2025, he moved fast on AI.",
+      "tts": "When Donald Trump returned to the White House in January, twenty twenty-five, he moved fast on A.I.",
+      "caption": "DONALD TRUMP"
+     },
+     {
+      "id": "t2",
+      "text": "On day one, he revoked President Biden's executive order on AI safety.",
+      "tts": "On day one, he revoked President Biden's executive order on A.I. safety.",
+      "caption": "JANUARY 20, 2025"
+     },
+     {
+      "id": "t3",
+      "text": "The next day, he announced Stargate, a private venture promising up to five hundred billion dollars for American AI infrastructure.",
+      "tts": "The next day, he announced Stargate, a private venture promising up to five hundred billion dollars for American A.I. infrastructure.",
+      "caption": "STARGATE · UP TO $500 BILLION"
+     }
+    ],
+    [
+     {
+      "id": "t4",
+      "text": "In July 2025, his administration released America's AI Action Plan: build data centers faster, cut regulation, and export American AI to allies.",
+      "tts": "In July, twenty twenty-five, his administration released America's A.I. Action Plan: build data centers faster, cut regulation, and export American A.I. to allies.",
+      "caption": "AI ACTION PLAN · JULY 2025"
+     },
+     {
+      "id": "t5",
+      "text": "Washington even took a stake of roughly ten percent in Intel, a rare move for the U.S. government.",
+      "caption": "U.S. STAKE IN INTEL · AUG 2025"
+     }
+    ],
+    [
+     {
+      "id": "t6",
+      "text": "Both of our other main characters have been close to this White House."
+     },
+     {
+      "id": "t7",
+      "text": "Musk backed Trump's 2024 campaign and briefly led his cost-cutting effort, DOGE, before the two fell out publicly in June 2025.",
+      "tts": "Musk backed Trump's twenty twenty-four campaign and briefly led his cost-cutting effort, Dohj, before the two fell out publicly in June, twenty twenty-five."
+     },
+     {
+      "id": "t8",
+      "text": "Their relationship has swung back and forth ever since."
+     },
+     {
+      "id": "t9",
+      "text": "Huang became a frequent guest, as Nvidia pledged to build AI supercomputers in the United States.",
+      "tts": "Huang became a frequent guest, as Nvidia pledged to build A.I. supercomputers in the United States."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ch4",
+   "file": "chapter-04.wav",
+   "title": "America vs China",
+   "start": 253.8,
+   "paragraphs": [
+    [
+     {
+      "id": "c1",
+      "text": "The biggest front in this race runs between America and China."
+     },
+     {
+      "id": "c2",
+      "text": "The most advanced AI chips are designed in America and mostly made in Taiwan.",
+      "tts": "The most advanced A.I. chips are designed in America and mostly made in Taiwan."
+     },
+     {
+      "id": "c3",
+      "text": "Since 2022, Washington has restricted sales of top chips and chipmaking tools to China, citing national security.",
+      "tts": "Since twenty twenty-two, Washington has restricted sales of top chips and chipmaking tools to China, citing national security.",
+      "caption": "U.S. EXPORT CONTROLS · 2022"
+     }
+    ],
+    [
+     {
+      "id": "c4",
+      "text": "In January 2025, a Chinese startup, DeepSeek, released a powerful model it said cost far less to train.",
+      "tts": "In January, twenty twenty-five, a Chinese startup, Deep Seek, released a powerful model it said cost far less to train.",
+      "caption": "DEEPSEEK · JAN 2025"
+     },
+     {
+      "id": "c5",
+      "text": "Nvidia lost nearly six hundred billion dollars in market value in a single day."
+     }
+    ],
+    [
+     {
+      "id": "c6",
+      "text": "Trump's approach has shifted. In December 2025, he allowed sales of Nvidia's H200 chips to approved Chinese buyers, with Washington taking a twenty-five percent cut.",
+      "tts": "Trump's approach has shifted. In December, twenty twenty-five, he allowed sales of Nvidia's H two hundred chips to approved Chinese buyers, with Washington taking a twenty-five percent cut.",
+      "caption": "H200 SALES · 25% TO THE U.S."
+     },
+     {
+      "id": "c7",
+      "text": "Beijing pushed its own companies toward Chinese-made chips instead."
+     }
+    ],
+    [
+     {
+      "id": "c8",
+      "text": "Then came a scandal. In December 2026, federal prosecutors charged three men with diverting servers packed with Nvidia chips, worth more than two and a half billion dollars, to China.",
+      "tts": "Then came a scandal. In December, twenty twenty-six, federal prosecutors charged three men with diverting servers packed with Nvidia chips, worth more than two and a half billion dollars, to China.",
+      "caption": "ALLEGED · U.S. INDICTMENT · DEC 2026"
+     },
+     {
+      "id": "c9",
+      "text": "Nvidia was not charged, and says it is cooperating with investigators."
+     },
+     {
+      "id": "c10",
+      "text": "Washington is tightening the rules once again."
+     }
+    ]
+   ],
+   "speed": 1.05
+  },
+  {
+   "id": "ch5",
+   "file": "chapter-05.wav",
+   "title": "The Battle for the Future",
+   "start": 327.5,
+   "paragraphs": [
+    [
+     {
+      "id": "b1",
+      "text": "Step back, and the battlefield becomes clear."
+     },
+     {
+      "id": "b2",
+      "text": "Huang's company dominates the hardware. Nvidia supplies most of the chips used to train today's leading AI models, though Google, Amazon and others are building their own.",
+      "tts": "Huang's company dominates the hardware. Nvidia supplies most of the chips used to train today's leading A.I. models, though Google, Amazon and others are building their own.",
+      "caption": "HARDWARE"
+     }
+    ],
+    [
+     {
+      "id": "b3",
+      "text": "Musk is trying to own an entire stack: data centers, AI models, cars, robots, rockets, satellites, and a social network that feeds his chatbot.",
+      "tts": "Musk is trying to own an entire stack: data centers, A.I. models, cars, robots, rockets, satellites, and a social network that feeds his chatbot.",
+      "caption": "AI DEVELOPMENT"
+     }
+    ],
+    [
+     {
+      "id": "b4",
+      "text": "Trump holds the power of the state: export licenses, tariffs, contracts and regulation.",
+      "caption": "GOVERNMENT POLICY"
+     }
+    ],
+    [
+     {
+      "id": "b5",
+      "text": "Their interests overlap, and they collide."
+     },
+     {
+      "id": "b6",
+      "text": "Huang wants to sell chips everywhere, including China. Security hawks want fewer chips going there. And Musk competes with Nvidia's biggest customers, while depending on Nvidia himself."
+     }
+    ],
+    [
+     {
+      "id": "b7",
+      "text": "Critics warn that this much influence, in so few hands, deserves close scrutiny."
+     },
+     {
+      "id": "b8",
+      "text": "Supporters argue that speed and scale are exactly what America needs to stay ahead."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "final",
+   "file": "final.wav",
+   "title": "The Final Question",
+   "start": 390.5,
+   "paragraphs": [
+    [
+     {
+      "id": "e1",
+      "text": "Chips, code and political power are now tied together as never before."
+     },
+     {
+      "id": "e2",
+      "text": "So the question is no longer whether AI will change the world.",
+      "tts": "So the question is no longer whether A.I. will change the world."
+     }
+    ],
+    [
+     {
+      "id": "e3",
+      "text": "Will artificial intelligence become humanity's greatest invention... or will the race to control it create a new kind of global power?"
+     }
+    ]
+   ]
+  }
+ ]
+}

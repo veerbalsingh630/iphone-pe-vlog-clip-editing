@@ -1,0 +1,28 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# Kokoro model files (download with `npm run tts:models`) and the Python venv
+tts/models
+tts/.venv
+
+# Shorts source clips, rebuilt by scripts/build-shorts.py
+public/ww3shorts
+
+# Generated audio (narration + score), rebuilt by each film's tts / sound-design scripts
+public/aidoc/**/*.wav
+public/aiwar/**/*.wav
+public/degree/**/*.wav
+public/ww3doc/**/*.wav
+
+# Shorts source clips and vlog proxies, rebuilt by scripts/build-*-shorts.py and vlog-panipat/work/proxies.sh
+public/*shorts/
+public/vlog/
+
+# Python caches
+__pycache__/
+*.pyc

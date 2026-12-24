@@ -1,0 +1,648 @@
+{
+ "fps": 30,
+ "total": 8831,
+ "shots": [
+  {
+   "dur": 32,
+   "src": "IMG_4908",
+   "in": 15.0,
+   "tr": "dip",
+   "from": 0
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4909",
+   "in": 1.2,
+   "tr": "zoom",
+   "punch": [
+    16
+   ],
+   "from": 32
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4913",
+   "in": 0.6,
+   "tr": "whip",
+   "from": 64
+  },
+  {
+   "dur": 33,
+   "src": "IMG_4926",
+   "in": 0.8,
+   "tr": "cut",
+   "from": 96
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4927",
+   "in": 3.0,
+   "tr": "zoom",
+   "punch": [
+    16
+   ],
+   "from": 129
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4937",
+   "in": 9.0,
+   "tr": "whipL",
+   "from": 161
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4938",
+   "in": 8.0,
+   "tr": "cut",
+   "from": 193
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4940",
+   "in": 22.0,
+   "tr": "zoom",
+   "punch": [
+    16
+   ],
+   "from": 225
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4944",
+   "in": 37.0,
+   "tr": "whip",
+   "from": 257
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4942",
+   "in": 16.0,
+   "tr": "cut",
+   "from": 289
+  },
+  {
+   "dur": 33,
+   "src": "IMG_4944",
+   "in": 56.0,
+   "tr": "zoom",
+   "punch": [
+    16
+   ],
+   "from": 321
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4907",
+   "in": 13.0,
+   "tr": "whipL",
+   "from": 354
+  },
+  {
+   "dur": 128,
+   "src": "IMG_4937",
+   "in": 20.0,
+   "tr": "flash",
+   "blur": true,
+   "from": 386
+  },
+  {
+   "dur": 60,
+   "src": "IMG_4904",
+   "in": 0.0,
+   "tr": "flash",
+   "blur": true,
+   "from": 514
+  },
+  {
+   "dur": 432,
+   "src": "IMG_4904",
+   "in": 0.0,
+   "from": 574
+  },
+  {
+   "dur": 180,
+   "src": "IMG_4904",
+   "in": 14.6,
+   "from": 1006
+  },
+  {
+   "dur": 180,
+   "src": "IMG_4938",
+   "in": 3.5,
+   "tr": "cut",
+   "from": 1186
+  },
+  {
+   "dur": 177,
+   "src": "IMG_4904",
+   "in": 26.6,
+   "from": 1366
+  },
+  {
+   "dur": 96,
+   "src": "IMG_4906",
+   "in": 0.3,
+   "tr": "whip",
+   "from": 1543
+  },
+  {
+   "dur": 339,
+   "src": "IMG_4905",
+   "in": 0.4,
+   "from": 1639
+  },
+  {
+   "dur": 477,
+   "src": "IMG_4905",
+   "in": 12.7,
+   "from": 1978
+  },
+  {
+   "dur": 177,
+   "src": "IMG_4907",
+   "in": 3.7,
+   "tr": "zoom",
+   "from": 2455
+  },
+  {
+   "dur": 267,
+   "src": "IMG_4908",
+   "in": 0.1,
+   "tr": "flash",
+   "from": 2632
+  },
+  {
+   "dur": 60,
+   "src": "IMG_4909",
+   "in": 0.0,
+   "tr": "flash",
+   "blur": true,
+   "from": 2899
+  },
+  {
+   "dur": 213,
+   "src": "IMG_4909",
+   "in": 0.0,
+   "from": 2959
+  },
+  {
+   "dur": 192,
+   "src": "IMG_4910",
+   "in": 2.5,
+   "tr": "whip",
+   "from": 3172
+  },
+  {
+   "dur": 762,
+   "src": "IMG_4911",
+   "in": 0.0,
+   "tr": "cut",
+   "from": 3364
+  },
+  {
+   "dur": 603,
+   "src": "IMG_4912",
+   "in": 2.2,
+   "tr": "whipL",
+   "from": 4126
+  },
+  {
+   "dur": 144,
+   "src": "IMG_4913",
+   "in": 0.0,
+   "from": 4729
+  },
+  {
+   "dur": 240,
+   "src": "IMG_4915",
+   "in": 2.9,
+   "tr": "zoom",
+   "from": 4873
+  },
+  {
+   "dur": 171,
+   "src": "IMG_4916",
+   "in": 3.2,
+   "tr": "whip",
+   "from": 5113
+  },
+  {
+   "dur": 171,
+   "src": "IMG_4925",
+   "in": 0.3,
+   "tr": "zoom",
+   "from": 5284
+  },
+  {
+   "dur": 150,
+   "src": "IMG_4926",
+   "in": 0.0,
+   "from": 5455
+  },
+  {
+   "dur": 60,
+   "src": "IMG_4927",
+   "in": 0.0,
+   "tr": "flash",
+   "blur": true,
+   "from": 5605
+  },
+  {
+   "dur": 381,
+   "src": "IMG_4927",
+   "in": 0.1,
+   "from": 5665
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4937",
+   "in": 2.5,
+   "tr": "flash",
+   "from": 6046
+  },
+  {
+   "dur": 33,
+   "src": "IMG_4937",
+   "in": 9.5,
+   "tr": "zoom",
+   "punch": [
+    16
+   ],
+   "from": 6078
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4937",
+   "in": 15.5,
+   "tr": "whip",
+   "from": 6111
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4937",
+   "in": 27.0,
+   "tr": "cut",
+   "punch": [
+    16
+   ],
+   "from": 6143
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4938",
+   "in": 20.0,
+   "tr": "zoom",
+   "from": 6175
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4938",
+   "in": 30.0,
+   "tr": "whipL",
+   "punch": [
+    16
+   ],
+   "from": 6207
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4940",
+   "in": 4.0,
+   "tr": "cut",
+   "from": 6239
+  },
+  {
+   "dur": 32,
+   "src": "IMG_4937",
+   "in": 38.0,
+   "tr": "zoom",
+   "punch": [
+    16
+   ],
+   "from": 6271
+  },
+  {
+   "dur": 375,
+   "src": "IMG_4938",
+   "in": 3.3,
+   "from": 6303
+  },
+  {
+   "dur": 336,
+   "src": "IMG_4940",
+   "in": 19.4,
+   "tr": "whip",
+   "from": 6678
+  },
+  {
+   "dur": 558,
+   "src": "IMG_4941",
+   "in": 0.3,
+   "tr": "zoom",
+   "from": 7014
+  },
+  {
+   "dur": 222,
+   "src": "IMG_4942",
+   "in": 6.6,
+   "tr": "cut",
+   "from": 7572
+  },
+  {
+   "dur": 65,
+   "src": "IMG_4944",
+   "in": 5.0,
+   "tr": "flash",
+   "from": 7794
+  },
+  {
+   "dur": 64,
+   "src": "IMG_4944",
+   "in": 25.0,
+   "tr": "whip",
+   "punch": [
+    32
+   ],
+   "from": 7859
+  },
+  {
+   "dur": 64,
+   "src": "IMG_4944",
+   "in": 40.0,
+   "tr": "zoom",
+   "from": 7923
+  },
+  {
+   "dur": 65,
+   "src": "IMG_4944",
+   "in": 47.0,
+   "tr": "whipL",
+   "punch": [
+    32
+   ],
+   "from": 7987
+  },
+  {
+   "dur": 64,
+   "src": "IMG_4944",
+   "in": 55.0,
+   "tr": "cut",
+   "from": 8052
+  },
+  {
+   "dur": 64,
+   "src": "IMG_4944",
+   "in": 66.0,
+   "tr": "zoom",
+   "punch": [
+    32
+   ],
+   "from": 8116
+  },
+  {
+   "dur": 60,
+   "src": "IMG_4962",
+   "in": 0.0,
+   "tr": "flash",
+   "blur": true,
+   "from": 8180
+  },
+  {
+   "dur": 120,
+   "src": "IMG_4961",
+   "in": 6.0,
+   "from": 8240
+  },
+  {
+   "dur": 96,
+   "src": "IMG_4961",
+   "in": 18.0,
+   "tr": "whip",
+   "from": 8360
+  },
+  {
+   "dur": 246,
+   "src": "IMG_4962",
+   "in": 5.6,
+   "tr": "zoom",
+   "from": 8456
+  },
+  {
+   "dur": 129,
+   "src": "IMG_4926",
+   "in": 0.5,
+   "tr": "dip",
+   "blur": true,
+   "from": 8702
+  }
+ ],
+ "texts": [
+  {
+   "kind": "title",
+   "dur": 129,
+   "text": "GWALIOR TO PANIPAT",
+   "from": 386
+  },
+  {
+   "kind": "chapter",
+   "dur": 60,
+   "text": "SAFAR SHURU",
+   "sub": "PART 1",
+   "emoji": "🚆",
+   "from": 514
+  },
+  {
+   "kind": "pill",
+   "dur": 120,
+   "text": "GWALIOR",
+   "sub": "DAY 1 · RAAT",
+   "from": 586
+  },
+  {
+   "kind": "sticker",
+   "dur": 102,
+   "text": "PANIPAT KA THRIFT MARKET",
+   "emoji": "🛍️",
+   "pos": "tr",
+   "from": 712
+  },
+  {
+   "kind": "sticker",
+   "dur": 144,
+   "text": "THRIFT = VIDESHI SECOND-HAND MAAL",
+   "emoji": "👕",
+   "pos": "bc",
+   "from": 1201
+  },
+  {
+   "kind": "sticker",
+   "dur": 87,
+   "text": "GENERAL DABBA",
+   "emoji": "😵",
+   "pos": "tl",
+   "from": 1549
+  },
+  {
+   "kind": "sticker",
+   "dur": 108,
+   "text": "SEAT NAHI MILI",
+   "emoji": "😅",
+   "pos": "tr",
+   "from": 2020
+  },
+  {
+   "kind": "big",
+   "dur": 90,
+   "text": "PANIPAT AA GAYA!",
+   "emoji": "🎉",
+   "from": 2647
+  },
+  {
+   "kind": "pill",
+   "dur": 126,
+   "text": "PANIPAT",
+   "sub": "HARYANA",
+   "from": 2752
+  },
+  {
+   "kind": "chapter",
+   "dur": 60,
+   "text": "PANIPAT KI SUBAH",
+   "sub": "PART 2",
+   "emoji": "☀️",
+   "from": 2899
+  },
+  {
+   "kind": "sticker",
+   "dur": 102,
+   "text": "SUBAH KI CHAI",
+   "emoji": "☕",
+   "pos": "tl",
+   "from": 2971
+  },
+  {
+   "kind": "pill",
+   "dur": 108,
+   "text": "PANIPAT",
+   "sub": "SUBAH 7 BAJE",
+   "from": 3055
+  },
+  {
+   "kind": "sticker",
+   "dur": 108,
+   "text": "CHATGPT YA GEMINI?",
+   "emoji": "🤖",
+   "pos": "tr",
+   "from": 3424
+  },
+  {
+   "kind": "sticker",
+   "dur": 114,
+   "text": "DATUN KE LIYE BHI GEMINI",
+   "emoji": "😂",
+   "pos": "tr",
+   "from": 4216
+  },
+  {
+   "kind": "sticker",
+   "dur": 120,
+   "text": "ITNI THAND",
+   "emoji": "🥶",
+   "pos": "tl",
+   "from": 4738
+  },
+  {
+   "kind": "sticker",
+   "dur": 120,
+   "text": "PET POOJA TIME",
+   "emoji": "😋",
+   "pos": "tr",
+   "from": 5125
+  },
+  {
+   "kind": "sticker",
+   "dur": 120,
+   "text": "NEW LOOK",
+   "emoji": "😎",
+   "pos": "tl",
+   "from": 5467
+  },
+  {
+   "kind": "chapter",
+   "dur": 60,
+   "text": "THRIFT MARKET",
+   "sub": "PART 3",
+   "emoji": "🛍️",
+   "from": 5605
+  },
+  {
+   "kind": "pill",
+   "dur": 120,
+   "text": "THRIFT MARKET",
+   "sub": "PANIPAT",
+   "from": 5677
+  },
+  {
+   "kind": "big",
+   "dur": 64,
+   "text": "BALE KHUL GAYI!",
+   "emoji": "🔥",
+   "from": 6049
+  },
+  {
+   "kind": "sticker",
+   "dur": 108,
+   "text": "80 KILO KI BALE",
+   "emoji": "😮",
+   "pos": "tr",
+   "from": 6702
+  },
+  {
+   "kind": "sticker",
+   "dur": 114,
+   "text": "KAPDON KA BUSINESS?",
+   "emoji": "👕",
+   "pos": "tr",
+   "from": 7044
+  },
+  {
+   "kind": "pill",
+   "dur": 132,
+   "text": "SARDAR JI TRADERS",
+   "sub": "THRIFT MARKET · PANIPAT",
+   "from": 7224
+  },
+  {
+   "kind": "sticker",
+   "dur": 112,
+   "text": "SHOPPING SHURU",
+   "emoji": "🛒",
+   "pos": "tl",
+   "from": 7803
+  },
+  {
+   "kind": "chapter",
+   "dur": 60,
+   "text": "WAPSI",
+   "sub": "PART 4",
+   "emoji": "🏠",
+   "from": 8180
+  },
+  {
+   "kind": "sticker",
+   "dur": 102,
+   "text": "PARCEL READY",
+   "emoji": "📦",
+   "pos": "tl",
+   "from": 8252
+  },
+  {
+   "kind": "end",
+   "dur": 129,
+   "text": "THANKS FOR WATCHING",
+   "sub": "LIKE · SHARE · SUBSCRIBE",
+   "from": 8702
+  }
+ ]
+}

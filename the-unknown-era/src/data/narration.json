@@ -1,0 +1,831 @@
+{
+ "engine": "Kokoro v1.0 (kokoro-v1.0.onnx) via kokoro-onnx",
+ "voice": "am_adam",
+ "lang": "en-us",
+ "sampleRate": 24000,
+ "scenes": [
+  {
+   "id": "scene-01",
+   "file": "audio/scene-01.wav",
+   "offsetSeconds": 0.45,
+   "durationSeconds": 5.072,
+   "speechEndSeconds": 5.001,
+   "window": [
+    0.0,
+    7.0
+   ],
+   "speed": 0.93,
+   "text": "What happens when artificial intelligence becomes smarter than every human on Earth?"
+  },
+  {
+   "id": "scene-02",
+   "file": "audio/scene-02.wav",
+   "offsetSeconds": 7.05,
+   "durationSeconds": 11.605,
+   "speechEndSeconds": 18.104,
+   "window": [
+    7.0,
+    18.0
+   ],
+   "speed": 1.06,
+   "text": "Elon Musk has repeatedly warned about the risks of advanced artificial intelligence. Meanwhile, his AI company, xAI, is part of the race to build increasingly powerful AI."
+  },
+  {
+   "id": "scene-03",
+   "file": "audio/scene-03.wav",
+   "offsetSeconds": 18.35,
+   "durationSeconds": 10.825,
+   "speechEndSeconds": 28.614,
+   "window": [
+    18.0,
+    32.0
+   ],
+   "speed": 1.0,
+   "text": "Imagine machines designing new technology, running entire industries, solving complex problems, and performing tasks that once required thousands of human workers."
+  },
+  {
+   "id": "scene-04",
+   "file": "audio/scene-04.wav",
+   "offsetSeconds": 32.4,
+   "durationSeconds": 10.754,
+   "speechEndSeconds": 42.613,
+   "window": [
+    32.0,
+    47.0
+   ],
+   "speed": 0.88,
+   "text": "But what if AI becomes so advanced that humans struggle to understand its decisions? What if we create an intelligence that becomes difficult to control?"
+  },
+  {
+   "id": "scene-05",
+   "file": "audio/scene-05.wav",
+   "offsetSeconds": 47.1,
+   "durationSeconds": 11.244,
+   "speechEndSeconds": 57.793,
+   "window": [
+    47.0,
+    60.0
+   ],
+   "speed": 0.94,
+   "text": "Will artificial intelligence become humanity's greatest invention\u2026 or change our place in the world forever? One question remains\u2026 who will control the future?"
+  }
+ ],
+ "words": [
+  {
+   "text": "What",
+   "start": 0.551,
+   "end": 0.676,
+   "highlight": false,
+   "scene": 1
+  },
+  {
+   "text": "happens",
+   "start": 0.726,
+   "end": 1.151,
+   "highlight": false,
+   "scene": 1
+  },
+  {
+   "text": "when",
+   "start": 1.201,
+   "end": 1.351,
+   "highlight": false,
+   "scene": 1
+  },
+  {
+   "text": "artificial",
+   "start": 1.401,
+   "end": 1.926,
+   "highlight": false,
+   "scene": 1
+  },
+  {
+   "text": "intelligence",
+   "start": 1.951,
+   "end": 2.601,
+   "highlight": true,
+   "scene": 1
+  },
+  {
+   "text": "becomes",
+   "start": 2.651,
+   "end": 2.976,
+   "highlight": false,
+   "scene": 1
+  },
+  {
+   "text": "smarter",
+   "start": 3.076,
+   "end": 3.526,
+   "highlight": true,
+   "scene": 1
+  },
+  {
+   "text": "than",
+   "start": 3.576,
+   "end": 3.701,
+   "highlight": false,
+   "scene": 1
+  },
+  {
+   "text": "every",
+   "start": 3.776,
+   "end": 4.026,
+   "highlight": false,
+   "scene": 1
+  },
+  {
+   "text": "human",
+   "start": 4.101,
+   "end": 4.401,
+   "highlight": true,
+   "scene": 1
+  },
+  {
+   "text": "on",
+   "start": 4.426,
+   "end": 4.576,
+   "highlight": false,
+   "scene": 1
+  },
+  {
+   "text": "Earth?",
+   "start": 4.651,
+   "end": 5.001,
+   "highlight": false,
+   "scene": 1
+  },
+  {
+   "text": "Elon",
+   "start": 7.148,
+   "end": 7.498,
+   "highlight": true,
+   "scene": 2
+  },
+  {
+   "text": "Musk",
+   "start": 7.548,
+   "end": 7.898,
+   "highlight": true,
+   "scene": 2
+  },
+  {
+   "text": "has",
+   "start": 7.948,
+   "end": 8.098,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "repeatedly",
+   "start": 8.148,
+   "end": 8.698,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "warned",
+   "start": 8.748,
+   "end": 9.048,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "about",
+   "start": 9.073,
+   "end": 9.273,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "the",
+   "start": 9.298,
+   "end": 9.373,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "risks",
+   "start": 9.448,
+   "end": 9.848,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "of",
+   "start": 9.873,
+   "end": 9.923,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "advanced",
+   "start": 9.973,
+   "end": 10.448,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "artificial",
+   "start": 10.498,
+   "end": 11.023,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "intelligence.",
+   "start": 11.048,
+   "end": 11.729,
+   "highlight": true,
+   "scene": 2
+  },
+  {
+   "text": "Meanwhile,",
+   "start": 12.157,
+   "end": 12.682,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "his",
+   "start": 12.732,
+   "end": 12.882,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "AI",
+   "start": 12.932,
+   "end": 13.282,
+   "highlight": true,
+   "scene": 2
+  },
+  {
+   "text": "company,",
+   "start": 13.332,
+   "end": 13.857,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "xAI,",
+   "start": 13.957,
+   "end": 14.957,
+   "highlight": true,
+   "scene": 2
+  },
+  {
+   "text": "is",
+   "start": 15.082,
+   "end": 15.182,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "part",
+   "start": 15.232,
+   "end": 15.432,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "of",
+   "start": 15.457,
+   "end": 15.519,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "the",
+   "start": 15.519,
+   "end": 15.582,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "race",
+   "start": 15.632,
+   "end": 15.882,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "to",
+   "start": 15.932,
+   "end": 15.982,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "build",
+   "start": 16.032,
+   "end": 16.257,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "increasingly",
+   "start": 16.307,
+   "end": 16.982,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "powerful",
+   "start": 17.057,
+   "end": 17.532,
+   "highlight": false,
+   "scene": 2
+  },
+  {
+   "text": "AI.",
+   "start": 17.582,
+   "end": 18.104,
+   "highlight": true,
+   "scene": 2
+  },
+  {
+   "text": "Imagine",
+   "start": 18.473,
+   "end": 18.898,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "machines",
+   "start": 18.923,
+   "end": 19.448,
+   "highlight": true,
+   "scene": 3
+  },
+  {
+   "text": "designing",
+   "start": 19.498,
+   "end": 19.998,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "new",
+   "start": 20.048,
+   "end": 20.148,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "technology,",
+   "start": 20.198,
+   "end": 20.875,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "running",
+   "start": 21.137,
+   "end": 21.462,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "entire",
+   "start": 21.512,
+   "end": 21.962,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "industries,",
+   "start": 22.012,
+   "end": 22.643,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "solving",
+   "start": 22.939,
+   "end": 23.314,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "complex",
+   "start": 23.364,
+   "end": 23.814,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "problems,",
+   "start": 23.864,
+   "end": 24.487,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "and",
+   "start": 24.715,
+   "end": 24.79,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "performing",
+   "start": 24.84,
+   "end": 25.29,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "tasks",
+   "start": 25.365,
+   "end": 25.99,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "that",
+   "start": 26.04,
+   "end": 26.165,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "once",
+   "start": 26.215,
+   "end": 26.44,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "required",
+   "start": 26.49,
+   "end": 27.015,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "thousands",
+   "start": 27.09,
+   "end": 27.64,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "of",
+   "start": 27.665,
+   "end": 27.715,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "human",
+   "start": 27.765,
+   "end": 28.065,
+   "highlight": true,
+   "scene": 3
+  },
+  {
+   "text": "workers.",
+   "start": 28.115,
+   "end": 28.614,
+   "highlight": false,
+   "scene": 3
+  },
+  {
+   "text": "But",
+   "start": 32.501,
+   "end": 32.601,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "what",
+   "start": 32.651,
+   "end": 32.776,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "if",
+   "start": 32.826,
+   "end": 32.926,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "AI",
+   "start": 32.976,
+   "end": 33.426,
+   "highlight": true,
+   "scene": 4
+  },
+  {
+   "text": "becomes",
+   "start": 33.476,
+   "end": 33.826,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "so",
+   "start": 33.901,
+   "end": 34.101,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "advanced",
+   "start": 34.151,
+   "end": 34.801,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "that",
+   "start": 34.876,
+   "end": 35.026,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "humans",
+   "start": 35.101,
+   "end": 35.451,
+   "highlight": true,
+   "scene": 4
+  },
+  {
+   "text": "struggle",
+   "start": 35.526,
+   "end": 35.901,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "to",
+   "start": 35.951,
+   "end": 36.026,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "understand",
+   "start": 36.076,
+   "end": 36.676,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "its",
+   "start": 36.701,
+   "end": 36.826,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "decisions?",
+   "start": 36.876,
+   "end": 37.527,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "What",
+   "start": 38.615,
+   "end": 38.765,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "if",
+   "start": 38.815,
+   "end": 38.915,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "we",
+   "start": 38.965,
+   "end": 39.065,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "create",
+   "start": 39.115,
+   "end": 39.49,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "an",
+   "start": 39.54,
+   "end": 39.59,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "intelligence",
+   "start": 39.64,
+   "end": 40.615,
+   "highlight": true,
+   "scene": 4
+  },
+  {
+   "text": "that",
+   "start": 40.69,
+   "end": 40.84,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "becomes",
+   "start": 40.89,
+   "end": 41.29,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "difficult",
+   "start": 41.365,
+   "end": 41.765,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "to",
+   "start": 41.815,
+   "end": 41.89,
+   "highlight": false,
+   "scene": 4
+  },
+  {
+   "text": "control?",
+   "start": 41.94,
+   "end": 42.613,
+   "highlight": true,
+   "scene": 4
+  },
+  {
+   "text": "Will",
+   "start": 47.201,
+   "end": 47.351,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "artificial",
+   "start": 47.401,
+   "end": 47.926,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "intelligence",
+   "start": 47.976,
+   "end": 48.701,
+   "highlight": true,
+   "scene": 5
+  },
+  {
+   "text": "become",
+   "start": 48.751,
+   "end": 49.076,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "humanity's",
+   "start": 49.126,
+   "end": 49.776,
+   "highlight": true,
+   "scene": 5
+  },
+  {
+   "text": "greatest",
+   "start": 49.851,
+   "end": 50.326,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "invention\u2026",
+   "start": 50.376,
+   "end": 50.99,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "or",
+   "start": 51.443,
+   "end": 51.543,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "change",
+   "start": 51.593,
+   "end": 51.918,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "our",
+   "start": 51.943,
+   "end": 52.043,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "place",
+   "start": 52.093,
+   "end": 52.443,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "in",
+   "start": 52.493,
+   "end": 52.568,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "the",
+   "start": 52.568,
+   "end": 52.643,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "world",
+   "start": 52.693,
+   "end": 52.968,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "forever?",
+   "start": 53.043,
+   "end": 53.546,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "One",
+   "start": 54.43,
+   "end": 54.63,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "question",
+   "start": 54.68,
+   "end": 55.13,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "remains\u2026",
+   "start": 55.18,
+   "end": 55.765,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "who",
+   "start": 56.308,
+   "end": 56.408,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "will",
+   "start": 56.433,
+   "end": 56.533,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "control",
+   "start": 56.583,
+   "end": 57.083,
+   "highlight": true,
+   "scene": 5
+  },
+  {
+   "text": "the",
+   "start": 57.108,
+   "end": 57.158,
+   "highlight": false,
+   "scene": 5
+  },
+  {
+   "text": "future?",
+   "start": 57.233,
+   "end": 57.793,
+   "highlight": true,
+   "scene": 5
+  }
+ ]
+}
