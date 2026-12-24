@@ -1,0 +1,1590 @@
+{
+ "fps": 30,
+ "total": 30657,
+ "shots": [
+  {
+   "at": 0,
+   "end": 315,
+   "tr": "cut",
+   "amb": "deep",
+   "hits": [
+    [
+     0,
+     "drone"
+    ],
+    [
+     70,
+     "cage"
+    ]
+   ]
+  },
+  {
+   "at": 315,
+   "end": 399,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 399,
+   "end": 441,
+   "tr": "cut",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 441,
+   "end": 478,
+   "tr": "cut",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 478,
+   "end": 621,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 621,
+   "end": 782,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": [
+    [
+     10,
+     "pick"
+    ]
+   ]
+  },
+  {
+   "at": 782,
+   "end": 938,
+   "tr": "cut",
+   "amb": "mine",
+   "hits": [
+    [
+     0,
+     "pick"
+    ]
+   ]
+  },
+  {
+   "at": 938,
+   "end": 1122,
+   "tr": "dip",
+   "amb": "night26",
+   "hits": [
+    [
+     0,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "at": 1122,
+   "end": 1320,
+   "tr": "fade",
+   "amb": "map",
+   "hits": []
+  },
+  {
+   "at": 1320,
+   "end": 1395,
+   "tr": "flash",
+   "amb": "fire",
+   "hits": [
+    [
+     0,
+     "boom"
+    ]
+   ]
+  },
+  {
+   "at": 1395,
+   "end": 1485,
+   "tr": "cut",
+   "amb": "fire",
+   "hits": [
+    [
+     0,
+     "rumble"
+    ]
+   ]
+  },
+  {
+   "at": 1485,
+   "end": 1530,
+   "tr": "cut",
+   "amb": "night26",
+   "hits": [
+    [
+     0,
+     "siren"
+    ]
+   ]
+  },
+  {
+   "at": 1530,
+   "end": 1706,
+   "tr": "dip",
+   "amb": "surface58",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 1706,
+   "end": 1856,
+   "tr": "fade",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "rewind"
+    ]
+   ]
+  },
+  {
+   "at": 1856,
+   "end": 2034,
+   "tr": "dip",
+   "amb": "deep",
+   "hits": [
+    [
+     90,
+     "boomFar"
+    ]
+   ]
+  },
+  {
+   "at": 2034,
+   "end": 2222,
+   "tr": "fade",
+   "amb": "memorial",
+   "hits": [
+    [
+     0,
+     "bell"
+    ]
+   ]
+  },
+  {
+   "at": 2222,
+   "end": 2301,
+   "tr": "wipe",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 2301,
+   "end": 2465,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 2465,
+   "end": 2624,
+   "tr": "dip",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 2624,
+   "end": 2813,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": [
+    [
+     0,
+     "heartbeat"
+    ]
+   ]
+  },
+  {
+   "at": 2813,
+   "end": 2939,
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "title"
+    ]
+   ]
+  },
+  {
+   "at": 2939,
+   "end": 3041,
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "card"
+    ]
+   ]
+  },
+  {
+   "at": 3041,
+   "end": 3217,
+   "tr": "dip",
+   "amb": "history",
+   "hits": [
+    [
+     0,
+     "rewind"
+    ]
+   ]
+  },
+  {
+   "at": 3217,
+   "end": 3608,
+   "tr": "fade",
+   "amb": "map",
+   "hits": []
+  },
+  {
+   "at": 3608,
+   "end": 3967,
+   "tr": "dip",
+   "amb": "history",
+   "hits": []
+  },
+  {
+   "at": 3967,
+   "end": 4058,
+   "tr": "dip",
+   "amb": "history",
+   "hits": [
+    [
+     0,
+     "wind"
+    ]
+   ]
+  },
+  {
+   "at": 4058,
+   "end": 4266,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 4266,
+   "end": 4404,
+   "tr": "dip",
+   "amb": "history",
+   "hits": []
+  },
+  {
+   "at": 4404,
+   "end": 4661,
+   "tr": "fade",
+   "amb": "history",
+   "hits": [
+    [
+     0,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "at": 4661,
+   "end": 5153,
+   "tr": "dip",
+   "amb": "history",
+   "hits": [
+    [
+     36,
+     "tick"
+    ],
+    [
+     298,
+     "tick"
+    ]
+   ]
+  },
+  {
+   "at": 5153,
+   "end": 5190,
+   "tr": "whip",
+   "amb": "history",
+   "hits": [
+    [
+     0,
+     "train"
+    ]
+   ]
+  },
+  {
+   "at": 5190,
+   "end": 5224,
+   "tr": "whip",
+   "amb": "history",
+   "hits": []
+  },
+  {
+   "at": 5224,
+   "end": 5267,
+   "tr": "whip",
+   "amb": "history",
+   "hits": [
+    [
+     0,
+     "horn"
+    ]
+   ]
+  },
+  {
+   "at": 5267,
+   "end": 5536,
+   "tr": "fade",
+   "amb": "surface58",
+   "hits": []
+  },
+  {
+   "at": 5536,
+   "end": 5677,
+   "tr": "fade",
+   "amb": "map",
+   "hits": []
+  },
+  {
+   "at": 5677,
+   "end": 5778,
+   "tr": "dip",
+   "amb": "room",
+   "hits": []
+  },
+  {
+   "at": 5778,
+   "end": 5888,
+   "tr": "fade",
+   "amb": "surface58",
+   "hits": []
+  },
+  {
+   "at": 5888,
+   "end": 6026,
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "card"
+    ]
+   ]
+  },
+  {
+   "at": 6026,
+   "end": 6166,
+   "tr": "dip",
+   "amb": "surface58",
+   "hits": []
+  },
+  {
+   "at": 6166,
+   "end": 6282,
+   "tr": "fade",
+   "amb": "surface58",
+   "hits": [
+    [
+     0,
+     "winder"
+    ]
+   ]
+  },
+  {
+   "at": 6282,
+   "end": 6513,
+   "tr": "cut",
+   "amb": "deep",
+   "hits": [
+    [
+     0,
+     "cage"
+    ]
+   ]
+  },
+  {
+   "at": 6513,
+   "end": 6635,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 6635,
+   "end": 6939,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 6939,
+   "end": 7100,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": [
+    [
+     8,
+     "pick"
+    ],
+    [
+     40,
+     "pick"
+    ]
+   ]
+  },
+  {
+   "at": 7100,
+   "end": 7242,
+   "tr": "cut",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 7242,
+   "end": 7370,
+   "tr": "fade",
+   "amb": "surface58",
+   "hits": [
+    [
+     0,
+     "fan"
+    ]
+   ]
+  },
+  {
+   "at": 7370,
+   "end": 7532,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": [
+    [
+     0,
+     "air"
+    ]
+   ]
+  },
+  {
+   "at": 7532,
+   "end": 7816,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 7816,
+   "end": 8129,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": [
+    [
+     120,
+     "alarm"
+    ]
+   ]
+  },
+  {
+   "at": 8129,
+   "end": 8172,
+   "tr": "cut",
+   "amb": "mine",
+   "hits": [
+    [
+     8,
+     "pick"
+    ]
+   ]
+  },
+  {
+   "at": 8172,
+   "end": 8209,
+   "tr": "cut",
+   "amb": "fire",
+   "hits": []
+  },
+  {
+   "at": 8209,
+   "end": 8249,
+   "tr": "cut",
+   "amb": "fire",
+   "hits": []
+  },
+  {
+   "at": 8249,
+   "end": 8336,
+   "tr": "flash",
+   "amb": "fire",
+   "hits": [
+    [
+     0,
+     "boom"
+    ]
+   ]
+  },
+  {
+   "at": 8336,
+   "end": 8499,
+   "tr": "dip",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 8499,
+   "end": 8677,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 8677,
+   "end": 8928,
+   "tr": "dip",
+   "amb": "mine",
+   "hits": [
+    [
+     0,
+     "heartbeat"
+    ]
+   ]
+  },
+  {
+   "at": 8928,
+   "end": 9167,
+   "tr": "dip",
+   "amb": "village",
+   "hits": []
+  },
+  {
+   "at": 9167,
+   "end": 9326,
+   "tr": "fade",
+   "amb": "village",
+   "hits": []
+  },
+  {
+   "at": 9326,
+   "end": 9464,
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "card"
+    ]
+   ]
+  },
+  {
+   "at": 9464,
+   "end": 9672,
+   "tr": "dip",
+   "amb": "deep",
+   "hits": [
+    [
+     0,
+     "cage"
+    ]
+   ]
+  },
+  {
+   "at": 9672,
+   "end": 9907,
+   "tr": "fade",
+   "amb": "deep",
+   "hits": []
+  },
+  {
+   "at": 9907,
+   "end": 10216,
+   "tr": "cut",
+   "amb": "deep",
+   "hits": [
+    [
+     40,
+     "tick"
+    ]
+   ]
+  },
+  {
+   "at": 10216,
+   "end": 10380,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": [
+    [
+     0,
+     "creak"
+    ]
+   ]
+  },
+  {
+   "at": 10380,
+   "end": 10551,
+   "tr": "fade",
+   "amb": "deep",
+   "hits": []
+  },
+  {
+   "at": 10551,
+   "end": 10775,
+   "tr": "cut",
+   "amb": "deep",
+   "hits": []
+  },
+  {
+   "at": 10775,
+   "end": 10942,
+   "tr": "cut",
+   "amb": "deep",
+   "hits": [
+    [
+     0,
+     "hiss"
+    ]
+   ]
+  },
+  {
+   "at": 10942,
+   "end": 11158,
+   "tr": "fade",
+   "amb": "deep",
+   "hits": [
+    [
+     0,
+     "creak"
+    ]
+   ]
+  },
+  {
+   "at": 11158,
+   "end": 11365,
+   "tr": "dip",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 11365,
+   "end": 11535,
+   "tr": "fade",
+   "amb": "court",
+   "hits": []
+  },
+  {
+   "at": 11535,
+   "end": 11673,
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "card"
+    ]
+   ]
+  },
+  {
+   "at": 11673,
+   "end": 11780,
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "at": 11780,
+   "end": 12087,
+   "tr": "fade",
+   "amb": "deep",
+   "hits": [
+    [
+     132,
+     "outburst"
+    ]
+   ]
+  },
+  {
+   "at": 12087,
+   "end": 12370,
+   "tr": "cut",
+   "amb": "deep",
+   "hits": []
+  },
+  {
+   "at": 12370,
+   "end": 12494,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": [
+    [
+     0,
+     "hiss"
+    ]
+   ]
+  },
+  {
+   "at": 12494,
+   "end": 12626,
+   "tr": "cut",
+   "amb": "mine",
+   "hits": [
+    [
+     56,
+     "spark"
+    ]
+   ]
+  },
+  {
+   "at": 12626,
+   "end": 12718,
+   "tr": "flash",
+   "amb": "fire",
+   "hits": [
+    [
+     0,
+     "boom"
+    ]
+   ]
+  },
+  {
+   "at": 12718,
+   "end": 12853,
+   "tr": "cut",
+   "amb": "fire",
+   "hits": [
+    [
+     0,
+     "fireRoar"
+    ],
+    [
+     38,
+     "boomFar"
+    ],
+    [
+     80,
+     "boomFar"
+    ]
+   ]
+  },
+  {
+   "at": 12853,
+   "end": 13030,
+   "tr": "cut",
+   "amb": "fire",
+   "hits": [
+    [
+     0,
+     "rush"
+    ]
+   ]
+  },
+  {
+   "at": 13030,
+   "end": 13206,
+   "tr": "cut",
+   "amb": "fire",
+   "hits": []
+  },
+  {
+   "at": 13206,
+   "end": 13390,
+   "tr": "fade",
+   "amb": "surface58",
+   "hits": [
+    [
+     0,
+     "fanStop"
+    ]
+   ]
+  },
+  {
+   "at": 13390,
+   "end": 13731,
+   "tr": "dip",
+   "amb": "surface58",
+   "hits": [
+    [
+     0,
+     "bellAlarm"
+    ]
+   ]
+  },
+  {
+   "at": 13731,
+   "end": 13806,
+   "tr": "dip",
+   "amb": "void",
+   "hits": []
+  },
+  {
+   "at": 13806,
+   "end": 14052,
+   "tr": "fade",
+   "amb": "memorial",
+   "hits": [
+    [
+     0,
+     "bell"
+    ]
+   ]
+  },
+  {
+   "at": 14052,
+   "end": 14190,
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "card"
+    ]
+   ]
+  },
+  {
+   "at": 14190,
+   "end": 14479,
+   "tr": "dip",
+   "amb": "mine",
+   "hits": [
+    [
+     0,
+     "cough"
+    ]
+   ]
+  },
+  {
+   "at": 14479,
+   "end": 14606,
+   "tr": "cut",
+   "amb": "mine",
+   "hits": [
+    [
+     0,
+     "debris"
+    ]
+   ]
+  },
+  {
+   "at": 14606,
+   "end": 14846,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 14846,
+   "end": 15031,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 15031,
+   "end": 15277,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": [
+    [
+     0,
+     "steps"
+    ]
+   ]
+  },
+  {
+   "at": 15277,
+   "end": 15520,
+   "tr": "cut",
+   "amb": "mine",
+   "hits": [
+    [
+     0,
+     "heartbeat"
+    ]
+   ]
+  },
+  {
+   "at": 15520,
+   "end": 15712,
+   "tr": "cut",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 15712,
+   "end": 16057,
+   "tr": "dip",
+   "amb": "void",
+   "hits": []
+  },
+  {
+   "at": 16057,
+   "end": 16178,
+   "tr": "dip",
+   "amb": "void",
+   "hits": []
+  },
+  {
+   "at": 16178,
+   "end": 16390,
+   "tr": "dip",
+   "amb": "memorial",
+   "hits": []
+  },
+  {
+   "at": 16390,
+   "end": 16528,
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "card"
+    ]
+   ]
+  },
+  {
+   "at": 16528,
+   "end": 16677,
+   "tr": "dip",
+   "amb": "surface58",
+   "hits": []
+  },
+  {
+   "at": 16677,
+   "end": 16950,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": [
+    [
+     0,
+     "breath"
+    ]
+   ]
+  },
+  {
+   "at": 16950,
+   "end": 17073,
+   "tr": "cut",
+   "amb": "fire",
+   "hits": [
+    [
+     0,
+     "breath"
+    ]
+   ]
+  },
+  {
+   "at": 17073,
+   "end": 17417,
+   "tr": "fade",
+   "amb": "fire",
+   "hits": [
+    [
+     30,
+     "boomFar"
+    ]
+   ]
+  },
+  {
+   "at": 17417,
+   "end": 17616,
+   "tr": "dip",
+   "amb": "surface58",
+   "hits": []
+  },
+  {
+   "at": 17616,
+   "end": 17721,
+   "tr": "fade",
+   "amb": "deep",
+   "hits": [
+    [
+     10,
+     "thud"
+    ],
+    [
+     40,
+     "thud"
+    ]
+   ]
+  },
+  {
+   "at": 17721,
+   "end": 17853,
+   "tr": "cut",
+   "amb": "water",
+   "hits": [
+    [
+     0,
+     "water"
+    ]
+   ]
+  },
+  {
+   "at": 17853,
+   "end": 18062,
+   "tr": "dip",
+   "amb": "surface58",
+   "hits": []
+  },
+  {
+   "at": 18062,
+   "end": 18260,
+   "tr": "fade",
+   "amb": "surface58",
+   "hits": [
+    [
+     0,
+     "winder"
+    ]
+   ]
+  },
+  {
+   "at": 18260,
+   "end": 18348,
+   "tr": "fade",
+   "amb": "surface58",
+   "hits": [
+    [
+     0,
+     "heartbeat"
+    ]
+   ]
+  },
+  {
+   "at": 18348,
+   "end": 18486,
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "card"
+    ]
+   ]
+  },
+  {
+   "at": 18486,
+   "end": 18705,
+   "tr": "dip",
+   "amb": "room",
+   "hits": [
+    [
+     70,
+     "stamp"
+    ]
+   ]
+  },
+  {
+   "at": 18705,
+   "end": 18852,
+   "tr": "cut",
+   "amb": "room",
+   "hits": []
+  },
+  {
+   "at": 18852,
+   "end": 19072,
+   "tr": "fade",
+   "amb": "room",
+   "hits": [
+    [
+     0,
+     "tick"
+    ],
+    [
+     14,
+     "tick"
+    ],
+    [
+     28,
+     "tick"
+    ],
+    [
+     42,
+     "tick"
+    ]
+   ]
+  },
+  {
+   "at": 19072,
+   "end": 19327,
+   "tr": "dip",
+   "amb": "room",
+   "hits": []
+  },
+  {
+   "at": 19327,
+   "end": 19532,
+   "tr": "dip",
+   "amb": "memorial",
+   "hits": []
+  },
+  {
+   "at": 19532,
+   "end": 19805,
+   "tr": "fade",
+   "amb": "village",
+   "hits": []
+  },
+  {
+   "at": 19805,
+   "end": 20070,
+   "tr": "dip",
+   "amb": "village",
+   "hits": []
+  },
+  {
+   "at": 20070,
+   "end": 20313,
+   "tr": "dip",
+   "amb": "history",
+   "hits": [
+    [
+     0,
+     "train"
+    ]
+   ]
+  },
+  {
+   "at": 20313,
+   "end": 20442,
+   "tr": "fade",
+   "amb": "history",
+   "hits": []
+  },
+  {
+   "at": 20442,
+   "end": 20611,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": [
+    [
+     10,
+     "pick"
+    ]
+   ]
+  },
+  {
+   "at": 20611,
+   "end": 20813,
+   "tr": "dip",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 20813,
+   "end": 20951,
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "card"
+    ]
+   ]
+  },
+  {
+   "at": 20951,
+   "end": 21256,
+   "tr": "dip",
+   "amb": "court",
+   "hits": []
+  },
+  {
+   "at": 21256,
+   "end": 21435,
+   "tr": "fade",
+   "amb": "room",
+   "hits": [
+    [
+     60,
+     "stamp"
+    ]
+   ]
+  },
+  {
+   "at": 21435,
+   "end": 21689,
+   "tr": "fade",
+   "amb": "deep",
+   "hits": []
+  },
+  {
+   "at": 21689,
+   "end": 21962,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 21962,
+   "end": 22148,
+   "tr": "dip",
+   "amb": "room",
+   "hits": []
+  },
+  {
+   "at": 22148,
+   "end": 22261,
+   "tr": "fade",
+   "amb": "room",
+   "hits": []
+  },
+  {
+   "at": 22261,
+   "end": 22407,
+   "tr": "cut",
+   "amb": "room",
+   "hits": [
+    [
+     50,
+     "stamp"
+    ]
+   ]
+  },
+  {
+   "at": 22407,
+   "end": 22541,
+   "tr": "dip",
+   "amb": "surface58",
+   "hits": []
+  },
+  {
+   "at": 22541,
+   "end": 22796,
+   "tr": "fade",
+   "amb": "room",
+   "hits": []
+  },
+  {
+   "at": 22796,
+   "end": 23375,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": [
+    [
+     144,
+     "tick"
+    ],
+    [
+     353,
+     "tick"
+    ]
+   ]
+  },
+  {
+   "at": 23375,
+   "end": 23742,
+   "tr": "dip",
+   "amb": "history",
+   "hits": [
+    [
+     30,
+     "tick"
+    ],
+    [
+     212,
+     "tick"
+    ]
+   ]
+  },
+  {
+   "at": 23742,
+   "end": 23922,
+   "tr": "fade",
+   "amb": "map",
+   "hits": []
+  },
+  {
+   "at": 23922,
+   "end": 24040,
+   "tr": "dip",
+   "amb": "surface26",
+   "hits": []
+  },
+  {
+   "at": 24040,
+   "end": 24108,
+   "tr": "cut",
+   "amb": "mine",
+   "hits": [
+    [
+     0,
+     "heartbeat"
+    ]
+   ]
+  },
+  {
+   "at": 24108,
+   "end": 24246,
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "card"
+    ]
+   ]
+  },
+  {
+   "at": 24246,
+   "end": 24348,
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "at": 24348,
+   "end": 24830,
+   "tr": "fade",
+   "amb": "night26",
+   "hits": []
+  },
+  {
+   "at": 24830,
+   "end": 24948,
+   "tr": "dip",
+   "amb": "night26",
+   "hits": []
+  },
+  {
+   "at": 24948,
+   "end": 25033,
+   "tr": "flash",
+   "amb": "fire",
+   "hits": [
+    [
+     0,
+     "boom"
+    ]
+   ]
+  },
+  {
+   "at": 25033,
+   "end": 25373,
+   "tr": "fade",
+   "amb": "map",
+   "hits": []
+  },
+  {
+   "at": 25373,
+   "end": 25571,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 25571,
+   "end": 26001,
+   "tr": "dip",
+   "amb": "night26",
+   "hits": [
+    [
+     0,
+     "siren"
+    ]
+   ]
+  },
+  {
+   "at": 26001,
+   "end": 26274,
+   "tr": "fade",
+   "amb": "water",
+   "hits": [
+    [
+     0,
+     "pump"
+    ]
+   ]
+  },
+  {
+   "at": 26274,
+   "end": 26688,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": [
+    [
+     0,
+     "hiss"
+    ]
+   ]
+  },
+  {
+   "at": 26688,
+   "end": 27038,
+   "tr": "dip",
+   "amb": "night26",
+   "hits": []
+  },
+  {
+   "at": 27038,
+   "end": 27144,
+   "tr": "fade",
+   "amb": "room",
+   "hits": []
+  },
+  {
+   "at": 27144,
+   "end": 27480,
+   "tr": "dip",
+   "amb": "court",
+   "hits": []
+  },
+  {
+   "at": 27480,
+   "end": 27800,
+   "tr": "fade",
+   "amb": "court",
+   "hits": []
+  },
+  {
+   "at": 27800,
+   "end": 28122,
+   "tr": "dip",
+   "amb": "surface26",
+   "hits": []
+  },
+  {
+   "at": 28122,
+   "end": 28324,
+   "tr": "wipe",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 28324,
+   "end": 28446,
+   "tr": "fade",
+   "amb": "history",
+   "hits": [
+    [
+     18,
+     "tick"
+    ],
+    [
+     40,
+     "tick"
+    ],
+    [
+     64,
+     "tick"
+    ]
+   ]
+  },
+  {
+   "at": 28446,
+   "end": 28587,
+   "tr": "dip",
+   "amb": "deep",
+   "hits": []
+  },
+  {
+   "at": 28587,
+   "end": 28769,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": [
+    [
+     0,
+     "alarm"
+    ]
+   ]
+  },
+  {
+   "at": 28769,
+   "end": 29028,
+   "tr": "dip",
+   "amb": "memorial",
+   "hits": []
+  },
+  {
+   "at": 29028,
+   "end": 29397,
+   "tr": "fade",
+   "amb": "mine",
+   "hits": [
+    [
+     10,
+     "tick"
+    ],
+    [
+     79,
+     "tick"
+    ],
+    [
+     129,
+     "tick"
+    ]
+   ]
+  },
+  {
+   "at": 29397,
+   "end": 29757,
+   "tr": "dip",
+   "amb": "memorial",
+   "hits": [
+    [
+     0,
+     "bell"
+    ]
+   ]
+  },
+  {
+   "at": 29757,
+   "end": 29979,
+   "tr": "fade",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "at": 29979,
+   "end": 30219,
+   "tr": "dip",
+   "amb": "mine",
+   "hits": []
+  },
+  {
+   "at": 30219,
+   "end": 30657,
+   "tr": "dip",
+   "amb": "void",
+   "hits": [
+    [
+     0,
+     "title"
+    ]
+   ]
+  }
+ ]
+}

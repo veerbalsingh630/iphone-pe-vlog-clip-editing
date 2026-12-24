@@ -18,6 +18,7 @@ public/aidoc/**/*.wav
 public/aiwar/**/*.wav
 public/degree/**/*.wav
 public/ww3doc/**/*.wav
+public/chinakuri/**/*.wav
 
 # Shorts source clips and vlog proxies, rebuilt by scripts/build-*-shorts.py and vlog-panipat/work/proxies.sh
 public/*shorts/

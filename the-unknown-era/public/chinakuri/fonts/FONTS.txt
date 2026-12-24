@@ -1,0 +1,2 @@
+Mukta, Rozha One and Tiro Devanagari Hindi (Google Fonts), licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
+Subset woff2 files used by src/chinakuri/lib/fonts.ts.
