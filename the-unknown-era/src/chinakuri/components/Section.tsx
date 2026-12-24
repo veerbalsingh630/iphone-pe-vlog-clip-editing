@@ -253,7 +253,7 @@ export const Section: React.FC<SectionProps> = ({
           {label(SHAFT_X + 50, GROUND + 80, 'शाफ़्ट', labels * clamp(shaft * 2), 30)}
           {label(1240, SEAM_Y - 40, 'काम चल रही कोयला परत', labels * clamp(reveal * 2 - 1) * (blast > 0 ? 0 : 1), 28)}
           {label(1240, LOW_Y + 56, 'नीचे की परत · फँसी हुई मीथेन', labels * clamp(gas * 3 + outburst * 3) * (blast > 0 ? 0 : 1), 28, '#b8e8bc')}
-          {label(burstX + 40, SEAM_Y - 70, 'अचानक गैस का उभार', labels * clamp(outburst * 4) * (blast > 0.2 ? 0 : 1), 32, '#ffffff')}
+          {label(burstX - 20, SEAM_Y - 110, 'अचानक गैस का उभार', labels * clamp(outburst * 4) * (blast > 0.2 ? 0 : 1), 32, '#ffffff', 'end')}
         </svg>
         {blast > 0 ? <Glow x={blastX} y={SEAM_Y} r={260 + 200 * Math.sin(blast * 3)} color="#ff8a30" o={0.7 * (1 - clamp((blast - 0.8) / 0.2))} /> : null}
       </AbsoluteFill>

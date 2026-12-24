@@ -74,13 +74,13 @@ export const part2 = (): CShot[] => [
   ), 'dip', 'void', [[0, 'hit']]),
   shot(fAt('d2'), (t, d) => (
     <Rec t={t}>
-      <Cam t={t} d={d} z={[1.5, 1.75]} ox="66%" oy="80%">
+      <Cam t={t} d={d} z={[1.5, 1.75]} ox="66%" oy="88%">
         <Section t={t} gas={0.8} outburst={lerp(0, 0.6, clamp((t - d * 0.4) / (d * 0.6)))} labels={1} />
       </Cam>
     </Rec>
   ), 'fade', 'deep', [[Math.round(9.8 * 30 * 0.45), 'outburst']]),
   shot(fAt('d3'), (t, d) => (
-    <Cam t={t} d={d} z={[1.75, 1.5]} ox="66%" oy="80%">
+    <Cam t={t} d={d} z={[1.75, 1.5]} ox="66%" oy="88%">
       <Section t={t} gas={1} outburst={lerp(0.6, 1, clamp(t / d))} labels={1} />
     </Cam>
   ), 'cut', 'deep'),
