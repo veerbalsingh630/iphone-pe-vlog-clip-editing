@@ -3,7 +3,7 @@
 usage: python3 scripts/build-chinakuri-shorts.py [ids…] [--captions-only]
        (then render Chinakuri-Short-1..5 from src/chinakuri/entry.tsx; scripts/render-chinakuri-shorts.sh does both)
 
-Same method as scripts/build-shorts.py. For each Short this script
+Same method as scripts/build-shorts.py. Pieces are kept inside their own shots (no frames of a neighbouring scene's\ntransition). For each Short this script
   1. cuts its pieces out of dist/veerbal-lodhi-chinakuri.mp4 frame-accurately (a piece that shows the chapter corner tag
      gets its first frames re-rendered with the tag hidden), joins them, adds the film's end card as an outro, and writes
        public/chinakurishorts/<id>-fg.mp4   1920x1080, picture + mastered audio
@@ -65,6 +65,29 @@ def piece(first, last, start=None, tag=False, tail=14):
     if nxt < len(ORDER):
         b = min(b, f_at(ORDER[nxt]) - 3)
     return (a, b, tag, ORDER[ORDER.index(first):ORDER.index(last) + 1])
+
+
+# transition lengths in src/ww3doc/components/Shots.tsx: a transition into shot x runs over [x - LEN/2, x + LEN/2)
+LEN = {"cut": 0, "fade": 14, "whip": 10, "whipL": 10, "flash": 6, "glitch": 8, "dip": 16, "zoom": 12, "wipe": 14}
+SHOTS = json.load(open(os.path.join(ROOT, "src", "chinakuri", "data", "cues.json")))["shots"]
+
+
+def snap(p):
+    """keep a piece inside its own shots: never end inside the next shot's transition (a dip may fade to black),
+    never open on the tail of the previous shot. Returns (a, b, tag, ids, fade-in frames)"""
+    a, b, tag, ids = p
+    sp0, sp1 = f_at(ids[0]), f_end(ids[-1])
+    fade_in = 0
+    for sh in SHOTS:
+        x, tr = sh["at"], sh["tr"]
+        half = LEN.get(tr, 0) // 2
+        if sp1 < x and x - half < b:  # the next shot starts coming in before the piece ends
+            b = max(sp1 + 3, x if tr == "dip" else x - half)
+        if a < x + half and x <= sp0 and x > a - half:  # the piece opens before or inside a transition
+            a = x
+            if tr not in ("cut", "dip"):
+                fade_in = half + 2
+    return (a, b, tag, ids, fade_in)
 
 
 SHORTS = [
@@ -257,7 +280,7 @@ POSTPOS = {"के", "की", "का", "में", "से", "को", "न�
 
 def captions(sh):
     words, dst = [], 0
-    for a, b, _, ids in sh["pieces"]:
+    for a, b, _, ids, _ in sh["pieces"]:
         for sid in ids:
             for s, e, w, raw in sentence_words(sid):
                 fs, fe = s * FPS, e * FPS
@@ -307,18 +330,53 @@ def captions(sh):
     return res
 
 
+def build_video(sh):
+    """the pieces cut from the master, a clean head over a piece that shows the corner tag, a short fade from black
+    where a piece opens inside a transition, then the end card; writes <id>-fg.mp4 and the blurred <id>-bg.mp4"""
+    pieces = [(a, b, tag, fi) for a, b, tag, _, fi in sh["pieces"]] + [(OUTRO[0], OUTRO[1], False, 0)]
+    args, filt, labels, k = [], [], [], 0
+    for i, (a, b, tag, fi) in enumerate(pieces):
+        dur = (b - a) / FPS
+        args += ["-ss", f"{a / FPS:.6f}", "-t", f"{dur:.6f}", "-i", MASTER]
+        vi, k = k, k + 1
+        v = f"[{vi}:v]setpts=PTS-STARTPTS,fps={FPS},trim=end_frame={b - a}[v{i}a]"
+        if tag:
+            args += ["-i", render_head(a)]
+            v += f";[{k}:v]setpts=PTS-STARTPTS[h{i}];[v{i}a][h{i}]overlay=eof_action=pass[v{i}b]"
+            k += 1
+        else:
+            v += f";[v{i}a]null[v{i}b]"
+        v += f";[v{i}b]fade=t=in:st=0:d={fi / FPS:.4f}[v{i}]" if fi else f";[v{i}b]null[v{i}]"
+        last = i == len(pieces) - 1
+        fin, fout = (0.25, 0.9) if last else (0.03, 0.12)
+        filt.append(v)
+        filt.append(f"[{vi}:a]asetpts=PTS-STARTPTS,atrim=end={dur:.6f},apad=whole_dur={dur:.6f},afade=t=in:d={fin},"
+                    f"afade=t=out:st={dur - fout:.4f}:d={fout}[a{i}]")
+        labels.append(f"[v{i}][a{i}]")
+    filt.append("".join(labels) + f"concat=n={len(pieces)}:v=1:a=1[v][a]")
+    fg = os.path.join(PUB, f"{sh['id']}-fg.mp4")
+    ww3.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *args, "-filter_complex", ";".join(filt),
+             "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "12", "-preset", "medium", "-pix_fmt", "yuv420p",
+             "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-movflags", "+faststart", fg])
+    bg = os.path.join(PUB, f"{sh['id']}-bg.mp4")
+    ww3.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", fg, "-an", "-vf",
+             "scale=-2:480,crop=270:480,boxblur=8:2,eq=brightness=-0.18:saturation=1.15",
+             "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-pix_fmt", "yuv420p", bg])
+    total = sum(b - a for a, b, _, _ in pieces)
+    return total, total - (OUTRO[1] - OUTRO[0])
+
+
 def main():
-    ww3.MASTER, ww3.PUB, ww3.TMP, ww3.OUTRO, ww3.HEAD, ww3.render_head = MASTER, PUB, TMP, OUTRO, HEAD, render_head
     os.makedirs(PUB, exist_ok=True)
     os.makedirs(TMP, exist_ok=True)
     only = [a for a in sys.argv[1:] if a.isdigit()]
     data = []
     for sh in SHORTS:
-        cut = {**sh, "pieces": [(a, b, tag) for a, b, tag, _ in sh["pieces"]]}
-        total = sum(b - a for a, b, _ in cut["pieces"]) + OUTRO[1] - OUTRO[0]
+        sh = {**sh, "pieces": [snap(p) for p in sh["pieces"]]}
+        total = sum(p[1] - p[0] for p in sh["pieces"]) + OUTRO[1] - OUTRO[0]
         outro_from = total - (OUTRO[1] - OUTRO[0])
         if "--captions-only" not in sys.argv and (not only or sh["id"] in only):
-            total, outro_from = ww3.build_video(cut)
+            total, outro_from = build_video(sh)
         data.append({
             "id": sh["id"], "slug": sh["slug"], "youtube": sh["youtube"], "title": sh["title"], "accent": sh["accent"],
             "badge": None, "duration": total, "outroFrom": outro_from,
