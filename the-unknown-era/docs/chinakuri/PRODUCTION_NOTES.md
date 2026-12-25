@@ -9,7 +9,7 @@ Companion files in this folder:
 | `NARRATION_SCRIPT.md` | Full Hindi narration with on-screen text in [brackets] |
 | `SCENE_BY_SCENE.md` | All 157 scenes: timestamp, Hindi VO, visual, camera, character movement, environment animation, SFX, music, transition |
 | `SOURCES.md` | Every fact with its sources, and what the film deliberately does not claim |
-| `thumbnails/thumb-A/B/C.png` | Three thumbnails, 1280×720 (also rendered to `dist/chinakuri/`) |
+| `thumbnails/thumb-A…E.png` | Five thumbnails, 1280×720 (also rendered to `dist/chinakuri/`); D is the recommended one |
 
 ## 1. Concept
 
@@ -160,9 +160,19 @@ All sound is synthesised in `tts/sound_design_chinakuri.py`: no samples, no stoc
 4. चिनाकुरी खदान हादसा: ज़मीन के नीचे उस दिन क्या हुआ था?
 5. भारत की सबसे भयानक खदान त्रासदियों में से एक: चिनाकुरी की अनकही कहानी
 
-## 7. Three thumbnail concepts (3–5 Hindi words each)
+## 7. Thumbnail concepts (one line of Hindi each)
 
-**A. "दो बार लौटी मौत"** (recommended)
+**D. "68 साल बाद फिर धमाका!"** (recommended)
+- **Image:** a mine roadway, timber sets lit by a fireball tearing down from the far end; sparks and coal fly outward, frozen
+  mid-air. A miner silhouette with a lit head lamp runs towards camera, backlit by the blast.
+- **Text:** one line across the bottom, cream with a thick black stroke; "फिर धमाका!" in red.
+- **Why:** one line, a big bright focal point and a curiosity gap ("again?") that the video answers: 1958, then the 2026
+  blast at the same colliery 68 years later. Reads at phone size. File: `thumb-D.png`.
+
+**E. "फिर वही खदान, फिर मौत!"**
+- Same image as D with a sharper line. Use it as the A/B test against D. File: `thumb-E.png`.
+
+**A. "दो बार लौटी मौत"**
 - **Image:** split screen. The 1958 pithead in sepia on the left, the 2026 pithead at night with floodlights on the right. The years 1958 and 2026 sit at the top.
 - **Text:** huge cream lettering with a black stroke; "मौत" in red.
 - **Why:** it tells the whole story (same place, twice) in one glance and reads at phone size. File: `thumb-A.png`.
@@ -175,7 +185,7 @@ All sound is synthesised in `tts/sound_design_chinakuri.py`: no samples, no stoc
 - **Image:** a lone miner silhouette facing camera in a smoky roadway with a fire glow behind. Text on the dark left side, with "चिनाकुरी · 1958" in red.
 - **Why:** a curiosity hook. Best as an A/B test against A. File: `thumb-C.png`.
 
-All three carry only the VEERBAL LODHI name, and show no faces.
+All of them carry only the VEERBAL LODHI name, and show no faces.
 
 ## 8. SEO description (paste into YouTube)
 
@@ -232,7 +242,7 @@ All three carry only the VEERBAL LODHI name, and show no faces.
 
 ## 12. Upload checklist
 
-- Upload `dist/veerbal-lodhi-chinakuri.mp4`, then title 1, the description above (chapters included), tags, and thumbnail A.
+- Upload `dist/veerbal-lodhi-chinakuri.mp4`, then title 1, the description above (chapters included), tags, and thumbnail D (test E against it).
 - Category: Education, or News & Politics. Language: Hindi. Captions: Hindi. The on-screen Hindi lower thirds cover key statements; YouTube's auto-captions can be checked against `NARRATION_SCRIPT.md`.
 - Altered or synthetic content: the visuals are clearly animated, not realistic. Disclose the synthetic narration in the description (already included).
 - Recheck the 2026 figures on the day of upload. If the toll or the inquiry status changes, update the description notes; the film itself dates its 2026 figures to 24 December 2026.

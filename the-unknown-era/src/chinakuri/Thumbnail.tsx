@@ -5,9 +5,11 @@ import {AbsoluteFill} from 'remotion';
 import {Glow} from './components/Atmos';
 import {Memorial} from './components/Cards';
 import {SplitEras} from './components/Extras';
-import {Tunnel} from './components/Tunnel';
+import {MinerFront, Tunnel} from './components/Tunnel';
+import {BlastFront} from './components/Machines';
 import {Grain} from '../ww3doc/components/FX';
 import {F, loadFonts} from './lib/fonts';
+import {rng} from '../ww3doc/lib/math';
 
 loadFonts();
 
@@ -71,4 +73,74 @@ const Roadway: React.FC = () => (
   </AbsoluteFill>
 );
 
-export const ChinakuriThumb: React.FC<{variant: 'A' | 'B' | 'C'}> = ({variant}) => (variant === 'A' ? <TwoEras /> : variant === 'B' ? <Lamps /> : <Roadway />);
+/** sparks and rocks flung out of the blast, frozen mid-flight */
+const Debris: React.FC<{cx: number; cy: number}> = ({cx, cy}) => {
+  const r = rng(11);
+  const sparks = Array.from({length: 46}, () => {
+    const a = r() * Math.PI * 2;
+    const d = 260 + r() * 700;
+    const len = 50 + r() * 170;
+    return {a, d, len, w: 2 + r() * 3.5, o: 0.45 + r() * 0.5};
+  });
+  const rocks = Array.from({length: 16}, () => {
+    const a = r() * Math.PI * 2;
+    const d = 330 + r() * 620;
+    return {a, d, s: 10 + r() * 26, rot: r() * 360};
+  });
+  return (
+    <svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+      <defs>
+        <linearGradient id="spk" x1="0" x2="1">
+          <stop offset="0" stopColor="#ff7a2a" stopOpacity={0} />
+          <stop offset="1" stopColor="#fff1c4" stopOpacity={1} />
+        </linearGradient>
+      </defs>
+      {sparks.map((p, i) => {
+        const x1 = cx + Math.cos(p.a) * p.d;
+        const y1 = cy + Math.sin(p.a) * p.d * 0.62;
+        return (
+          <g key={i} transform={`translate(${x1} ${y1}) rotate(${(Math.atan2(Math.sin(p.a) * 0.62, Math.cos(p.a)) * 180) / Math.PI})`}>
+            <rect x={-p.len} y={-p.w / 2} width={p.len} height={p.w} rx={p.w / 2} fill="url(#spk)" opacity={p.o} />
+          </g>
+        );
+      })}
+      {rocks.map((k, i) => (
+        <g key={`r${i}`} transform={`translate(${cx + Math.cos(k.a) * k.d} ${cy + Math.sin(k.a) * k.d * 0.62}) rotate(${k.rot}) scale(${k.s / 20})`}>
+          <path d="M-20,-6 L-8,-18 L12,-14 L20,2 L8,16 L-14,12 Z" fill="#ff8a3a" opacity={0.55} transform="translate(-2 -2)" />
+          <path d="M-20,-6 L-8,-18 L12,-14 L20,2 L8,16 L-14,12 Z" fill="#0a0705" />
+        </g>
+      ))}
+    </svg>
+  );
+};
+
+/** D/E: a blast tearing down the roadway behind a miner running for his life; one line of text */
+const BlastLine: React.FC<{text: React.ReactNode}> = ({text}) => (
+  <AbsoluteFill style={{background: '#050403'}}>
+    <Tunnel t={40} camZ={2} lamps={0.55} smoke={0.15} damage={0.35} embers={1} farGlow={{color: '#ff5a1a', k: 1}} />
+    <BlastFront t={40} k={0.1} cx={960} cy={520} color="#ff5a1a" />
+    <Glow x={960} y={520} r={520} color="#ff3a10" o={0.45} />
+    <Glow x={960} y={500} r={170} color="#fff4d0" o={0.9} />
+    <Debris cx={960} cy={510} />
+    <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 48%, rgba(0,0,0,0) 28%, rgba(0,0,0,0.55) 80%)'}} />
+    <svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+      <MinerFront x={1330} y={1110} s={3.3} t={9} facing="toward" walk />
+    </svg>
+    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,0.92) 100%)'}} />
+    <div style={{position: 'absolute', left: 0, right: 0, bottom: 60, textAlign: 'center', whiteSpace: 'nowrap', fontFamily: F.title, fontSize: 184, lineHeight: 1.05, color: '#fff3dc', textShadow: drop, ...stroke(11)}}>
+      {text}
+    </div>
+    <Brand />
+    <Finish />
+  </AbsoluteFill>
+);
+
+const Again: React.FC = () => <BlastLine text={<>68 साल बाद <span style={{color: '#ff3b30'}}>फिर धमाका!</span></>} />;
+const SameMine: React.FC = () => <BlastLine text={<>फिर वही खदान, <span style={{color: '#ff3b30'}}>फिर मौत!</span></>} />;
+
+export type ThumbVariant = 'A' | 'B' | 'C' | 'D' | 'E';
+const VARIANTS: Record<ThumbVariant, React.FC> = {A: TwoEras, B: Lamps, C: Roadway, D: Again, E: SameMine};
+export const ChinakuriThumb: React.FC<{variant: ThumbVariant}> = ({variant}) => {
+  const V = VARIANTS[variant];
+  return <V />;
+};
