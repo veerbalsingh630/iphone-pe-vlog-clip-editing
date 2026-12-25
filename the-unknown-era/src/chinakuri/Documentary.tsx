@@ -1,6 +1,6 @@
 /**
- * VEERBAL LODHI — "चिनाकुरी: ज़मीन के नीचे का सच" (≈17 min, 1920×1080, 30 fps, Hindi)
- * One continuous shot list anchored to the Kokoro Hindi narration, Hindi captions for key statements,
+ * VEERBAL LODHI — "चिनाकुरी: ज़मीन के नीचे का सच" (11:49, 1920×1080, 30 fps, Hindi)
+ * One continuous shot list anchored to the Hindi narration (ElevenLabs Brian, 1.2x), Hindi captions for key statements,
  * film finish, narration and (when mixed) the sound-design/score bed.
  */
 import React from 'react';

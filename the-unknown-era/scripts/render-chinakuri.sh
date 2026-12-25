@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Full 17:02 render of "चिनाकुरी: ज़मीन के नीचे का सच" (VEERBAL LODHI) in resumable video chunks,
-# an ffmpeg audio mix (Kokoro hm_omega Hindi narration + synthesized score/ambience/SFX bed), then mastering to -14 LUFS.
+# Full 11:49 render of "चिनाकुरी: ज़मीन के नीचे का सच" (VEERBAL LODHI) in resumable video chunks,
+# an ffmpeg audio mix (ElevenLabs Brian Hindi narration at 1.2x + synthesized score/ambience/SFX bed), then mastering to -14 LUFS.
 # Output: dist/veerbal-lodhi-chinakuri.mp4
 # Stages: ./scripts/render-chinakuri.sh [video|audio|all]   (default all; a finished chunk is skipped on re-run)
-# Needs public/chinakuri/audio/ch*.wav (tts/generate_chinakuri_vo.py) and bed.wav (tts/sound_design_chinakuri.py).
+# Needs public/chinakuri/audio/ch*.wav (tts/ingest_chinakuri_voice.py, see tts/source/chinakuri-brian/README.md) and bed.wav (tts/sound_design_chinakuri.py).
 set -euo pipefail
 cd "$(dirname "$0")/.."
 STAGE=${1:-all}
