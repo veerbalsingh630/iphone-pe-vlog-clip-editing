@@ -185,7 +185,7 @@ All sound is synthesised in `tts/sound_design_chinakuri.py`: no samples, no stoc
 - **Image:** a lone miner silhouette facing camera in a smoky roadway with a fire glow behind. Text on the dark left side, with "चिनाकुरी · 1958" in red.
 - **Why:** a curiosity hook. Best as an A/B test against A. File: `thumb-C.png`.
 
-All of them carry only the VEERBAL LODHI name, and show no faces.
+None of them shows a face. A, B and C carry the VEERBAL LODHI name; D and E carry no name at all (only the one line of text).
 
 ## 8. SEO description (paste into YouTube)
 

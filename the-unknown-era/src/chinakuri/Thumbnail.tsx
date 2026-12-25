@@ -130,7 +130,6 @@ const BlastLine: React.FC<{text: React.ReactNode}> = ({text}) => (
     <div style={{position: 'absolute', left: 0, right: 0, bottom: 60, textAlign: 'center', whiteSpace: 'nowrap', fontFamily: F.title, fontSize: 184, lineHeight: 1.05, color: '#fff3dc', textShadow: drop, ...stroke(11)}}>
       {text}
     </div>
-    <Brand />
     <Finish />
   </AbsoluteFill>
 );
