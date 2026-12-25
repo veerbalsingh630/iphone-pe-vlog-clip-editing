@@ -152,13 +152,14 @@ All sound is synthesised in `tts/sound_design_chinakuri.py`: no samples, no stoc
 
 **Rebuilding the video:** `./scripts/render-chinakuri.sh`. It renders in chunks (resumable), then mixes the narration with the bed, then masters.
 
-## 6. पाँच टाइटल (5 Hindi titles)
+## 6. Titles (pair with thumbnail D)
 
-1. **चिनाकुरी: ज़मीन के नीचे का सच | 1958 की खदान त्रासदी से 2026 के धमाके तक** (recommended)
-2. 176 मज़दूर, एक धमाका: चिनाकुरी कोयला खदान हादसे की पूरी कहानी
-3. एक ही खदान, दो त्रासदियाँ: चिनाकुरी 1958 और 2026
-4. चिनाकुरी खदान हादसा: ज़मीन के नीचे उस दिन क्या हुआ था?
-5. भारत की सबसे भयानक खदान त्रासदियों में से एक: चिनाकुरी की अनकही कहानी
+1. **176 जानें लेने वाली खदान में 68 साल बाद फिर धमाका | चिनाकुरी की पूरी कहानी** (recommended: the thumbnail says
+   "68 साल बाद फिर धमाका!", the title adds what makes it matter, 176 lives)
+2. चिनाकुरी: एक ही खदान, दो धमाके, 68 साल का फ़ासला | 1958 vs 2026
+3. ज़मीन के नीचे मौत का जाल: चिनाकुरी कोयला खदान की अनकही कहानी
+4. चिनाकुरी: ज़मीन के नीचे का सच | 1958 की खदान त्रासदी से 2026 के धमाके तक (the film's own title)
+5. चिनाकुरी खदान हादसा: ज़मीन के नीचे उस दिन क्या हुआ था?
 
 ## 7. Thumbnail concepts (one line of Hindi each)
 
@@ -187,12 +188,14 @@ All sound is synthesised in `tts/sound_design_chinakuri.py`: no samples, no stoc
 
 None of them shows a face. A, B and C carry the VEERBAL LODHI name; D and E carry no name at all (only the one line of text).
 
-## 8. SEO description (paste into YouTube)
+## 8. Description (paste into YouTube)
+
+The first two lines are what search and the watch page show before "...more", so they carry the hook.
 
 ```
-13 दिसंबर 2026 को आसनसोल के पास चिनाकुरी नंबर 3 कोयला खदान में एक ज़ोरदार धमाका हुआ। लेकिन चिनाकुरी के नाम के साथ यह पहली त्रासदी नहीं थी।
+जिस चिनाकुरी कोलियरी में 1958 के एक धमाके ने 176 मज़दूरों की जान ली थी, वहीं 13 दिसंबर 2026 को फिर धमाका हुआ। 68 साल में क्या बदला, और क्या नहीं?
 
-19 फ़रवरी 1958 को इसी चिनाकुरी कोलियरी (पिट 1 और 2, रानीगंज कोलफ़ील्ड) में हुए विस्फोट में आधिकारिक आँकड़ों के मुताबिक़ 176 मज़दूरों की जान गई थी। इस डॉक्यूमेंट्री में देखिए रानीगंज में कोयला खनन का इतिहास, खदान के अंदर की ज़िंदगी, मीथेन गैस का ख़तरा, धमाके का दिन, बचाव की कोशिशें, कोर्ट ऑफ़ इन्क्वायरी और संसद की बहस, और 68 साल बाद 2026 में फिर हुआ हादसा। साथ में वे सवाल भी, जिनके जवाब आज भी पूरे नहीं मिले।
+19 फ़रवरी 1958। आसनसोल के पास चिनाकुरी कोलियरी (पिट 1 और 2, रानीगंज कोलफ़ील्ड)। ज़मीन के सैकड़ों मीटर नीचे मीथेन गैस का विस्फोट हुआ और आधिकारिक आँकड़ों के मुताबिक़ 176 मज़दूर कभी ऊपर नहीं लौटे। इस डॉक्यूमेंट्री में देखिए रानीगंज में कोयला खनन का इतिहास, खदान के अंदर की ज़िंदगी, मीथेन का ख़तरा, धमाके का दिन, धुएँ में ज़िंदगी की जंग, बचाव की कोशिशें, कोर्ट ऑफ़ इन्क्वायरी और संसद की बहस, और फिर 68 साल बाद 2026 का हादसा। साथ में वे सवाल भी, जिनके जवाब आज भी पूरे नहीं मिले।
 
 अध्याय
 0:00 अँधेरा ज़मीन के नीचे
@@ -210,12 +213,15 @@ None of them shows a face. A, B and C carry the VEERBAL LODHI name; D and E carr
 • 1958 की मौतों के आँकड़े अलग-अलग स्रोतों में 175, 176, 182 और 183 बताए गए हैं; आधिकारिक आँकड़ा 176 है।
 • 2026 की घटना की जानकारी 24 दिसंबर 2026 तक की रिपोर्टों पर आधारित है। मृतकों की संख्या रिपोर्टों में 42 से 50 के बीच बताई गई है और जाँच जारी है।
 • FIR में नामज़द लोगों की गिरफ़्तारी हुई है; आरोप अभी अदालत में साबित होने बाक़ी हैं।
-• इस वीडियो के सभी दृश्य प्रतीकात्मक एनिमेशन हैं। किसी व्यक्ति का चेहरा, आवाज़ या बयान दिखाया या गढ़ा नहीं गया है। नैरेशन एक सिंथेटिक (AI) आवाज़ में है (ElevenLabs)।
+• इस वीडियो के सभी दृश्य प्रतीकात्मक एनिमेशन हैं। किसी व्यक्ति का चेहरा, आवाज़ या बयान दिखाया या गढ़ा नहीं गया है।
+• नैरेशन एक सिंथेटिक (AI) आवाज़ में है। आवाज़: ElevenLabs (elevenlabs.io)
 
 मुख्य स्रोत
 लोकसभा बहस, 8 मई 1958 और 2 अप्रैल 1959 (eparlib.nic.in) · कोयला मंत्रालय (coal.gov.in) · Outlook · Governance Now · The Week · The Federal · NewsDrum · Down To Earth · Business Standard · ThePrint · Al Jazeera · Deccan Herald
 
-उन सभी मज़दूरों की याद में, जो ज़मीन के नीचे गए और लौटकर नहीं आए।
+उन सभी मज़दूरों की याद में, जो ज़मीन के नीचे गए और लौटकर नहीं आए। 🙏
+
+आपके हिसाब से 68 साल बाद भी खदानों में ऐसे हादसे क्यों हो रहे हैं? कमेंट में ज़रूर बताइए।
 
 #चिनाकुरी #Chinakuri #CoalMineDisaster #HindiDocumentary #Asansol
 ```
@@ -242,7 +248,7 @@ None of them shows a face. A, B and C carry the VEERBAL LODHI name; D and E carr
 
 ## 12. Upload checklist
 
-- Upload `dist/veerbal-lodhi-chinakuri.mp4`, then title 1, the description above (chapters included), tags, and thumbnail D (test E against it).
+- Upload `dist/veerbal-lodhi-chinakuri.mp4`, then title 1, the description above (section 8) (chapters included), tags, and thumbnail D (test E against it).
 - Category: Education, or News & Politics. Language: Hindi. Captions: Hindi. The on-screen Hindi lower thirds cover key statements; YouTube's auto-captions can be checked against `NARRATION_SCRIPT.md`.
 - Altered or synthetic content: the visuals are clearly animated, not realistic. Disclose the synthetic narration in the description (already included).
 - Recheck the 2026 figures on the day of upload. If the toll or the inquiry status changes, update the description notes; the film itself dates its 2026 figures to 24 December 2026.
