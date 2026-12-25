@@ -341,7 +341,12 @@ export const Checklist: React.FC<{t: number; items: {text: string; at: number}[]
 );
 
 /** small corner tag naming the chapter (used where a full card would interrupt) */
+/** set by the film for Shorts, which carry their own title */
+export const HideTags = React.createContext(false);
+
 export const CornerTag: React.FC<{t: number; d: number; n: number; title: string}> = ({t, d, n, title}) => {
+  const hide = React.useContext(HideTags);
+  if (hide) return null;
   const o = clamp(t / 16) * (1 - clamp((t - (d - 16)) / 16));
   return (
     <div style={{position: 'absolute', left: 72, top: 84, opacity: o, fontFamily: F.sans}}>

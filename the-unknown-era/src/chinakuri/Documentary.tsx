@@ -8,6 +8,7 @@ import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame} from 'remoti
 import {ShotList} from '../ww3doc/components/Shots';
 import {Finish} from './components/Atmos';
 import {Caption} from './components/Cards';
+import {HideTags} from './components/Extras';
 import {loadFonts} from './lib/fonts';
 import {allCaptions, CHAPTERS, FPS, TOTAL_FRAMES} from './lib/time';
 import type {CShot} from './scenes/kit';
@@ -37,21 +38,23 @@ const Captions: React.FC = () => {
   );
 };
 
-export const ChinakuriDocumentary: React.FC<{audio?: boolean; bed?: boolean}> = ({audio = true, bed = false}) => {
+export const ChinakuriDocumentary: React.FC<{audio?: boolean; bed?: boolean; hideChapterTags?: boolean}> = ({audio = true, bed = false, hideChapterTags = false}) => {
   const frame = useCurrentFrame();
   return (
-    <AbsoluteFill style={{background: '#000'}}>
-      <ShotList shots={allShots()} end={TOTAL_FRAMES} />
-      <Captions />
-      <Finish t={frame} />
-      {audio
-        ? CHAPTERS.map((ch) => (
-            <Sequence key={ch.id} from={Math.round(ch.start * FPS)} durationInFrames={Math.ceil(ch.duration * FPS) + 2}>
-              <Audio src={staticFile(ch.file)} />
-            </Sequence>
-          ))
-        : null}
-      {audio && bed ? <Audio src={staticFile('chinakuri/audio/bed.wav')} /> : null}
-    </AbsoluteFill>
+    <HideTags.Provider value={hideChapterTags}>
+      <AbsoluteFill style={{background: '#000'}}>
+        <ShotList shots={allShots()} end={TOTAL_FRAMES} />
+        <Captions />
+        <Finish t={frame} />
+        {audio
+          ? CHAPTERS.map((ch) => (
+              <Sequence key={ch.id} from={Math.round(ch.start * FPS)} durationInFrames={Math.ceil(ch.duration * FPS) + 2}>
+                <Audio src={staticFile(ch.file)} />
+              </Sequence>
+            ))
+          : null}
+        {audio && bed ? <Audio src={staticFile('chinakuri/audio/bed.wav')} /> : null}
+      </AbsoluteFill>
+    </HideTags.Provider>
   );
 };
