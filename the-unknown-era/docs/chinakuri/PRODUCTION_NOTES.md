@@ -1,6 +1,6 @@
 # चिनाकुरी: ज़मीन के नीचे का सच — Production notes, publishing kit
 
-**Channel:** VEERBAL LODHI · **Language:** Hindi (Devanagari) · **Runtime:** 17:02 · **Format:** 1920×1080, 30 fps, H.264 + AAC 320k, −14 LUFS
+**Channel:** VEERBAL LODHI · **Language:** Hindi (Devanagari) · **Runtime:** 11:49 · **Format:** 1920×1080, 30 fps, H.264 + AAC 320k, −14 LUFS
 
 Companion files in this folder:
 
@@ -32,40 +32,54 @@ recreated scene carries the tag "प्रतीकात्मक दृश्�
 
 ```
 0:00 अँधेरा ज़मीन के नीचे
-1:37 चिनाकुरी का इतिहास
-3:16 खदान के अंदर की ज़िंदगी
-5:10 हादसे से पहले
-6:24 जब तबाही आई
-7:48 ज़िंदगी की जंग
-9:06 बचाव अभियान
-10:11 इंसानी क़ीमत
-11:33 जाँच और उसके बाद
-13:23 जो इतिहास को कभी नहीं भूलना चाहिए
+1:13 चिनाकुरी का इतिहास
+2:22 खदान के अंदर की ज़िंदगी
+3:43 हादसे से पहले
+4:33 जब तबाही आई
+5:30 ज़िंदगी की जंग
+6:26 बचाव अभियान
+7:11 इंसानी क़ीमत
+8:09 जाँच और उसके बाद
+9:24 जो इतिहास को कभी नहीं भूलना चाहिए
 ```
 
 ## 3. Voice direction
 
-**Engine:** Kokoro (local, open-weight) Hindi male voice `hm_omega`. It is a synthetic voice, not a clone of any real person.
+**Voice:** ElevenLabs premade voice **Brian** ("Deep, Resonant and Comforting", voice id `nPczCjzI2devNBz1zQrb`), model
+`eleven_multilingual_v2`, language Hindi (`hi`), default voice settings. It is a stock synthetic voice, not a clone of any
+real person. Numbers and dates are written out in Hindi words so they are read naturally.
 
-**Speed:** base 0.90×. Hook lines run at 0.84× for weight. Numbers and dates are written out for natural Hindi reading.
+**Speed:** 1.2× (requested by the channel), applied after generation with rubberband time-stretch, so the pitch and the
+depth of the voice are kept.
 
-**Character:** deep, calm, measured. No shouting and no melodrama; the facts carry the weight.
+**How it was made:**
+1. One take per chapter (ch10 in two halves), 11 takes, 9,662 characters. Whole chapters keep the reading natural across
+   sentences. The raw takes and their text are in `tts/source/chinakuri-brian/`.
+2. `tts/split_by_silence.py` cuts each take into its sentences (132 in all) at the pauses, matching the pauses to the
+   script's sentence lengths. The cuts were checked against ElevenLabs' own word timings for ch4, ch6 and ch7: every one
+   falls on a sentence end.
+3. `tts/ingest_chinakuri_voice.py --tempo 1.2 --gap 0.9` speeds each sentence up and lays the sentences on the film's
+   timeline, which drives every shot, caption and sound cue.
 
-**Pauses** (`tts/generate_chinakuri_vo.py`):
+**Pauses** (on the film timeline, after the speed-up):
 
 | Where | Gap |
 | --- | --- |
-| Between sentences | 0.42 s |
-| Between paragraphs | 0.85 s |
+| Between sentences | 0.38 s, plus any pause written into the script |
+| Between paragraphs | 0.77 s |
 | Before each chapter (chapter card) | 4.2 s |
 | After the hook (title card) | 7.0 s |
 | End card | 9 s |
 
-**Processing:**
-- Pitch is lowered slightly (rubberband ×0.95, about −0.9 semitone).
-- EQ: +3.2 dB at 105 Hz for chest, −1.6 dB at 450 Hz to clear boxiness, +1.6 dB at 2.9 kHz for presence, −2 dB at 8 kHz to soften sibilance.
+**Processing:** high-pass at 60 Hz; EQ +1.5 dB at 110 Hz for chest, −1.2 dB at 420 Hz to clear boxiness, +1 dB at 3 kHz for
+presence; gentle compression (2.2:1) and a peak limiter. No pitch change.
 
-**Checking:** every chapter was transcribed back with Whisper (small) to confirm the Hindi is intelligible, including ड़ words and numbers.
+**Licence:** the narration was generated on the channel's ElevenLabs account. ElevenLabs' free plan requires attribution
+("ElevenLabs" credit) and does not include a commercial licence; a monetised upload needs a paid plan (Starter or higher)
+at the time of generation, or the narration made again on one.
+
+**Previous version:** the first cut (17:02) used the local Kokoro voice `hm_omega` at 0.90×. Its file is kept as
+`dist/veerbal-lodhi-chinakuri-kokoro.mp4` (not in git); `tts/generate_chinakuri_vo.py` makes that narration again.
 
 ## 4. Sound direction
 
@@ -172,21 +186,21 @@ All three carry only the VEERBAL LODHI name, and show no faces.
 
 अध्याय
 0:00 अँधेरा ज़मीन के नीचे
-1:37 चिनाकुरी का इतिहास
-3:16 खदान के अंदर की ज़िंदगी
-5:10 हादसे से पहले
-6:24 जब तबाही आई
-7:48 ज़िंदगी की जंग
-9:06 बचाव अभियान
-10:11 इंसानी क़ीमत
-11:33 जाँच और उसके बाद
-13:23 जो इतिहास को कभी नहीं भूलना चाहिए
+1:13 चिनाकुरी का इतिहास
+2:22 खदान के अंदर की ज़िंदगी
+3:43 हादसे से पहले
+4:33 जब तबाही आई
+5:30 ज़िंदगी की जंग
+6:26 बचाव अभियान
+7:11 इंसानी क़ीमत
+8:09 जाँच और उसके बाद
+9:24 जो इतिहास को कभी नहीं भूलना चाहिए
 
 ज़रूरी बातें
 • 1958 की मौतों के आँकड़े अलग-अलग स्रोतों में 175, 176, 182 और 183 बताए गए हैं; आधिकारिक आँकड़ा 176 है।
 • 2026 की घटना की जानकारी 24 दिसंबर 2026 तक की रिपोर्टों पर आधारित है। मृतकों की संख्या रिपोर्टों में 42 से 50 के बीच बताई गई है और जाँच जारी है।
 • FIR में नामज़द लोगों की गिरफ़्तारी हुई है; आरोप अभी अदालत में साबित होने बाक़ी हैं।
-• इस वीडियो के सभी दृश्य प्रतीकात्मक एनिमेशन हैं। किसी व्यक्ति का चेहरा, आवाज़ या बयान दिखाया या गढ़ा नहीं गया है। नैरेशन एक सिंथेटिक (AI) आवाज़ में है।
+• इस वीडियो के सभी दृश्य प्रतीकात्मक एनिमेशन हैं। किसी व्यक्ति का चेहरा, आवाज़ या बयान दिखाया या गढ़ा नहीं गया है। नैरेशन एक सिंथेटिक (AI) आवाज़ में है (ElevenLabs)।
 
 मुख्य स्रोत
 लोकसभा बहस, 8 मई 1958 और 2 अप्रैल 1959 (eparlib.nic.in) · कोयला मंत्रालय (coal.gov.in) · Outlook · Governance Now · The Week · The Federal · NewsDrum · Down To Earth · Business Standard · ThePrint · Al Jazeera · Deccan Herald

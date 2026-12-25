@@ -24,14 +24,15 @@ const SHOWN_ELSEWHERE = new Set(['h6', 'd1', 'f1', 'b7', 'b8', 'c3', 'q12', 'f2'
 
 const Captions: React.FC = () => {
   const frame = useCurrentFrame();
+  const caps = allCaptions().filter((c) => !SHOWN_ELSEWHERE.has(c.id));
   return (
     <>
-      {allCaptions()
-        .filter((c) => !SHOWN_ELSEWHERE.has(c.id))
-        .map((c) => {
-          const to = Math.max(c.to + 12, c.from + 110);
-          return frame >= c.from && frame < to ? <Caption key={c.id} text={c.caption} t={frame - c.from} d={to - c.from} /> : null;
-        })}
+      {caps.map((c, i) => {
+        // stay up at least ~3.7 s, but leave before the next caption arrives
+        const next = caps[i + 1]?.from ?? Infinity;
+        const to = Math.min(Math.max(c.to + 12, c.from + 110), next - 2);
+        return frame >= c.from && frame < to ? <Caption key={c.id} text={c.caption} t={frame - c.from} d={to - c.from} /> : null;
+      })}
     </>
   );
 };

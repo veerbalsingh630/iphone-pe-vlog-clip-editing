@@ -459,6 +459,9 @@ def narration_env():
 def env_lin(n, a, r):
     e = np.ones(n, np.float32)
     na, nr = int(a * SR), int(r * SR)
+    if na + nr > n:  # a short sound: shrink attack and release to fit
+        k = n / max(1, na + nr)
+        na, nr = int(na * k), int(nr * k)
     if na:
         e[:na] = np.linspace(0, 1, na)
     if nr:
@@ -917,20 +920,34 @@ def build_ambience_and_sfx():
 
 
 # ----------------------------------------------------------------------------- the score
-def S(id_):
+REF = json.loads((ROOT / 'src/chinakuri/data/timing-ref.json').read_text())['durations']
+
+
+def _sent(id_):
     for ch in MAN['chapters']:
         for s in ch['sentences']:
             if s['id'] == id_:
-                return ch['start'] + s['s']
+                return ch['start'] + s['s'], ch['start'] + s['e']
     raise KeyError(id_)
 
 
-def E(id_):
-    for ch in MAN['chapters']:
-        for s in ch['sentences']:
-            if s['id'] == id_:
-                return ch['start'] + s['e']
-    raise KeyError(id_)
+def S(id_, plus=0.0):
+    """time a sentence starts, plus an offset; an offset into the sentence is scaled from the reference
+    narration's length of it to the current one, so it lands on about the same word"""
+    a, b = _sent(id_)
+    ref, cur = REF.get(id_, b - a), b - a
+    if plus > 0:
+        plus = plus * cur / ref if plus <= ref else cur + (plus - ref)
+    return a + plus
+
+
+def E(id_, plus=0.0):
+    """time a sentence ends, plus an offset (scaled like S's when it reaches back into the sentence)"""
+    a, b = _sent(id_)
+    ref, cur = REF.get(id_, b - a), b - a
+    if plus < 0 and -plus <= ref:
+        plus = plus * cur / ref
+    return b + plus
 
 
 def CH(id_):
@@ -984,18 +1001,18 @@ def silence_music(a, b, ramp=0.25):
 def build_score():
     T = TOTAL
     # ── hook
-    drone(note('D1'), 0.0, S('h6') - 0.4, 0.09, bright=300)
-    pad(DARK, 6.0, S('h3'), S('h6') - 0.4, 0.05, bright=700)
-    bass_pulse([note('D1')], 62, S('h4'), S('h6') - 0.5, 0.06, step=1.0, cutoff=200, decay=6)
-    bass_pulse([note('D1')], 96, S('h6') + 2.5, S('h7') + 6.3, 0.08, step=0.5, cutoff=260)
-    swell(S('h7') + 3.6, 3.0, 0.08)
+    drone(note('D1'), 0.0, S('h6', -0.4), 0.09, bright=300)
+    pad(DARK, 6.0, S('h3'), S('h6', -0.4), 0.05, bright=700)
+    bass_pulse([note('D1')], 62, S('h4'), S('h6', -0.5), 0.06, step=1.0, cutoff=200, decay=6)
+    bass_pulse([note('D1')], 96, S('h6', 2.5), S('h7', 6.3), 0.08, step=0.5, cutoff=260)
+    swell(S('h7', 3.6), 3.0, 0.08)
     pad(DM, 5.0, S('h9'), S('h11'), 0.06, bright=1000)
-    melody(THEME_A[:5], S('h10') + 10.0, 0.05)
-    drone(note('D2'), S('h11'), E('h14') + 1.0, 0.05, bright=500)
-    pad(DARK, 5.0, S('h12'), E('h14') + 1.0, 0.04, bright=600)
+    melody(THEME_A[:5], S('h10', 10.0), 0.05)
+    drone(note('D2'), S('h11'), E('h14', 1.0), 0.05, bright=500)
+    pad(DARK, 5.0, S('h12'), E('h14', 1.0), 0.04, bright=600)
     # title
-    pad([chord('D2 A2 D3 F3 A3')], 7.0, E('h14') + 0.3, CH('ch2')[0] - 0.2, 0.08, bright=1400)
-    melody(THEME_A[:5], E('h14') + 1.5, 0.06)
+    pad([chord('D2 A2 D3 F3 A3')], 7.0, E('h14', 0.3), CH('ch2')[0] - 0.2, 0.08, bright=1400)
+    melody(THEME_A[:5], E('h14', 1.5), 0.06)
 
     # ── ch2 history: warmer, plucked arps
     a, b = CH('ch2')
@@ -1011,9 +1028,9 @@ def build_score():
     pad(DM, 6.0, S('l3'), S('l7'), 0.04, bright=900)
     pad(DARK, 5.0, S('l7'), S('l14'), 0.05, bright=700)
     ticks(S('l9'), S('l11'), 96, 0.02)
-    silence_music(S('l10') + 4.0, S('l11') - 0.2)
+    silence_music(S('l10', 4.0), S('l11', -0.2))
     pad(WARM, 5.0, S('l14'), b + 1.0, 0.045, bright=1100)
-    melody(THEME_A, S('l14') + 0.5, 0.05)
+    melody(THEME_A, S('l14', 0.5), 0.05)
 
     # ── ch4 before: slow rising tension
     a, b = CH('ch4')
@@ -1026,13 +1043,13 @@ def build_score():
     # ── ch5 disaster
     a, b = CH('ch5')
     bass_pulse([note('D1')], 100, S('d2'), S('d6'), 0.08, step=0.5, cutoff=300)
-    toms(S('d4'), S('d6') - 0.2, 100, 0.1, pattern=(1, 0, 0, 1, 0, 0, 1, 0), f0=70)
-    pad(DARK, 4.0, S('d2'), S('d6') - 0.2, 0.05, bright=900)
-    swell(S('d6') - 2.6, 2.4, 0.1)
-    silence_music(S('d6') - 0.15, S('d8'))
+    toms(S('d4'), S('d6', -0.2), 100, 0.1, pattern=(1, 0, 0, 1, 0, 0, 1, 0), f0=70)
+    pad(DARK, 4.0, S('d2'), S('d6', -0.2), 0.05, bright=900)
+    swell(S('d6', -2.6), 2.4, 0.1)
+    silence_music(S('d6', -0.15), S('d8'))
     drone(note('D1'), S('d8'), S('d11'), 0.08, bright=400)
     pad(DARK, 5.0, S('d9'), S('d11'), 0.05, bright=600)
-    pad(DM, 6.0, S('d12') - 0.5, b + 2.5, 0.06, bright=1000)
+    pad(DM, 6.0, S('d12', -0.5), b + 2.5, 0.06, bright=1000)
     melody(THEME_B[:8], S('d12'), 0.055)
 
     # ── ch6 survival: sparse, heartbeat-low, then silence
@@ -1040,7 +1057,7 @@ def build_score():
     drone(note('D1'), a + 0.2, S('s8'), 0.06, bright=260)
     bass_pulse([note('D1')], 58, S('s1'), S('s8'), 0.05, step=1.0, cutoff=160, decay=5)
     pad(DARK, 7.0, S('s5'), S('s8'), 0.035, bright=500)
-    add(music, pluck(note('D3'), 6.0, 'piano', 0.5), S('s11') + 0.3, 0.06)
+    add(music, pluck(note('D3'), 6.0, 'piano', 0.5), S('s11', 0.3), 0.06)
 
     # ── ch7 rescue
     a, b = CH('ch7')
@@ -1049,7 +1066,7 @@ def build_score():
     pad(DM, 4.0, S('r1'), S('r5'), 0.04, bright=900)
     pad(DARK, 5.0, S('r5'), S('r8'), 0.06, bright=700)
     pad(DM, 6.0, S('r8'), b + 2.0, 0.045, bright=1000)
-    melody(THEME_A, S('r8') + 0.3, 0.05)
+    melody(THEME_A, S('r8', 0.3), 0.05)
 
     # ── ch8 human cost
     a, b = CH('ch8')
@@ -1064,22 +1081,22 @@ def build_score():
     ticks(S('q1'), S('q8'), 72, 0.016)
     pad(DARK, 6.0, S('q1'), S('q8'), 0.035, bright=700)
     pad(WARM, 6.0, S('q8'), S('q15'), 0.045, bright=1200)
-    silence_music(S('q15') + 1.2, b + 1.0)
+    silence_music(S('q15', 1.2), b + 1.0)
 
     # ── ch10: 2026, then the long build to the end
     a, b = CH('ch10')
     drone(note('D1'), a + 0.2, S('f14'), 0.07, bright=300)
-    bass_pulse([note('D1')], 84, S('f2'), S('f3') + 4.0, 0.05, step=1.0, cutoff=220)
-    silence_music(S('f3') + 3.9, S('f4'))
+    bass_pulse([note('D1')], 84, S('f2'), S('f3', 4.0), 0.05, step=1.0, cutoff=220)
+    silence_music(S('f3', 3.9), S('f4'))
     pad(DARK, 6.0, S('f4'), S('f14'), 0.04, bright=700)
     ticks(S('f8'), S('f13'), 66, 0.014)
     pad(DM, 5.0, S('f14'), S('f18'), 0.05, bright=1100)
     melody(THEME_A, S('f16'), 0.05)
     pad(WARM, 5.5, S('f18'), S('f21'), 0.065, bright=1500)
     toms(S('f19'), S('f21'), 76, 0.09, pattern=(1, 0, 0, 0, 1, 0, 0, 0), f0=70)
-    melody(THEME_B, S('f19') + 1.0, 0.06)
+    melody(THEME_B, S('f19', 1.0), 0.06)
     pad([chord('D2 A2 D3 F3 A3')], 10.0, S('f21'), T, 0.06, bright=1400)
-    melody(THEME_A[:5], S('f23') + 1.0, 0.055)
+    melody(THEME_A[:5], S('f23', 1.0), 0.055)
 
 
 def main():
