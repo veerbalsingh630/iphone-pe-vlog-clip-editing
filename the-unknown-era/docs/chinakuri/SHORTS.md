@@ -82,7 +82,7 @@ on the exact time.
 
 ---
 
-## Short 4 · खदान में धमाके के बाद बचने का सिर्फ़ एक रास्ता (55 s)
+## Short 4 · खदान में धमाके के बाद बचने का सिर्फ़ एक रास्ता (54 s)
 
 What survivors of a mine explosion face: darkness, dust, afterdamp, broken ventilation, and the race to fresh air and the
 shaft. It ends on the film's promise not to invent the words of those who died.
@@ -107,7 +107,7 @@ shaft. It ends on the film's promise not to invent the words of those who died.
 
 ---
 
-## Short 5 · 2026: उसी चिनाकुरी में फिर मीथेन का धमाका (60 s)
+## Short 5 · 2026: उसी चिनाकुरी में फिर मीथेन का धमाका (59 s)
 
 The 2026 blast: about 1.3 km from the 1958 site (per reports), 58 trapped at first count, 36 bodies recovered by
 24 December, 42–50 deaths in different reports, and ECL's preliminary finding of accumulated methane; then "68 years
