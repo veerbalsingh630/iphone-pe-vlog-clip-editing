@@ -2,10 +2,22 @@
 
 Cut from the full film (Brian narration, 1.2x) by `scripts/build-chinakuri-shorts.py`; render with
 `scripts/render-chinakuri-shorts.sh`. Files: `dist/shorts/chinakuri-short-<n>-<slug>.mp4`, 1080×1920, 30 fps, about
-50–67 s each. Every Short closes on the film's end card with "पूरी डॉक्यूमेंट्री चैनल पर देखें".
+49–67 s each. Every Short closes on the film's end card with "पूरी डॉक्यूमेंट्री चैनल पर देखें".
 
 For each Short: paste the title, paste the description, and replace `[पूरी डॉक्यूमेंट्री का लिंक]` with the long video's
 link (or set the long video as the Short's "Related video" in YouTube Studio, which gives a tappable link on the Short).
+
+**Covers** (1080×1920 JPG, under 2 MB): `docs/chinakuri/thumbnails/shorts/chinakuri-short-<n>-<slug>-cover.jpg`, made by
+`src/chinakuri/ShortThumbs.tsx` (`npx remotion still src/chinakuri/thumb-entry.tsx Chinakuri-ShortThumb out.png
+--props='{"id":"1"}'`). The text sits in the top third, clear of the Shorts buttons and caption. No channel name.
+
+| Short | Cover text | Scene |
+| --- | --- | --- |
+| 1 | 68 साल बाद / फिर धमाका! | the blast down the roadway, a miner running toward camera |
+| 2 | दिखती नहीं, / पर मार देती है! · मीथेन | methane molecules drifting through a lamp-lit roadway |
+| 3 | 176 / मज़दूर, एक धमाका · 19 फ़रवरी 1958 | the 176 memorial lamps under a red glow |
+| 4 | बचने का / सिर्फ़ एक रास्ता | a miner in the smoke, cold light at the end of the roadway |
+| 5 | 2026 / फिर वही खदान! | the colliery at night, emergency lights, families at the fence |
 
 Every description keeps the last two lines: the visuals are symbolic animation, and the narration is a synthetic voice
 credited to ElevenLabs (required on ElevenLabs' free plan).

@@ -74,7 +74,7 @@ const Roadway: React.FC = () => (
 );
 
 /** sparks and rocks flung out of the blast, frozen mid-flight */
-const Debris: React.FC<{cx: number; cy: number}> = ({cx, cy}) => {
+export const Debris: React.FC<{cx: number; cy: number}> = ({cx, cy}) => {
   const r = rng(11);
   const sparks = Array.from({length: 46}, () => {
     const a = r() * Math.PI * 2;
